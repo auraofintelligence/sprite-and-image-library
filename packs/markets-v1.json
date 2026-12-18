@@ -1,0 +1,78 @@
+{
+  "key": "markets",
+  "edition": 3,
+  "version": 1,
+  "collection": "Sandworm international concepts",
+  "project": "sandworm-island-infrastructure",
+  "source": "sandworm-island-infrastructure",
+  "commit": "a53070e269762ccd88159c9b5d3a05b7c1540809",
+  "webroot": "public/",
+  "evidence": "MARKETS-IMAGES.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on sandworm-subterranean-systems by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/sandworm-subterranean-systems\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "construction",
+    "transport",
+    "infrastructure",
+    "engineering"
+  ],
+  "style": "Follow the framing and palette of the Sandworm international concepts collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "export-doha-range",
+      "title": "Doha Corniche, Qatar",
+      "kind": "art",
+      "sourcePath": "public/images/export-doha-range.webp",
+      "sha256": "b3a91aa1f0d384c2c38b13a00a1dde6f3ca8869bbfd4b799483352d1ae2e0f12",
+      "tags": [
+        "export",
+        "doha",
+        "range"
+      ],
+      "alt": "Concept illustration of a tunnel cutter and crew at a hypothetical work site in Doha Corniche, Qatar."
+    },
+    {
+      "key": "export-dubai-range",
+      "title": "Downtown Dubai, UAE",
+      "kind": "art",
+      "sourcePath": "public/images/export-dubai-range.webp",
+      "sha256": "d6e60843cfd52f69f7404d1ed8977d02be133be17289192185e78ee7d02e1067",
+      "tags": [
+        "export",
+        "dubai",
+        "range"
+      ],
+      "alt": "Concept illustration of a tunnel cutter and crew at a hypothetical work site in Downtown Dubai, UAE."
+    },
+    {
+      "key": "export-egypt-range",
+      "title": "Ras El Hekma, Egypt",
+      "kind": "art",
+      "sourcePath": "public/images/export-egypt-range.webp",
+      "sha256": "7f6d3c5a322f0340a6d4780f1d825c75db97b4b760414ac7aa844d94b76f1603",
+      "tags": [
+        "export",
+        "egypt",
+        "range"
+      ],
+      "alt": "Concept illustration of a tunnel cutter and crew at a hypothetical work site in Ras El Hekma, Egypt."
+    },
+    {
+      "key": "export-riyadh-range",
+      "title": "Al Olaya, Riyadh",
+      "kind": "art",
+      "sourcePath": "public/images/export-riyadh-range.webp",
+      "sha256": "5b2440a6eeca83c6424af7aeefe153627ec897c3fc89bdda44dd56199a892ed9",
+      "tags": [
+        "export",
+        "riyadh",
+        "range"
+      ],
+      "alt": "Concept illustration of a tunnel cutter and crew at a hypothetical work site in Al Olaya, Riyadh."
+    }
+  ]
+}

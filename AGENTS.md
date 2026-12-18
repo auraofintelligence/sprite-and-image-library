@@ -29,6 +29,10 @@ The copy command writes a versioned file and a matching credit receipt beside it
 
 Use one new integer `edition` per intake batch on each new pack. Original packs default to 1. Retain earlier editions and increment `version` separately when pixels change. Latest additions sorts by intake batch. On a sheet with `exports: true` each cell key points to a separately licensed and credited sprite entry in that pack. Its exported dimensions can differ from the sheet rectangle. Use `fps` on sequential animation sheets. Run `python tools/library.py verify` after rebuilding.
 
+## Size and WebP review
+
+Keep the archive below 1,000,000,000 bytes. Run `python tools/storage.py --audit` after final file edits and include storage.json with the batch. Check staged files and report a warning to the user at 800 MB, 900 MB and 1 GB. Run `python tools/storage.py` to confirm committed size. Inspect flagged originals and previews separately. Never replace a pinned asset or add a second encoding just because a trial is smaller. See the storage review in README.md for thresholds and limitations.
+
 ## Refresh sources
 
 Run tools/network.py with a reviewed sibling project-atlas checkout. Review tools/directory-additions.json and domain overrides. Merge reviewed navigation changes into links.json while preserving still-current sitemap entries. tools/links.py prints candidate public page links for review. tools/usage.py --live reads pinned sibling Git sources for the five HTML adapters and refreshes usage.json. Keep manually reviewed script, CSS and export mappings in placements.json. Run tools/check_links.py --all to find failed public destinations. Review changes before committing any refresh.

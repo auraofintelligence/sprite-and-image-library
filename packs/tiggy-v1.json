@@ -1,0 +1,163 @@
+{
+  "key": "tiggy",
+  "edition": 3,
+  "version": 1,
+  "collection": "Tiggy Bestmann",
+  "project": "tiggy-bestmann",
+  "source": "tiggy-bestmann",
+  "commit": "1805634c747ea6c39f799bed26a9146ce9e7db42",
+  "webroot": "",
+  "evidence": "ARTWORK.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on Tiggy Bestmann by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/tiggy-bestmann\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "artist",
+    "music",
+    "memory",
+    "storytelling"
+  ],
+  "style": "Follow the framing and palette of the Tiggy Bestmann collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "company-world",
+      "title": "Company in the garden",
+      "kind": "art",
+      "sourcePath": "assets/company-world.webp",
+      "sha256": "dad05dd9766e744b0b5e0d0a9c11a8d0f8b38376de0b5c72a0e2374bd2cea7cc",
+      "tags": [
+        "company",
+        "world"
+      ],
+      "alt": "Tiggy talks closely with two adult women, one visibly pregnant, at an art-filled rooftop gathering in Mexico City."
+    },
+    {
+      "key": "fool-mischief-v2",
+      "title": "Playful mischief",
+      "kind": "art",
+      "sourcePath": "assets/fool-mischief-v2.webp",
+      "sha256": "32889084ec30a3908e696802404260e6c7d95297cba8bcecf6c38ff59573e5aa",
+      "tags": [
+        "fool",
+        "mischief",
+        "v2"
+      ],
+      "alt": "Long-haired Tiggy laughs with adult friends as a woman playfully tilts his orange hat at an imagined outdoor festival."
+    },
+    {
+      "key": "memory-atlas-v2",
+      "title": "Memory atlas",
+      "kind": "art",
+      "sourcePath": "assets/memory-atlas-v2.webp",
+      "sha256": "2de4675766e14f88f9356b08edcae5b9818a52b281ac042b859a00697e8c2796",
+      "tags": [
+        "memory",
+        "atlas",
+        "v2"
+      ],
+      "alt": "Tiggy and two adult artists explore a place-and-memory timeline beside a globe and human digital twin in a bright harbour studio."
+    },
+    {
+      "key": "music-sway-v2",
+      "title": "Sway music session",
+      "kind": "art",
+      "sourcePath": "assets/music-sway-v2.webp",
+      "sha256": "389d77c68f9b6dda058782c10bb6fa452c73c9e521b995e8d0b58020b73bff56",
+      "tags": [
+        "music",
+        "sway",
+        "v2"
+      ],
+      "alt": "Tiggy experiments with an Audima Sway-inspired MIDI controller while two adult women, one visibly pregnant, enjoy the music in an imagined rehearsal space."
+    },
+    {
+      "key": "naukuchiatal-festival",
+      "title": "Naukuchiatal festival",
+      "kind": "art",
+      "sourcePath": "assets/naukuchiatal-festival.webp",
+      "sha256": "3c989a94a4573490216ad7fbc19db7578374ed8e395120122c7d16be622efa4a",
+      "tags": [
+        "naukuchiatal",
+        "festival"
+      ],
+      "alt": "Long-haired Tiggy and two adult Indian women, one visibly pregnant, laugh around an illuminated musical sculpture at an imagined lakeside arts festival in Naukuchiatal, with green hills, a stage and a lively crowd behind them."
+    },
+    {
+      "key": "opening-world",
+      "title": "Opening world",
+      "kind": "art",
+      "sourcePath": "assets/opening-world.webp",
+      "sha256": "ef48393f447c1576b95912c5b39a92249c7e1c7300464d414108e43e2c8772b6",
+      "tags": [
+        "opening",
+        "world"
+      ],
+      "alt": "Two adult women, one visibly pregnant, welcome the long-haired Tiggy at an Istanbul ferry landing and draw him into a lively conversation."
+    },
+    {
+      "key": "out-about-world",
+      "title": "Evening gathering",
+      "kind": "art",
+      "sourcePath": "assets/out-about-world.webp",
+      "sha256": "f210e9993932445926d96b920d8eaeadceeab39ac327bfdc14db9e93af7bb332",
+      "tags": [
+        "out",
+        "about",
+        "world"
+      ],
+      "alt": "Two adult Thai women invite Tiggy to an evening gathering beside a Bangkok canal and an arriving passenger boat."
+    },
+    {
+      "key": "retreat",
+      "title": "Retreat",
+      "kind": "art",
+      "sourcePath": "assets/retreat.webp",
+      "sha256": "351dd5125f545b48fd56cec1a96fa3674fa2cfb15c739369759f01c7ab5949aa",
+      "tags": [
+        "retreat"
+      ],
+      "alt": "A visibly pregnant adult woman shares a playful light sculpture with Tiggy and another participant at an imagined coastal Aura retreat in Goa."
+    },
+    {
+      "key": "water-photo-carry-v6",
+      "title": "Walking through the surf",
+      "kind": "art",
+      "sourcePath": "assets/water-photo-carry-v6.webp",
+      "sha256": "ece75c05399e6c35cebd7cc326e7be7f16911af9da9f051ab57426994657d00e",
+      "tags": [
+        "water",
+        "photo",
+        "carry",
+        "v6"
+      ],
+      "alt": "Long-haired Tiggy walks through shallow surf with two smiling adult women. Each carries a bodyboard under an arm and a pair of short swim flippers in the same hand. A blue-green wave peels behind them."
+    },
+    {
+      "key": "wayfinder",
+      "title": "Wayfinder",
+      "kind": "art",
+      "sourcePath": "assets/wayfinder.webp",
+      "sha256": "31c4ac2c8c9953215c1e2cb3e714878ab9621dd5ae62dffd1d3d14bdd1792a6b",
+      "tags": [
+        "wayfinder"
+      ],
+      "alt": "Brightly coloured sculptural archways lead along a sunny seaside festival walkway towards the ocean."
+    },
+    {
+      "key": "worldbuilding-festival-v2",
+      "title": "Worldbuilding festival",
+      "kind": "art",
+      "sourcePath": "assets/worldbuilding-festival-v2.webp",
+      "sha256": "a90cc0cb93bece05aff0474146f2557c6898b61a7c53ad5bf3359677c2e6932e",
+      "tags": [
+        "worldbuilding",
+        "festival",
+        "v2"
+      ],
+      "alt": "Tiggy and two adult worldbuilders, one visibly pregnant, share a civilisation model at an imagined future festival, with lunar and city simulations behind them."
+    }
+  ]
+}

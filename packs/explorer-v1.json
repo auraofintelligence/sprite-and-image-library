@@ -1,0 +1,194 @@
+{
+  "key": "explorer",
+  "edition": 3,
+  "version": 1,
+  "collection": "Explorer music video lab",
+  "project": "explorer-music-video-lab",
+  "source": "explorer-music-video-lab",
+  "commit": "789713021e583674784266240a28d86e85d7ea96",
+  "webroot": "",
+  "evidence": "README.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on explorer-music-video-lab by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/explorer-music-video-lab\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "music",
+    "video",
+    "animation",
+    "filmmaking",
+    "storyboard"
+  ],
+  "style": "Follow the framing and palette of the Explorer music video lab collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "hero-boundaries",
+      "title": "Creative boundaries",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-boundaries.webp",
+      "sha256": "fefb98f28169c954e5f0e62ae6dbef994b465d44a502d2e1c1a710e117e300a8",
+      "tags": [
+        "hero",
+        "boundaries"
+      ],
+      "alt": "Music video concept art for creative boundaries in a sunlit studio overlooking the coast."
+    },
+    {
+      "key": "hero-builder-clip-review",
+      "title": "Clip review",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-builder-clip-review.webp",
+      "sha256": "d3520851c511e468ce8b3f491bd4da2d990bf2498cae22f8859b15920b4f9545",
+      "tags": [
+        "hero",
+        "builder",
+        "clip",
+        "review"
+      ],
+      "alt": "Music video concept art for clip review in a sunlit studio overlooking the coast."
+    },
+    {
+      "key": "hero-builder-keyframe-shot",
+      "title": "Keyframe shot",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-builder-keyframe-shot.webp",
+      "sha256": "fc9cb9aff6a432e638f765ef8d87144a3eda39e0fc37f244e6c74829e8692c27",
+      "tags": [
+        "hero",
+        "builder",
+        "keyframe",
+        "shot"
+      ],
+      "alt": "Music video concept art for keyframe shot in a sunlit studio overlooking the coast."
+    },
+    {
+      "key": "hero-builder-release-plan",
+      "title": "Release plan",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-builder-release-plan.webp",
+      "sha256": "2161440662e3f43fbb13c851648cd6ad1bb9f5abcbdd81e83fcfcf1a45bb4d29",
+      "tags": [
+        "hero",
+        "builder",
+        "release",
+        "plan"
+      ],
+      "alt": "Music video concept art for release plan in a sunlit studio overlooking the coast."
+    },
+    {
+      "key": "hero-builder-song-seed",
+      "title": "Song seed",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-builder-song-seed.webp",
+      "sha256": "aa935c778c258015acb61a20d99557e925f9d793e812a275ab328ab09b6e6bce",
+      "tags": [
+        "hero",
+        "builder",
+        "song",
+        "seed"
+      ],
+      "alt": "Music video concept art for song seed in a sunlit studio overlooking the coast."
+    },
+    {
+      "key": "hero-builder-storyboard",
+      "title": "Storyboard",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-builder-storyboard.webp",
+      "sha256": "baf99c9ebedb9f6ea3762403d4a6c9e1ddfc41bd1ca90cb95c224e1b043c6cf0",
+      "tags": [
+        "hero",
+        "builder",
+        "storyboard"
+      ],
+      "alt": "Music video concept art for storyboard in a sunlit studio overlooking the coast."
+    },
+    {
+      "key": "hero-builder-visual-brief",
+      "title": "Visual brief",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-builder-visual-brief.webp",
+      "sha256": "fb3aacc09e052a059cce240733cff40d286a45762738e494713cd25a9335b303",
+      "tags": [
+        "hero",
+        "builder",
+        "visual",
+        "brief"
+      ],
+      "alt": "Music video concept art for visual brief in a sunlit studio overlooking the coast."
+    },
+    {
+      "key": "hero-builders",
+      "title": "Production tools",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-builders.webp",
+      "sha256": "a4e7a2fcf22a9e42c2bbd8f724f11c8fadbea9e4f0f56bfb01dbb69239a1435d",
+      "tags": [
+        "hero",
+        "builders"
+      ],
+      "alt": "Music video concept art for production tools in a sunlit studio overlooking the coast."
+    },
+    {
+      "key": "hero-ecosystem",
+      "title": "Connected studios",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-ecosystem.webp",
+      "sha256": "dca2bfcab6fa66ecd6c9c57010c22f912172155154438a9f34685337aa743fa3",
+      "tags": [
+        "hero",
+        "ecosystem"
+      ],
+      "alt": "Music video concept art for connected studios in a sunlit studio overlooking the coast."
+    },
+    {
+      "key": "hero-home",
+      "title": "Music video editing studio",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-home.webp",
+      "sha256": "0a427541ba88a5675d38eceb3507e12b1c5572c8020a0e3dde3a90640454220d",
+      "tags": [
+        "hero",
+        "home"
+      ],
+      "alt": "Music video concept art for music video editing studio in a sunlit studio overlooking the coast."
+    },
+    {
+      "key": "hero-questions",
+      "title": "Story workshop",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-questions.webp",
+      "sha256": "df4d23c400c118bcb2cf6a9858bf8c29017574345c2ea19c6b7e1eafa14fdc69",
+      "tags": [
+        "hero",
+        "questions"
+      ],
+      "alt": "Music video concept art for story workshop in a sunlit studio overlooking the coast."
+    },
+    {
+      "key": "hero-sources",
+      "title": "Production reference desk",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-sources.webp",
+      "sha256": "edfd53155a0eb7db3966b21abb43671a9706ce89fc119a196bb57fe99e72b843",
+      "tags": [
+        "hero",
+        "sources"
+      ],
+      "alt": "Music video concept art for production reference desk in a sunlit studio overlooking the coast."
+    },
+    {
+      "key": "hero-workflow",
+      "title": "Editing workflow",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-workflow.webp",
+      "sha256": "fd492e5fa85974740b086a96045e577e15b9758496e1d1398de1e510d975100f",
+      "tags": [
+        "hero",
+        "workflow"
+      ],
+      "alt": "Music video concept art for editing workflow in a sunlit studio overlooking the coast."
+    }
+  ]
+}

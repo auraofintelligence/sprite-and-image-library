@@ -1,0 +1,2342 @@
+{
+  "budget": 1000000000,
+  "warning": 800000000,
+  "originals": 214901842,
+  "previews": 34321048,
+  "count": 1171,
+  "encoder": "1-11.3.0-1.5.0",
+  "review": [
+    {
+      "id": "jra.workbench-journey@1",
+      "role": "file",
+      "bytes": 2286916,
+      "reason": "lossless",
+      "saving": 828616,
+      "webp": 166800,
+      "lossless": 1458300
+    },
+    {
+      "id": "jra.process@1",
+      "role": "file",
+      "bytes": 2793496,
+      "reason": "lossless",
+      "saving": 817542,
+      "webp": 307266,
+      "lossless": 1975954
+    },
+    {
+      "id": "jra.circular-use@1",
+      "role": "file",
+      "bytes": 2585109,
+      "reason": "lossless",
+      "saving": 726989,
+      "webp": 264496,
+      "lossless": 1858120
+    },
+    {
+      "id": "jra.hero@1",
+      "role": "file",
+      "bytes": 2494459,
+      "reason": "lossless",
+      "saving": 607331,
+      "webp": 276458,
+      "lossless": 1887128
+    },
+    {
+      "id": "p4a.p4a-workspace-tools-v1@1",
+      "role": "file",
+      "bytes": 1676266,
+      "reason": "lossless",
+      "saving": 465606,
+      "webp": 448474,
+      "lossless": 1210660
+    },
+    {
+      "id": "learning.course-builder@1",
+      "role": "file",
+      "bytes": 1651075,
+      "reason": "lossless",
+      "saving": 458447,
+      "webp": 108720,
+      "lossless": 1192628
+    },
+    {
+      "id": "map.business-services@1",
+      "role": "file",
+      "bytes": 904241,
+      "reason": "lossless",
+      "saving": 268507,
+      "webp": 190812,
+      "lossless": 635734
+    },
+    {
+      "id": "map.community-sports@1",
+      "role": "file",
+      "bytes": 950591,
+      "reason": "lossless",
+      "saving": 261655,
+      "webp": 221590,
+      "lossless": 688936
+    },
+    {
+      "id": "map.facilities-public@1",
+      "role": "file",
+      "bytes": 868146,
+      "reason": "lossless",
+      "saving": 254934,
+      "webp": 190022,
+      "lossless": 613212
+    },
+    {
+      "id": "p4a.p4a-civic-icons-v1@1",
+      "role": "file",
+      "bytes": 744760,
+      "reason": "lossless",
+      "saving": 175712,
+      "webp": 221524,
+      "lossless": 569048
+    },
+    {
+      "id": "straddie.retreat-lantern@1",
+      "role": "file",
+      "bytes": 592153,
+      "reason": "lossless",
+      "saving": 172691,
+      "webp": 129320,
+      "lossless": 419462
+    },
+    {
+      "id": "sandworm.island-ceramics@1",
+      "role": "file",
+      "bytes": 591806,
+      "reason": "webp",
+      "saving": 165540,
+      "webp": 426266,
+      "lossless": null
+    },
+    {
+      "id": "sandworm.ferry-hall@1",
+      "role": "file",
+      "bytes": 560060,
+      "reason": "webp",
+      "saving": 158782,
+      "webp": 401278,
+      "lossless": null
+    },
+    {
+      "id": "sandworm.terminal-cafe@1",
+      "role": "file",
+      "bytes": 574888,
+      "reason": "webp",
+      "saving": 156114,
+      "webp": 418774,
+      "lossless": null
+    },
+    {
+      "id": "straddie.field-trip-backpack@1",
+      "role": "file",
+      "bytes": 502523,
+      "reason": "lossless",
+      "saving": 153623,
+      "webp": 101024,
+      "lossless": 348900
+    },
+    {
+      "id": "sandworm.seafood-counter@1",
+      "role": "file",
+      "bytes": 581968,
+      "reason": "webp",
+      "saving": 153382,
+      "webp": 428586,
+      "lossless": null
+    },
+    {
+      "id": "carnival.mystery-doors@1",
+      "role": "file",
+      "bytes": 171073,
+      "reason": "webp",
+      "saving": 150081,
+      "webp": 20992,
+      "lossless": 122862
+    },
+    {
+      "id": "straddie.outdoor-presentation@1",
+      "role": "file",
+      "bytes": 485271,
+      "reason": "lossless",
+      "saving": 147881,
+      "webp": 118418,
+      "lossless": 337390
+    },
+    {
+      "id": "straddie.outdoor-cinema@1",
+      "role": "file",
+      "bytes": 478080,
+      "reason": "lossless",
+      "saving": 147668,
+      "webp": 89570,
+      "lossless": 330412
+    },
+    {
+      "id": "straddie.holiday-cottage@1",
+      "role": "file",
+      "bytes": 496910,
+      "reason": "lossless",
+      "saving": 144872,
+      "webp": 103622,
+      "lossless": 352038
+    },
+    {
+      "id": "straddie.living-earth@1",
+      "role": "file",
+      "bytes": 482224,
+      "reason": "lossless",
+      "saving": 144308,
+      "webp": 108106,
+      "lossless": 337916
+    },
+    {
+      "id": "carnival.postcard-pair@1",
+      "role": "file",
+      "bytes": 159416,
+      "reason": "webp",
+      "saving": 140466,
+      "webp": 18950,
+      "lossless": 117476
+    },
+    {
+      "id": "straddie.evidence-lens@1",
+      "role": "file",
+      "bytes": 432990,
+      "reason": "lossless",
+      "saving": 140072,
+      "webp": 81260,
+      "lossless": 292918
+    },
+    {
+      "id": "straddie.bread-for-two@1",
+      "role": "file",
+      "bytes": 438063,
+      "reason": "lossless",
+      "saving": 138411,
+      "webp": 78596,
+      "lossless": 299652
+    },
+    {
+      "id": "straddie.connected-campus@1",
+      "role": "file",
+      "bytes": 441299,
+      "reason": "lossless",
+      "saving": 136587,
+      "webp": 88638,
+      "lossless": 304712
+    },
+    {
+      "id": "carnival.lucky-ticket@1",
+      "role": "file",
+      "bytes": 155929,
+      "reason": "webp",
+      "saving": 134375,
+      "webp": 21554,
+      "lossless": 107600
+    },
+    {
+      "id": "straddie.fishing-tackle@1",
+      "role": "file",
+      "bytes": 414429,
+      "reason": "lossless",
+      "saving": 134213,
+      "webp": 86138,
+      "lossless": 280216
+    },
+    {
+      "id": "notice.grants-ledger@1",
+      "role": "file",
+      "bytes": 169018,
+      "reason": "webp",
+      "saving": 133312,
+      "webp": 35706,
+      "lossless": 122944
+    },
+    {
+      "id": "straddie.coastal-geology@1",
+      "role": "file",
+      "bytes": 427183,
+      "reason": "lossless",
+      "saving": 132559,
+      "webp": 89372,
+      "lossless": 294624
+    },
+    {
+      "id": "notice.radio-mast@1",
+      "role": "file",
+      "bytes": 180355,
+      "reason": "webp",
+      "saving": 132089,
+      "webp": 48266,
+      "lossless": 141318
+    },
+    {
+      "id": "notice.street-kiosk@1",
+      "role": "file",
+      "bytes": 161063,
+      "reason": "webp",
+      "saving": 131749,
+      "webp": 29314,
+      "lossless": 114546
+    },
+    {
+      "id": "carnival.bell-striker@1",
+      "role": "file",
+      "bytes": 149316,
+      "reason": "webp",
+      "saving": 131290,
+      "webp": 18026,
+      "lossless": 107472
+    },
+    {
+      "id": "straddie.community-shopfronts@1",
+      "role": "file",
+      "bytes": 408336,
+      "reason": "lossless",
+      "saving": 131028,
+      "webp": 86174,
+      "lossless": 277308
+    },
+    {
+      "id": "straddie.lunar-observatory@1",
+      "role": "file",
+      "bytes": 412425,
+      "reason": "lossless",
+      "saving": 130599,
+      "webp": 81580,
+      "lossless": 281826
+    },
+    {
+      "id": "straddie.digital-coastline@1",
+      "role": "file",
+      "bytes": 420097,
+      "reason": "lossless",
+      "saving": 129615,
+      "webp": 86326,
+      "lossless": 290482
+    },
+    {
+      "id": "straddie.shared-picnic-table@1",
+      "role": "file",
+      "bytes": 437343,
+      "reason": "lossless",
+      "saving": 129593,
+      "webp": 96158,
+      "lossless": 307750
+    },
+    {
+      "id": "straddie.coastal-field-station@1",
+      "role": "file",
+      "bytes": 392797,
+      "reason": "lossless",
+      "saving": 129211,
+      "webp": 87686,
+      "lossless": 263586
+    },
+    {
+      "id": "notice.video-recorder@1",
+      "role": "file",
+      "bytes": 165805,
+      "reason": "webp",
+      "saving": 128905,
+      "webp": 36900,
+      "lossless": 119718
+    },
+    {
+      "id": "learning.lesson-preview@1",
+      "role": "file",
+      "bytes": 140457,
+      "reason": "webp",
+      "saving": 128847,
+      "webp": 11610,
+      "lossless": 103102
+    },
+    {
+      "id": "straddie.open-sketchbook@1",
+      "role": "file",
+      "bytes": 409824,
+      "reason": "lossless",
+      "saving": 128694,
+      "webp": 79368,
+      "lossless": 281130
+    },
+    {
+      "id": "straddie.lighthouse-and-ferry@1",
+      "role": "file",
+      "bytes": 426257,
+      "reason": "lossless",
+      "saving": 127623,
+      "webp": 86524,
+      "lossless": 298634
+    },
+    {
+      "id": "straddie.mind-and-journal@1",
+      "role": "file",
+      "bytes": 400078,
+      "reason": "lossless",
+      "saving": 126816,
+      "webp": 63860,
+      "lossless": 273262
+    },
+    {
+      "id": "carnival.coin-toss@1",
+      "role": "file",
+      "bytes": 145768,
+      "reason": "webp",
+      "saving": 126586,
+      "webp": 19182,
+      "lossless": 99362
+    },
+    {
+      "id": "straddie.verandah-at-dusk@1",
+      "role": "file",
+      "bytes": 405500,
+      "reason": "lossless",
+      "saving": 125792,
+      "webp": 81242,
+      "lossless": 279708
+    },
+    {
+      "id": "learning.course-settings@1",
+      "role": "file",
+      "bytes": 133416,
+      "reason": "webp",
+      "saving": 125244,
+      "webp": 8172,
+      "lossless": 97946
+    },
+    {
+      "id": "straddie.vinyl-picnic@1",
+      "role": "file",
+      "bytes": 383119,
+      "reason": "lossless",
+      "saving": 123713,
+      "webp": 80804,
+      "lossless": 259406
+    },
+    {
+      "id": "straddie.island-radio-dish@1",
+      "role": "file",
+      "bytes": 404984,
+      "reason": "lossless",
+      "saving": 123450,
+      "webp": 90824,
+      "lossless": 281534
+    },
+    {
+      "id": "straddie.beach-paddles@1",
+      "role": "file",
+      "bytes": 364315,
+      "reason": "lossless",
+      "saving": 123133,
+      "webp": 68464,
+      "lossless": 241182
+    },
+    {
+      "id": "straddie.island-keepsakes@1",
+      "role": "file",
+      "bytes": 357935,
+      "reason": "lossless",
+      "saving": 122897,
+      "webp": 57786,
+      "lossless": 235038
+    },
+    {
+      "id": "learning.volunteer-vest@1",
+      "role": "file",
+      "bytes": 133147,
+      "reason": "webp",
+      "saving": 121929,
+      "webp": 11218,
+      "lossless": 100256
+    },
+    {
+      "id": "straddie.story-studio@1",
+      "role": "file",
+      "bytes": 404201,
+      "reason": "lossless",
+      "saving": 121595,
+      "webp": 69324,
+      "lossless": 282606
+    },
+    {
+      "id": "straddie.games-and-film@1",
+      "role": "file",
+      "bytes": 424485,
+      "reason": "lossless",
+      "saving": 121495,
+      "webp": 82502,
+      "lossless": 302990
+    },
+    {
+      "id": "straddie.sports-journal@1",
+      "role": "file",
+      "bytes": 368822,
+      "reason": "lossless",
+      "saving": 121380,
+      "webp": 69248,
+      "lossless": 247442
+    },
+    {
+      "id": "straddie.shell-field-journal@1",
+      "role": "file",
+      "bytes": 381447,
+      "reason": "lossless",
+      "saving": 120421,
+      "webp": 71988,
+      "lossless": 261026
+    },
+    {
+      "id": "learning.writing-notebook@1",
+      "role": "file",
+      "bytes": 130956,
+      "reason": "webp",
+      "saving": 120386,
+      "webp": 10570,
+      "lossless": 97112
+    },
+    {
+      "id": "straddie.starlight-cinema@1",
+      "role": "file",
+      "bytes": 374713,
+      "reason": "lossless",
+      "saving": 119999,
+      "webp": 73838,
+      "lossless": 254714
+    },
+    {
+      "id": "notice.review-clipboard@1",
+      "role": "file",
+      "bytes": 148190,
+      "reason": "webp",
+      "saving": 119858,
+      "webp": 28332,
+      "lossless": 106104
+    },
+    {
+      "id": "straddie.ai-workshop-desk@1",
+      "role": "file",
+      "bytes": 414352,
+      "reason": "lossless",
+      "saving": 119574,
+      "webp": 88596,
+      "lossless": 294778
+    },
+    {
+      "id": "learning.folder-handover@1",
+      "role": "file",
+      "bytes": 129049,
+      "reason": "webp",
+      "saving": 118997,
+      "webp": 10052,
+      "lossless": 96892
+    },
+    {
+      "id": "straddie.beach-chairs@1",
+      "role": "file",
+      "bytes": 364713,
+      "reason": "lossless",
+      "saving": 118913,
+      "webp": 65894,
+      "lossless": 245800
+    },
+    {
+      "id": "learning.lesson-library@1",
+      "role": "file",
+      "bytes": 124205,
+      "reason": "webp",
+      "saving": 118323,
+      "webp": 5882,
+      "lossless": 92580
+    },
+    {
+      "id": "carnival.coconut-shy@1",
+      "role": "file",
+      "bytes": 135684,
+      "reason": "webp",
+      "saving": 118240,
+      "webp": 17444,
+      "lossless": 95618
+    },
+    {
+      "id": "straddie.wildflower-globe@1",
+      "role": "file",
+      "bytes": 432754,
+      "reason": "lossless",
+      "saving": 118070,
+      "webp": 101000,
+      "lossless": 314684
+    },
+    {
+      "id": "learning.question-cards@1",
+      "role": "file",
+      "bytes": 128739,
+      "reason": "webp",
+      "saving": 118025,
+      "webp": 10714,
+      "lossless": 95444
+    },
+    {
+      "id": "learning.assessment-badge@1",
+      "role": "file",
+      "bytes": 127217,
+      "reason": "webp",
+      "saving": 117987,
+      "webp": 9230,
+      "lossless": 92952
+    },
+    {
+      "id": "straddie.boatbuilding-bench@1",
+      "role": "file",
+      "bytes": 369086,
+      "reason": "lossless",
+      "saving": 117984,
+      "webp": 80170,
+      "lossless": 251102
+    },
+    {
+      "id": "straddie.books-and-scales@1",
+      "role": "file",
+      "bytes": 389834,
+      "reason": "lossless",
+      "saving": 117868,
+      "webp": 74796,
+      "lossless": 271966
+    },
+    {
+      "id": "sire.writer@1",
+      "role": "file",
+      "bytes": 364452,
+      "reason": "webp",
+      "saving": 116738,
+      "webp": 247714,
+      "lossless": null
+    },
+    {
+      "id": "learning.video-camera@1",
+      "role": "file",
+      "bytes": 123858,
+      "reason": "webp",
+      "saving": 115824,
+      "webp": 8034,
+      "lossless": 89192
+    },
+    {
+      "id": "straddie.conversation-cups@1",
+      "role": "file",
+      "bytes": 378294,
+      "reason": "lossless",
+      "saving": 115474,
+      "webp": 77044,
+      "lossless": 262820
+    },
+    {
+      "id": "learning.practical-checklist@1",
+      "role": "file",
+      "bytes": 124056,
+      "reason": "webp",
+      "saving": 115236,
+      "webp": 8820,
+      "lossless": 91320
+    },
+    {
+      "id": "learning.screen-capture@1",
+      "role": "file",
+      "bytes": 124220,
+      "reason": "webp",
+      "saving": 115024,
+      "webp": 9196,
+      "lossless": 96180
+    },
+    {
+      "id": "sandy.partly-cloudy@1",
+      "role": "file",
+      "bytes": 136256,
+      "reason": "webp",
+      "saving": 114650,
+      "webp": 21606,
+      "lossless": 92794
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-36@1",
+      "role": "file",
+      "bytes": 146630,
+      "reason": "webp",
+      "saving": 114448,
+      "webp": 32182,
+      "lossless": 100112
+    },
+    {
+      "id": "sandy.sunny-sky@1",
+      "role": "file",
+      "bytes": 135437,
+      "reason": "webp",
+      "saving": 114191,
+      "webp": 21246,
+      "lossless": 93096
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-48@1",
+      "role": "file",
+      "bytes": 146015,
+      "reason": "webp",
+      "saving": 113741,
+      "webp": 32274,
+      "lossless": 100066
+    },
+    {
+      "id": "notice.backup-battery@1",
+      "role": "file",
+      "bytes": 144845,
+      "reason": "webp",
+      "saving": 113313,
+      "webp": 31532,
+      "lossless": 104882
+    },
+    {
+      "id": "straddie.film-night-tv@1",
+      "role": "file",
+      "bytes": 373107,
+      "reason": "lossless",
+      "saving": 112649,
+      "webp": 68454,
+      "lossless": 260458
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-25@1",
+      "role": "file",
+      "bytes": 144258,
+      "reason": "webp",
+      "saving": 112600,
+      "webp": 31658,
+      "lossless": 98214
+    },
+    {
+      "id": "notice.island-map@1",
+      "role": "file",
+      "bytes": 139391,
+      "reason": "webp",
+      "saving": 112557,
+      "webp": 26834,
+      "lossless": 105030
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-40@1",
+      "role": "file",
+      "bytes": 144187,
+      "reason": "webp",
+      "saving": 111979,
+      "webp": 32208,
+      "lossless": 96906
+    },
+    {
+      "id": "notice.island-ferry@1",
+      "role": "file",
+      "bytes": 143881,
+      "reason": "webp",
+      "saving": 111607,
+      "webp": 32274,
+      "lossless": 108318
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-35@1",
+      "role": "file",
+      "bytes": 142020,
+      "reason": "webp",
+      "saving": 111320,
+      "webp": 30700,
+      "lossless": 95888
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-47@1",
+      "role": "file",
+      "bytes": 141726,
+      "reason": "webp",
+      "saving": 111300,
+      "webp": 30426,
+      "lossless": 95538
+    },
+    {
+      "id": "learning.ai-pencil@1",
+      "role": "file",
+      "bytes": 118804,
+      "reason": "webp",
+      "saving": 111098,
+      "webp": 7706,
+      "lossless": 88598
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-39@1",
+      "role": "file",
+      "bytes": 141853,
+      "reason": "webp",
+      "saving": 110775,
+      "webp": 31078,
+      "lossless": 93468
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-44@1",
+      "role": "file",
+      "bytes": 141964,
+      "reason": "webp",
+      "saving": 110524,
+      "webp": 31440,
+      "lossless": 97178
+    },
+    {
+      "id": "sandy.clubhouse@1",
+      "role": "file",
+      "bytes": 388272,
+      "reason": "lossless",
+      "saving": 110430,
+      "webp": 68758,
+      "lossless": 277842
+    },
+    {
+      "id": "sandy.thunderstorm@1",
+      "role": "file",
+      "bytes": 132607,
+      "reason": "webp",
+      "saving": 110397,
+      "webp": 22210,
+      "lossless": 91608
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-37@1",
+      "role": "file",
+      "bytes": 139669,
+      "reason": "webp",
+      "saving": 109911,
+      "webp": 29758,
+      "lossless": 92312
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-32@1",
+      "role": "file",
+      "bytes": 140783,
+      "reason": "webp",
+      "saving": 109725,
+      "webp": 31058,
+      "lossless": 93766
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-41@1",
+      "role": "file",
+      "bytes": 140874,
+      "reason": "webp",
+      "saving": 109682,
+      "webp": 31192,
+      "lossless": 95440
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-43@1",
+      "role": "file",
+      "bytes": 139720,
+      "reason": "webp",
+      "saving": 109464,
+      "webp": 30256,
+      "lossless": 92994
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-34@1",
+      "role": "file",
+      "bytes": 140189,
+      "reason": "webp",
+      "saving": 109317,
+      "webp": 30872,
+      "lossless": 94564
+    },
+    {
+      "id": "p4a.connected-ideas-icons@1",
+      "role": "file",
+      "bytes": 398363,
+      "reason": "lossless",
+      "saving": 108525,
+      "webp": 61906,
+      "lossless": 289838
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-46@1",
+      "role": "file",
+      "bytes": 138330,
+      "reason": "webp",
+      "saving": 108494,
+      "webp": 29836,
+      "lossless": 94286
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-29@1",
+      "role": "file",
+      "bytes": 138266,
+      "reason": "webp",
+      "saving": 108468,
+      "webp": 29798,
+      "lossless": 93320
+    },
+    {
+      "id": "straddie.island-board-game@1",
+      "role": "file",
+      "bytes": 363103,
+      "reason": "lossless",
+      "saving": 108405,
+      "webp": 67332,
+      "lossless": 254698
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-31@1",
+      "role": "file",
+      "bytes": 138500,
+      "reason": "webp",
+      "saving": 108200,
+      "webp": 30300,
+      "lossless": 93538
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-27@1",
+      "role": "file",
+      "bytes": 138304,
+      "reason": "webp",
+      "saving": 108174,
+      "webp": 30130,
+      "lossless": 93146
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-26@1",
+      "role": "file",
+      "bytes": 138727,
+      "reason": "webp",
+      "saving": 108133,
+      "webp": 30594,
+      "lossless": 94916
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-42@1",
+      "role": "file",
+      "bytes": 137873,
+      "reason": "webp",
+      "saving": 108061,
+      "webp": 29812,
+      "lossless": 93750
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-03@1",
+      "role": "file",
+      "bytes": 138208,
+      "reason": "webp",
+      "saving": 108018,
+      "webp": 30190,
+      "lossless": 91054
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-21@1",
+      "role": "file",
+      "bytes": 137421,
+      "reason": "webp",
+      "saving": 107761,
+      "webp": 29660,
+      "lossless": 91954
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-30@1",
+      "role": "file",
+      "bytes": 137552,
+      "reason": "webp",
+      "saving": 107446,
+      "webp": 30106,
+      "lossless": 91830
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-17@1",
+      "role": "file",
+      "bytes": 136118,
+      "reason": "webp",
+      "saving": 107408,
+      "webp": 28710,
+      "lossless": 91484
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-04@1",
+      "role": "file",
+      "bytes": 136803,
+      "reason": "webp",
+      "saving": 107381,
+      "webp": 29422,
+      "lossless": 91520
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-18@1",
+      "role": "file",
+      "bytes": 137176,
+      "reason": "webp",
+      "saving": 107370,
+      "webp": 29806,
+      "lossless": 91856
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-08@1",
+      "role": "file",
+      "bytes": 136921,
+      "reason": "webp",
+      "saving": 107339,
+      "webp": 29582,
+      "lossless": 93040
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-28@1",
+      "role": "file",
+      "bytes": 136895,
+      "reason": "webp",
+      "saving": 107321,
+      "webp": 29574,
+      "lossless": 92634
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-38@1",
+      "role": "file",
+      "bytes": 136440,
+      "reason": "webp",
+      "saving": 107300,
+      "webp": 29140,
+      "lossless": 91790
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-45@1",
+      "role": "file",
+      "bytes": 137195,
+      "reason": "webp",
+      "saving": 107211,
+      "webp": 29984,
+      "lossless": 93006
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-33@1",
+      "role": "file",
+      "bytes": 136693,
+      "reason": "webp",
+      "saving": 107071,
+      "webp": 29622,
+      "lossless": 90672
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-20@1",
+      "role": "file",
+      "bytes": 136807,
+      "reason": "webp",
+      "saving": 106923,
+      "webp": 29884,
+      "lossless": 92756
+    },
+    {
+      "id": "straddie.ferry-terminal@1",
+      "role": "file",
+      "bytes": 350350,
+      "reason": "lossless",
+      "saving": 106882,
+      "webp": 66560,
+      "lossless": 243468
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-15@1",
+      "role": "file",
+      "bytes": 136092,
+      "reason": "webp",
+      "saving": 106704,
+      "webp": 29388,
+      "lossless": 92498
+    },
+    {
+      "id": "straddie.prism-and-signals@1",
+      "role": "file",
+      "bytes": 350573,
+      "reason": "lossless",
+      "saving": 106479,
+      "webp": 65856,
+      "lossless": 244094
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-19@1",
+      "role": "file",
+      "bytes": 136144,
+      "reason": "webp",
+      "saving": 106446,
+      "webp": 29698,
+      "lossless": 90354
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-16@1",
+      "role": "file",
+      "bytes": 136290,
+      "reason": "webp",
+      "saving": 106308,
+      "webp": 29982,
+      "lossless": 92486
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-09@1",
+      "role": "file",
+      "bytes": 135370,
+      "reason": "webp",
+      "saving": 106030,
+      "webp": 29340,
+      "lossless": 92232
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-05@1",
+      "role": "file",
+      "bytes": 135350,
+      "reason": "webp",
+      "saving": 106010,
+      "webp": 29340,
+      "lossless": 90010
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-22@1",
+      "role": "file",
+      "bytes": 135589,
+      "reason": "webp",
+      "saving": 105985,
+      "webp": 29604,
+      "lossless": 91764
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-06@1",
+      "role": "file",
+      "bytes": 135278,
+      "reason": "webp",
+      "saving": 105966,
+      "webp": 29312,
+      "lossless": 90942
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-02@1",
+      "role": "file",
+      "bytes": 135364,
+      "reason": "webp",
+      "saving": 105872,
+      "webp": 29492,
+      "lossless": 90618
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-07@1",
+      "role": "file",
+      "bytes": 135142,
+      "reason": "webp",
+      "saving": 105652,
+      "webp": 29490,
+      "lossless": 89834
+    },
+    {
+      "id": "straddie.beach-volleyball@1",
+      "role": "file",
+      "bytes": 336845,
+      "reason": "lossless",
+      "saving": 104977,
+      "webp": 78448,
+      "lossless": 231868
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-11@1",
+      "role": "file",
+      "bytes": 133062,
+      "reason": "webp",
+      "saving": 104750,
+      "webp": 28312,
+      "lossless": 90238
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-24@1",
+      "role": "file",
+      "bytes": 133273,
+      "reason": "webp",
+      "saving": 104149,
+      "webp": 29124,
+      "lossless": 89406
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-23@1",
+      "role": "file",
+      "bytes": 133150,
+      "reason": "webp",
+      "saving": 104092,
+      "webp": 29058,
+      "lossless": 89358
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-12@1",
+      "role": "file",
+      "bytes": 132242,
+      "reason": "webp",
+      "saving": 104084,
+      "webp": 28158,
+      "lossless": 89768
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-01@1",
+      "role": "file",
+      "bytes": 132607,
+      "reason": "webp",
+      "saving": 103855,
+      "webp": 28752,
+      "lossless": 88648
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-14@1",
+      "role": "file",
+      "bytes": 132047,
+      "reason": "webp",
+      "saving": 103533,
+      "webp": 28514,
+      "lossless": 90244
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-10@1",
+      "role": "file",
+      "bytes": 131448,
+      "reason": "webp",
+      "saving": 103094,
+      "webp": 28354,
+      "lossless": 90394
+    },
+    {
+      "id": "straddie.puzzle-desk-lamp@1",
+      "role": "file",
+      "bytes": 338491,
+      "reason": "lossless",
+      "saving": 102805,
+      "webp": 69736,
+      "lossless": 235686
+    },
+    {
+      "id": "fishing.finnius-full-body-frame-13@1",
+      "role": "file",
+      "bytes": 130649,
+      "reason": "webp",
+      "saving": 102585,
+      "webp": 28064,
+      "lossless": 88640
+    },
+    {
+      "id": "carnival.fortune-cookie@1",
+      "role": "file",
+      "bytes": 113688,
+      "reason": "webp",
+      "saving": 101052,
+      "webp": 12636,
+      "lossless": 82912
+    },
+    {
+      "id": "sandy.crescent-moon@1",
+      "role": "file",
+      "bytes": 117789,
+      "reason": "webp",
+      "saving": 100171,
+      "webp": 17618,
+      "lossless": 83928
+    },
+    {
+      "id": "p4a.aura-genesis-geode@1",
+      "role": "file",
+      "bytes": 124558,
+      "reason": "webp",
+      "saving": 100072,
+      "webp": 24486,
+      "lossless": 88122
+    },
+    {
+      "id": "carnival.shell-shuffle@1",
+      "role": "file",
+      "bytes": 109549,
+      "reason": "webp",
+      "saving": 96987,
+      "webp": 12562,
+      "lossless": 74734
+    },
+    {
+      "id": "carnival.ring-toss@1",
+      "role": "file",
+      "bytes": 110375,
+      "reason": "webp",
+      "saving": 96931,
+      "webp": 13444,
+      "lossless": 79320
+    },
+    {
+      "id": "straddie.project-roundtable@1",
+      "role": "file",
+      "bytes": 309595,
+      "reason": "lossless",
+      "saving": 96809,
+      "webp": 61898,
+      "lossless": 212786
+    },
+    {
+      "id": "carnival.duck-pond@1",
+      "role": "file",
+      "bytes": 108975,
+      "reason": "webp",
+      "saving": 96681,
+      "webp": 12294,
+      "lossless": 79526
+    },
+    {
+      "id": "sandy.rain-cloud@1",
+      "role": "file",
+      "bytes": 115475,
+      "reason": "webp",
+      "saving": 96139,
+      "webp": 19336,
+      "lossless": 76310
+    },
+    {
+      "id": "notice.mobile-phone@1",
+      "role": "file",
+      "bytes": 119041,
+      "reason": "webp",
+      "saving": 95915,
+      "webp": 23126,
+      "lossless": 85412
+    },
+    {
+      "id": "straddie.pocket-ai-projector@1",
+      "role": "file",
+      "bytes": 299842,
+      "reason": "lossless",
+      "saving": 95402,
+      "webp": 63902,
+      "lossless": 204440
+    },
+    {
+      "id": "straddie.cinema-armchair@1",
+      "role": "file",
+      "bytes": 304251,
+      "reason": "lossless",
+      "saving": 94927,
+      "webp": 54712,
+      "lossless": 209324
+    },
+    {
+      "id": "straddie.amethyst-key@1",
+      "role": "file",
+      "bytes": 327990,
+      "reason": "lossless",
+      "saving": 94708,
+      "webp": 57812,
+      "lossless": 233282
+    },
+    {
+      "id": "escape.sitemap@1",
+      "role": "file",
+      "bytes": 466116,
+      "reason": "webp",
+      "saving": 94274,
+      "webp": 371842,
+      "lossless": null
+    },
+    {
+      "id": "straddie.salon-armchairs@1",
+      "role": "file",
+      "bytes": 295522,
+      "reason": "lossless",
+      "saving": 93682,
+      "webp": 60566,
+      "lossless": 201840
+    },
+    {
+      "id": "carnival.dice-duel@1",
+      "role": "file",
+      "bytes": 103126,
+      "reason": "webp",
+      "saving": 93356,
+      "webp": 9770,
+      "lossless": 71734
+    },
+    {
+      "id": "notice.pinned-notice@1",
+      "role": "file",
+      "bytes": 116804,
+      "reason": "webp",
+      "saving": 93078,
+      "webp": 23726,
+      "lossless": 82096
+    },
+    {
+      "id": "sandy.club-stall@1",
+      "role": "file",
+      "bytes": 109554,
+      "reason": "webp",
+      "saving": 92344,
+      "webp": 17210,
+      "lossless": 72944
+    },
+    {
+      "id": "mobility.everyday-journeys@1",
+      "role": "file",
+      "bytes": 366610,
+      "reason": "webp",
+      "saving": 91510,
+      "webp": 275100,
+      "lossless": null
+    },
+    {
+      "id": "straddie.sunset-guitar@1",
+      "role": "file",
+      "bytes": 288378,
+      "reason": "lossless",
+      "saving": 90606,
+      "webp": 55318,
+      "lossless": 197772
+    },
+    {
+      "id": "tiggy.naukuchiatal-festival@1",
+      "role": "file",
+      "bytes": 391470,
+      "reason": "webp",
+      "saving": 90218,
+      "webp": 301252,
+      "lossless": null
+    },
+    {
+      "id": "straddie.film-projector@1",
+      "role": "file",
+      "bytes": 301923,
+      "reason": "lossless",
+      "saving": 89591,
+      "webp": 55040,
+      "lossless": 212332
+    },
+    {
+      "id": "straddie.map-and-compass@1",
+      "role": "file",
+      "bytes": 302353,
+      "reason": "lossless",
+      "saving": 89257,
+      "webp": 50888,
+      "lossless": 213096
+    },
+    {
+      "id": "straddie.workshop-cabin@1",
+      "role": "file",
+      "bytes": 320895,
+      "reason": "lossless",
+      "saving": 89119,
+      "webp": 56748,
+      "lossless": 231776
+    },
+    {
+      "id": "sandy.club-plan@1",
+      "role": "file",
+      "bytes": 310350,
+      "reason": "lossless",
+      "saving": 88778,
+      "webp": 46138,
+      "lossless": 221572
+    },
+    {
+      "id": "sandy.club-calendar@1",
+      "role": "file",
+      "bytes": 104731,
+      "reason": "webp",
+      "saving": 87919,
+      "webp": 16812,
+      "lossless": 72304
+    },
+    {
+      "id": "notice.tv-display@1",
+      "role": "file",
+      "bytes": 106302,
+      "reason": "webp",
+      "saving": 87606,
+      "webp": 18696,
+      "lossless": 77120
+    },
+    {
+      "id": "sandy.beach-cinema@1",
+      "role": "file",
+      "bytes": 317317,
+      "reason": "lossless",
+      "saving": 87169,
+      "webp": 49870,
+      "lossless": 230148
+    },
+    {
+      "id": "carnival.prize-crane@1",
+      "role": "file",
+      "bytes": 97616,
+      "reason": "webp",
+      "saving": 86254,
+      "webp": 11362,
+      "lossless": 68908
+    },
+    {
+      "id": "straddie.island-ferry@1",
+      "role": "file",
+      "bytes": 301283,
+      "reason": "lossless",
+      "saving": 85559,
+      "webp": 64240,
+      "lossless": 215724
+    },
+    {
+      "id": "carnival.balloon-mixer@1",
+      "role": "file",
+      "bytes": 93309,
+      "reason": "webp",
+      "saving": 84485,
+      "webp": 8824,
+      "lossless": 64210
+    },
+    {
+      "id": "p4a.budget-planner@1",
+      "role": "file",
+      "bytes": 110228,
+      "reason": "webp",
+      "saving": 83810,
+      "webp": 26418,
+      "lossless": 79158
+    },
+    {
+      "id": "sandy.sunset-envelope@1",
+      "role": "file",
+      "bytes": 96095,
+      "reason": "webp",
+      "saving": 83637,
+      "webp": 12458,
+      "lossless": 63694
+    },
+    {
+      "id": "sandy.session-checklist@1",
+      "role": "file",
+      "bytes": 98399,
+      "reason": "webp",
+      "saving": 83059,
+      "webp": 15340,
+      "lossless": 66596
+    },
+    {
+      "id": "sandy.sports-equipment@1",
+      "role": "file",
+      "bytes": 331714,
+      "reason": "lossless",
+      "saving": 82594,
+      "webp": 47482,
+      "lossless": 249120
+    },
+    {
+      "id": "straddie.council-table@1",
+      "role": "file",
+      "bytes": 274089,
+      "reason": "lossless",
+      "saving": 81949,
+      "webp": 51530,
+      "lossless": 192140
+    },
+    {
+      "id": "sandy.volunteer-tent@1",
+      "role": "file",
+      "bytes": 97747,
+      "reason": "webp",
+      "saving": 81757,
+      "webp": 15990,
+      "lossless": 65640
+    },
+    {
+      "id": "p4a.toolbox@1",
+      "role": "file",
+      "bytes": 107021,
+      "reason": "webp",
+      "saving": 81591,
+      "webp": 25430,
+      "lossless": 75718
+    },
+    {
+      "id": "p4a.merchandise@1",
+      "role": "file",
+      "bytes": 113655,
+      "reason": "webp",
+      "saving": 81155,
+      "webp": 32500,
+      "lossless": 80216
+    },
+    {
+      "id": "sandy.net-setup@1",
+      "role": "file",
+      "bytes": 300118,
+      "reason": "lossless",
+      "saving": 80284,
+      "webp": 36496,
+      "lossless": 219834
+    },
+    {
+      "id": "sandy.event-crew@1",
+      "role": "file",
+      "bytes": 97038,
+      "reason": "webp",
+      "saving": 80156,
+      "webp": 16882,
+      "lossless": 66258
+    },
+    {
+      "id": "sire.shared-table-evening@1",
+      "role": "file",
+      "bytes": 387002,
+      "reason": "webp",
+      "saving": 79978,
+      "webp": 307024,
+      "lossless": null
+    },
+    {
+      "id": "straddie.golden-question@1",
+      "role": "file",
+      "bytes": 248836,
+      "reason": "lossless",
+      "saving": 79330,
+      "webp": 43530,
+      "lossless": 169506
+    },
+    {
+      "id": "p4a.site-settings@1",
+      "role": "file",
+      "bytes": 106104,
+      "reason": "webp",
+      "saving": 79160,
+      "webp": 26944,
+      "lossless": 74606
+    },
+    {
+      "id": "mobility.take-part@1",
+      "role": "file",
+      "bytes": 316038,
+      "reason": "webp",
+      "saving": 77828,
+      "webp": 238210,
+      "lossless": null
+    },
+    {
+      "id": "sandy.overcast-sky@1",
+      "role": "file",
+      "bytes": 93517,
+      "reason": "webp",
+      "saving": 77463,
+      "webp": 16054,
+      "lossless": 61804
+    },
+    {
+      "id": "sire.theatre-reception@1",
+      "role": "file",
+      "bytes": 340396,
+      "reason": "webp",
+      "saving": 77156,
+      "webp": 263240,
+      "lossless": null
+    },
+    {
+      "id": "escape.finance@1",
+      "role": "file",
+      "bytes": 374096,
+      "reason": "webp",
+      "saving": 77134,
+      "webp": 296962,
+      "lossless": null
+    },
+    {
+      "id": "escape.renewal@1",
+      "role": "file",
+      "bytes": 369716,
+      "reason": "webp",
+      "saving": 76622,
+      "webp": 293094,
+      "lossless": null
+    },
+    {
+      "id": "sandy.sand-paddles@1",
+      "role": "file",
+      "bytes": 286971,
+      "reason": "lossless",
+      "saving": 76437,
+      "webp": 39722,
+      "lossless": 210534
+    },
+    {
+      "id": "p4a.treasury-ledger@1",
+      "role": "file",
+      "bytes": 111589,
+      "reason": "webp",
+      "saving": 76321,
+      "webp": 35268,
+      "lossless": 81194
+    },
+    {
+      "id": "escape.economics@1",
+      "role": "file",
+      "bytes": 356272,
+      "reason": "webp",
+      "saving": 76064,
+      "webp": 280208,
+      "lossless": null
+    },
+    {
+      "id": "sandy.volleyball-trio@1",
+      "role": "file",
+      "bytes": 89733,
+      "reason": "webp",
+      "saving": 76045,
+      "webp": 13688,
+      "lossless": 61246
+    },
+    {
+      "id": "escape.partnerships@1",
+      "role": "file",
+      "bytes": 342056,
+      "reason": "webp",
+      "saving": 75990,
+      "webp": 266066,
+      "lossless": null
+    },
+    {
+      "id": "p4a.meeting-calendar@1",
+      "role": "file",
+      "bytes": 111702,
+      "reason": "webp",
+      "saving": 75280,
+      "webp": 36422,
+      "lossless": 79068
+    },
+    {
+      "id": "p4a.duties-checklist@1",
+      "role": "file",
+      "bytes": 100859,
+      "reason": "webp",
+      "saving": 75077,
+      "webp": 25782,
+      "lossless": 71916
+    },
+    {
+      "id": "verse.hero-trial-v2@1",
+      "role": "file",
+      "bytes": 223320,
+      "reason": "webp",
+      "saving": 74868,
+      "webp": 148452,
+      "lossless": null
+    },
+    {
+      "id": "verse.hero-personal-aura-v2@1",
+      "role": "file",
+      "bytes": 237280,
+      "reason": "webp",
+      "saving": 73744,
+      "webp": 163536,
+      "lossless": null
+    },
+    {
+      "id": "p4a.membership-calculator@1",
+      "role": "file",
+      "bytes": 106240,
+      "reason": "webp",
+      "saving": 72990,
+      "webp": 33250,
+      "lossless": 77326
+    },
+    {
+      "id": "sandy.megaphone@1",
+      "role": "file",
+      "bytes": 88199,
+      "reason": "webp",
+      "saving": 72861,
+      "webp": 15338,
+      "lossless": 59594
+    },
+    {
+      "id": "markets.export-doha-range@1",
+      "role": "file",
+      "bytes": 336156,
+      "reason": "webp",
+      "saving": 72832,
+      "webp": 263324,
+      "lossless": null
+    },
+    {
+      "id": "straddie.planet-telescope@1",
+      "role": "file",
+      "bytes": 252243,
+      "reason": "lossless",
+      "saving": 72007,
+      "webp": 48248,
+      "lossless": 180236
+    },
+    {
+      "id": "markets.export-dubai-range@1",
+      "role": "file",
+      "bytes": 344280,
+      "reason": "webp",
+      "saving": 70908,
+      "webp": 273372,
+      "lossless": null
+    },
+    {
+      "id": "sandy.volunteer-gazebo@1",
+      "role": "file",
+      "bytes": 329427,
+      "reason": "lossless",
+      "saving": 70617,
+      "webp": 53880,
+      "lossless": 258810
+    },
+    {
+      "id": "p4a.office-chair@1",
+      "role": "file",
+      "bytes": 98082,
+      "reason": "webp",
+      "saving": 70538,
+      "webp": 27544,
+      "lossless": 69344
+    },
+    {
+      "id": "escape.downloads@1",
+      "role": "file",
+      "bytes": 219918,
+      "reason": "webp",
+      "saving": 69924,
+      "webp": 149994,
+      "lossless": null
+    },
+    {
+      "id": "p4a.document-folder@1",
+      "role": "file",
+      "bytes": 102190,
+      "reason": "webp",
+      "saving": 69422,
+      "webp": 32768,
+      "lossless": 71448
+    },
+    {
+      "id": "sandy.membership-card@1",
+      "role": "file",
+      "bytes": 269459,
+      "reason": "lossless",
+      "saving": 69363,
+      "webp": 40132,
+      "lossless": 200096
+    },
+    {
+      "id": "p4a.compare-funding@1",
+      "role": "file",
+      "bytes": 99524,
+      "reason": "webp",
+      "saving": 69344,
+      "webp": 30180,
+      "lossless": 74296
+    },
+    {
+      "id": "sandy.club-wristbands@1",
+      "role": "file",
+      "bytes": 85305,
+      "reason": "webp",
+      "saving": 69039,
+      "webp": 16266,
+      "lossless": 59482
+    },
+    {
+      "id": "p4a.campaign-command-centre@1",
+      "role": "file",
+      "bytes": 81088,
+      "reason": "webp",
+      "saving": 68398,
+      "webp": 12690,
+      "lossless": 57546
+    },
+    {
+      "id": "sandy.prize-wheel@1",
+      "role": "file",
+      "bytes": 80253,
+      "reason": "webp",
+      "saving": 67911,
+      "webp": 12342,
+      "lossless": 53460
+    },
+    {
+      "id": "p4a.newsletter@1",
+      "role": "file",
+      "bytes": 104525,
+      "reason": "webp",
+      "saving": 66597,
+      "webp": 37928,
+      "lossless": 72586
+    },
+    {
+      "id": "sandy.sand-courts@1",
+      "role": "file",
+      "bytes": 79728,
+      "reason": "webp",
+      "saving": 66214,
+      "webp": 13514,
+      "lossless": 54356
+    },
+    {
+      "id": "escape.sources@1",
+      "role": "file",
+      "bytes": 311944,
+      "reason": "webp",
+      "saving": 65684,
+      "webp": 246260,
+      "lossless": null
+    },
+    {
+      "id": "carnival.carnival-curiosities@1",
+      "role": "file",
+      "bytes": 203554,
+      "reason": "webp",
+      "saving": 65570,
+      "webp": 137984,
+      "lossless": null
+    },
+    {
+      "id": "sandy.passenger-ferry@1",
+      "role": "file",
+      "bytes": 79581,
+      "reason": "webp",
+      "saving": 65069,
+      "webp": 14512,
+      "lossless": 51562
+    },
+    {
+      "id": "p4a.inbox@1",
+      "role": "file",
+      "bytes": 89816,
+      "reason": "webp",
+      "saving": 64778,
+      "webp": 25038,
+      "lossless": 62394
+    },
+    {
+      "id": "sandy.seedling-and-ball@1",
+      "role": "file",
+      "bytes": 78176,
+      "reason": "webp",
+      "saving": 64286,
+      "webp": 13890,
+      "lossless": 53454
+    },
+    {
+      "id": "p4a.crystal-geode@1",
+      "role": "file",
+      "bytes": 75216,
+      "reason": "webp",
+      "saving": 63916,
+      "webp": 11300,
+      "lossless": 54162
+    },
+    {
+      "id": "verse.hero-index-v2@1",
+      "role": "file",
+      "bytes": 157512,
+      "reason": "webp",
+      "saving": 63180,
+      "webp": 94332,
+      "lossless": null
+    },
+    {
+      "id": "sandy.island-bus@1",
+      "role": "file",
+      "bytes": 76267,
+      "reason": "webp",
+      "saving": 63139,
+      "webp": 13128,
+      "lossless": 50118
+    },
+    {
+      "id": "observer.verse-box-community-v2@1",
+      "role": "file",
+      "bytes": 288516,
+      "reason": "webp",
+      "saving": 62438,
+      "webp": 226078,
+      "lossless": null
+    },
+    {
+      "id": "p4a.twin-islands@1",
+      "role": "file",
+      "bytes": 73453,
+      "reason": "webp",
+      "saving": 62003,
+      "webp": 11450,
+      "lossless": 52086
+    },
+    {
+      "id": "sandy.music-speaker@1",
+      "role": "file",
+      "bytes": 76128,
+      "reason": "webp",
+      "saving": 61532,
+      "webp": 14596,
+      "lossless": 49380
+    },
+    {
+      "id": "sandy.key-handover@1",
+      "role": "file",
+      "bytes": 74894,
+      "reason": "webp",
+      "saving": 61532,
+      "webp": 13362,
+      "lossless": 50260
+    },
+    {
+      "id": "map.tennis@1",
+      "role": "file",
+      "bytes": 79670,
+      "reason": "webp",
+      "saving": 61496,
+      "webp": 18174,
+      "lossless": 55920
+    },
+    {
+      "id": "escape.roadmap@1",
+      "role": "file",
+      "bytes": 291654,
+      "reason": "webp",
+      "saving": 61310,
+      "webp": 230344,
+      "lossless": null
+    },
+    {
+      "id": "sandy.beach-volleyball-net@1",
+      "role": "file",
+      "bytes": 275844,
+      "reason": "lossless",
+      "saving": 60366,
+      "webp": 43330,
+      "lossless": 215478
+    },
+    {
+      "id": "escape.learning@1",
+      "role": "file",
+      "bytes": 249514,
+      "reason": "webp",
+      "saving": 59834,
+      "webp": 189680,
+      "lossless": null
+    },
+    {
+      "id": "fishing.wind-and-boat@1",
+      "role": "file",
+      "bytes": 195575,
+      "reason": "lossless",
+      "saving": 59109,
+      "webp": 40204,
+      "lossless": 136466
+    },
+    {
+      "id": "p4a.giving@1",
+      "role": "file",
+      "bytes": 93234,
+      "reason": "webp",
+      "saving": 58982,
+      "webp": 34252,
+      "lossless": 63812
+    },
+    {
+      "id": "carnival.midway-classics@1",
+      "role": "file",
+      "bytes": 192108,
+      "reason": "webp",
+      "saving": 58934,
+      "webp": 133174,
+      "lossless": null
+    },
+    {
+      "id": "escape.agent-roles@1",
+      "role": "file",
+      "bytes": 287348,
+      "reason": "webp",
+      "saving": 58692,
+      "webp": 228656,
+      "lossless": null
+    },
+    {
+      "id": "mutual.handover-ai@1",
+      "role": "file",
+      "bytes": 282916,
+      "reason": "webp",
+      "saving": 58322,
+      "webp": 224594,
+      "lossless": null
+    },
+    {
+      "id": "escape.presentation@1",
+      "role": "file",
+      "bytes": 225342,
+      "reason": "webp",
+      "saving": 58118,
+      "webp": 167224,
+      "lossless": null
+    },
+    {
+      "id": "map.lawn-bowls@1",
+      "role": "file",
+      "bytes": 72150,
+      "reason": "webp",
+      "saving": 57144,
+      "webp": 15006,
+      "lossless": 51474
+    },
+    {
+      "id": "p4a.redlands-civic-hall@1",
+      "role": "file",
+      "bytes": 66652,
+      "reason": "webp",
+      "saving": 56706,
+      "webp": 9946,
+      "lossless": 48648
+    },
+    {
+      "id": "beach.storm-radar@1",
+      "role": "file",
+      "bytes": 175824,
+      "reason": "lossless",
+      "saving": 55586,
+      "webp": 29594,
+      "lossless": 120238
+    },
+    {
+      "id": "fishing.sun-and-moon-fishing@1",
+      "role": "file",
+      "bytes": 181677,
+      "reason": "lossless",
+      "saving": 55369,
+      "webp": 38068,
+      "lossless": 126308
+    },
+    {
+      "id": "beach.beach-swell@1",
+      "role": "file",
+      "bytes": 171561,
+      "reason": "lossless",
+      "saving": 54127,
+      "webp": 30458,
+      "lossless": 117434
+    },
+    {
+      "id": "fishing.weather-radar@1",
+      "role": "file",
+      "bytes": 172751,
+      "reason": "lossless",
+      "saving": 53881,
+      "webp": 29486,
+      "lossless": 118870
+    },
+    {
+      "id": "beach.beach-tide@1",
+      "role": "file",
+      "bytes": 165348,
+      "reason": "lossless",
+      "saving": 53818,
+      "webp": 28312,
+      "lossless": 111530
+    },
+    {
+      "id": "p4a.committee-table@1",
+      "role": "file",
+      "bytes": 62726,
+      "reason": "webp",
+      "saving": 53602,
+      "webp": 9124,
+      "lossless": 44684
+    },
+    {
+      "id": "fishing.ocean-swell@1",
+      "role": "file",
+      "bytes": 169725,
+      "reason": "lossless",
+      "saving": 53413,
+      "webp": 30150,
+      "lossless": 116312
+    },
+    {
+      "id": "p4a.partnership-handshake@1",
+      "role": "file",
+      "bytes": 85294,
+      "reason": "webp",
+      "saving": 53068,
+      "webp": 32226,
+      "lossless": 56708
+    },
+    {
+      "id": "fishing.tide-gauge@1",
+      "role": "file",
+      "bytes": 163508,
+      "reason": "lossless",
+      "saving": 52988,
+      "webp": 28224,
+      "lossless": 110520
+    },
+    {
+      "id": "beach.beach-sun@1",
+      "role": "file",
+      "bytes": 172223,
+      "reason": "lossless",
+      "saving": 52567,
+      "webp": 31880,
+      "lossless": 119656
+    },
+    {
+      "id": "carnival.orbit-wheel@1",
+      "role": "file",
+      "bytes": 174022,
+      "reason": "lossless",
+      "saving": 52428,
+      "webp": 23398,
+      "lossless": 121594
+    },
+    {
+      "id": "carnival.constellation-draw@1",
+      "role": "file",
+      "bytes": 177095,
+      "reason": "lossless",
+      "saving": 52387,
+      "webp": 22048,
+      "lossless": 124708
+    },
+    {
+      "id": "p4a.mobile-scan@1",
+      "role": "file",
+      "bytes": 62179,
+      "reason": "webp",
+      "saving": 52227,
+      "webp": 9952,
+      "lossless": 44372
+    },
+    {
+      "id": "notice.local-shop@1",
+      "role": "file",
+      "bytes": 187448,
+      "reason": "lossless",
+      "saving": 51914,
+      "webp": 33638,
+      "lossless": 135534
+    },
+    {
+      "id": "fishing.sun-over-water@1",
+      "role": "file",
+      "bytes": 170933,
+      "reason": "lossless",
+      "saving": 51823,
+      "webp": 31914,
+      "lossless": 119110
+    },
+    {
+      "id": "map.arts-theatre@1",
+      "role": "file",
+      "bytes": 66070,
+      "reason": "webp",
+      "saving": 51676,
+      "webp": 14394,
+      "lossless": 47086
+    },
+    {
+      "id": "p4a.team-games@1",
+      "role": "file",
+      "bytes": 91840,
+      "reason": "webp",
+      "saving": 51324,
+      "webp": 40516,
+      "lossless": 64814
+    },
+    {
+      "id": "map.soccer@1",
+      "role": "file",
+      "bytes": 63438,
+      "reason": "webp",
+      "saving": 50918,
+      "webp": 12520,
+      "lossless": 42870
+    },
+    {
+      "id": "map.market@1",
+      "role": "file",
+      "bytes": 66888,
+      "reason": "webp",
+      "saving": 50676,
+      "webp": 16212,
+      "lossless": 48888
+    },
+    {
+      "id": "carnival.peg-drop@1",
+      "role": "file",
+      "bytes": 181710,
+      "reason": "lossless",
+      "saving": 50466,
+      "webp": 21484,
+      "lossless": 131244
+    },
+    {
+      "id": "p4a.personal-relevance@1",
+      "role": "file",
+      "bytes": 59727,
+      "reason": "webp",
+      "saving": 50005,
+      "webp": 9722,
+      "lossless": 43622
+    },
+    {
+      "id": "fishing.finnius-cycle-frames@1",
+      "role": "file",
+      "bytes": 1466584,
+      "reason": "large",
+      "saving": 0,
+      "webp": 1409450,
+      "lossless": null
+    },
+    {
+      "id": "anglers.angler-sheet-1@1",
+      "role": "file",
+      "bytes": 1165066,
+      "reason": "large",
+      "saving": 0,
+      "webp": 1161692,
+      "lossless": null
+    },
+    {
+      "id": "anglers.angler-sheet-2@1",
+      "role": "file",
+      "bytes": 1100030,
+      "reason": "large",
+      "saving": 0,
+      "webp": 1106814,
+      "lossless": null
+    },
+    {
+      "id": "straddie.island-experiences@1",
+      "role": "preview",
+      "bytes": 114428,
+      "reason": "large",
+      "saving": 0,
+      "webp": 107376,
+      "lossless": null
+    },
+    {
+      "id": "straddie.community-gatherings@1",
+      "role": "preview",
+      "bytes": 108336,
+      "reason": "large",
+      "saving": 0,
+      "webp": 102746,
+      "lossless": null
+    },
+    {
+      "id": "straddie.research-guides@1",
+      "role": "preview",
+      "bytes": 100676,
+      "reason": "large",
+      "saving": 0,
+      "webp": 96472,
+      "lossless": null
+    }
+  ],
+  "total": 253799385
+}

@@ -88,4 +88,7 @@ def build():
             rec['pages'].append({k:page[k] for k in ('title','url','project','evidence')})
     (ROOT/'catalog.json').write_text(json.dumps(dict(schema=1,assets=list(records.values())),ensure_ascii=False,indent=2)+'\n',encoding='utf8')
     print(len(records),'assets,',len(uses),'page records')
-if __name__=='__main__':build()
+if __name__=='__main__':
+    from storage import audit
+    build()
+    audit(5)

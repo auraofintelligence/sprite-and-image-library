@@ -9658,6 +9658,615 @@
       "screens": []
     },
     {
+      "id": "explorer.hero-boundaries@1",
+      "title": "Creative boundaries",
+      "alt": "Music video concept art for creative boundaries in a sunlit studio overlooking the coast.",
+      "kind": "art",
+      "collection": "Explorer music video lab",
+      "edition": 3,
+      "project": "explorer-music-video-lab",
+      "tags": [
+        "music",
+        "video",
+        "animation",
+        "filmmaking",
+        "storyboard",
+        "hero",
+        "boundaries"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Explorer music video lab collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/explorer/v1/hero-boundaries.webp",
+      "preview": "previews/explorer.hero-boundaries@1.webp",
+      "width": 1600,
+      "height": 900,
+      "transparent": false,
+      "sha256": "fefb98f28169c954e5f0e62ae6dbef994b465d44a502d2e1c1a710e117e300a8",
+      "source": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/assets/img/hero-boundaries.webp",
+      "evidence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/README.md",
+      "credit": "Based on explorer-music-video-lab by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/explorer-music-video-lab\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/LICENCE.md",
+      "pages": [
+        {
+          "title": "Boundaries",
+          "url": "https://auraofintelligence.github.io/explorer-music-video-lab/boundaries.html",
+          "project": "explorer-music-video-lab",
+          "evidence": "script"
+        }
+      ],
+      "animated": false,
+      "bytes": 178368,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "explorer.hero-builder-clip-review@1",
+      "title": "Clip review",
+      "alt": "Music video concept art for clip review in a sunlit studio overlooking the coast.",
+      "kind": "art",
+      "collection": "Explorer music video lab",
+      "edition": 3,
+      "project": "explorer-music-video-lab",
+      "tags": [
+        "music",
+        "video",
+        "animation",
+        "filmmaking",
+        "storyboard",
+        "hero",
+        "builder",
+        "clip",
+        "review"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Explorer music video lab collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/explorer/v1/hero-builder-clip-review.webp",
+      "preview": "previews/explorer.hero-builder-clip-review@1.webp",
+      "width": 1600,
+      "height": 900,
+      "transparent": false,
+      "sha256": "d3520851c511e468ce8b3f491bd4da2d990bf2498cae22f8859b15920b4f9545",
+      "source": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/assets/img/hero-builder-clip-review.webp",
+      "evidence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/README.md",
+      "credit": "Based on explorer-music-video-lab by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/explorer-music-video-lab\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/LICENCE.md",
+      "pages": [
+        {
+          "title": "Clip Review Builder",
+          "url": "https://auraofintelligence.github.io/explorer-music-video-lab/builders/clip-review.html",
+          "project": "explorer-music-video-lab",
+          "evidence": "script"
+        }
+      ],
+      "animated": false,
+      "bytes": 178344,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "explorer.hero-builder-keyframe-shot@1",
+      "title": "Keyframe shot",
+      "alt": "Music video concept art for keyframe shot in a sunlit studio overlooking the coast.",
+      "kind": "art",
+      "collection": "Explorer music video lab",
+      "edition": 3,
+      "project": "explorer-music-video-lab",
+      "tags": [
+        "music",
+        "video",
+        "animation",
+        "filmmaking",
+        "storyboard",
+        "hero",
+        "builder",
+        "keyframe",
+        "shot"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Explorer music video lab collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/explorer/v1/hero-builder-keyframe-shot.webp",
+      "preview": "previews/explorer.hero-builder-keyframe-shot@1.webp",
+      "width": 1600,
+      "height": 900,
+      "transparent": false,
+      "sha256": "fc9cb9aff6a432e638f765ef8d87144a3eda39e0fc37f244e6c74829e8692c27",
+      "source": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/assets/img/hero-builder-keyframe-shot.webp",
+      "evidence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/README.md",
+      "credit": "Based on explorer-music-video-lab by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/explorer-music-video-lab\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/LICENCE.md",
+      "pages": [
+        {
+          "title": "Keyframe Shot Builder",
+          "url": "https://auraofintelligence.github.io/explorer-music-video-lab/builders/keyframe-shot.html",
+          "project": "explorer-music-video-lab",
+          "evidence": "script"
+        }
+      ],
+      "animated": false,
+      "bytes": 209676,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "explorer.hero-builder-release-plan@1",
+      "title": "Release plan",
+      "alt": "Music video concept art for release plan in a sunlit studio overlooking the coast.",
+      "kind": "art",
+      "collection": "Explorer music video lab",
+      "edition": 3,
+      "project": "explorer-music-video-lab",
+      "tags": [
+        "music",
+        "video",
+        "animation",
+        "filmmaking",
+        "storyboard",
+        "hero",
+        "builder",
+        "release",
+        "plan"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Explorer music video lab collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/explorer/v1/hero-builder-release-plan.webp",
+      "preview": "previews/explorer.hero-builder-release-plan@1.webp",
+      "width": 1600,
+      "height": 900,
+      "transparent": false,
+      "sha256": "2161440662e3f43fbb13c851648cd6ad1bb9f5abcbdd81e83fcfcf1a45bb4d29",
+      "source": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/assets/img/hero-builder-release-plan.webp",
+      "evidence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/README.md",
+      "credit": "Based on explorer-music-video-lab by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/explorer-music-video-lab\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/LICENCE.md",
+      "pages": [
+        {
+          "title": "Release Plan Builder",
+          "url": "https://auraofintelligence.github.io/explorer-music-video-lab/builders/release-plan.html",
+          "project": "explorer-music-video-lab",
+          "evidence": "script"
+        }
+      ],
+      "animated": false,
+      "bytes": 189402,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "explorer.hero-builder-song-seed@1",
+      "title": "Song seed",
+      "alt": "Music video concept art for song seed in a sunlit studio overlooking the coast.",
+      "kind": "art",
+      "collection": "Explorer music video lab",
+      "edition": 3,
+      "project": "explorer-music-video-lab",
+      "tags": [
+        "music",
+        "video",
+        "animation",
+        "filmmaking",
+        "storyboard",
+        "hero",
+        "builder",
+        "song",
+        "seed"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Explorer music video lab collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/explorer/v1/hero-builder-song-seed.webp",
+      "preview": "previews/explorer.hero-builder-song-seed@1.webp",
+      "width": 1600,
+      "height": 900,
+      "transparent": false,
+      "sha256": "aa935c778c258015acb61a20d99557e925f9d793e812a275ab328ab09b6e6bce",
+      "source": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/assets/img/hero-builder-song-seed.webp",
+      "evidence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/README.md",
+      "credit": "Based on explorer-music-video-lab by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/explorer-music-video-lab\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/LICENCE.md",
+      "pages": [
+        {
+          "title": "Song Seed Builder",
+          "url": "https://auraofintelligence.github.io/explorer-music-video-lab/builders/song-seed.html",
+          "project": "explorer-music-video-lab",
+          "evidence": "script"
+        }
+      ],
+      "animated": false,
+      "bytes": 169180,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "explorer.hero-builder-storyboard@1",
+      "title": "Storyboard",
+      "alt": "Music video concept art for storyboard in a sunlit studio overlooking the coast.",
+      "kind": "art",
+      "collection": "Explorer music video lab",
+      "edition": 3,
+      "project": "explorer-music-video-lab",
+      "tags": [
+        "music",
+        "video",
+        "animation",
+        "filmmaking",
+        "storyboard",
+        "hero",
+        "builder",
+        "storyboard"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Explorer music video lab collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/explorer/v1/hero-builder-storyboard.webp",
+      "preview": "previews/explorer.hero-builder-storyboard@1.webp",
+      "width": 1600,
+      "height": 900,
+      "transparent": false,
+      "sha256": "baf99c9ebedb9f6ea3762403d4a6c9e1ddfc41bd1ca90cb95c224e1b043c6cf0",
+      "source": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/assets/img/hero-builder-storyboard.webp",
+      "evidence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/README.md",
+      "credit": "Based on explorer-music-video-lab by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/explorer-music-video-lab\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/LICENCE.md",
+      "pages": [
+        {
+          "title": "Storyboard Builder",
+          "url": "https://auraofintelligence.github.io/explorer-music-video-lab/builders/storyboard.html",
+          "project": "explorer-music-video-lab",
+          "evidence": "script"
+        }
+      ],
+      "animated": false,
+      "bytes": 271108,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "explorer.hero-builder-visual-brief@1",
+      "title": "Visual brief",
+      "alt": "Music video concept art for visual brief in a sunlit studio overlooking the coast.",
+      "kind": "art",
+      "collection": "Explorer music video lab",
+      "edition": 3,
+      "project": "explorer-music-video-lab",
+      "tags": [
+        "music",
+        "video",
+        "animation",
+        "filmmaking",
+        "storyboard",
+        "hero",
+        "builder",
+        "visual",
+        "brief"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Explorer music video lab collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/explorer/v1/hero-builder-visual-brief.webp",
+      "preview": "previews/explorer.hero-builder-visual-brief@1.webp",
+      "width": 1600,
+      "height": 900,
+      "transparent": false,
+      "sha256": "fb3aacc09e052a059cce240733cff40d286a45762738e494713cd25a9335b303",
+      "source": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/assets/img/hero-builder-visual-brief.webp",
+      "evidence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/README.md",
+      "credit": "Based on explorer-music-video-lab by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/explorer-music-video-lab\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/LICENCE.md",
+      "pages": [
+        {
+          "title": "Visual Brief Builder",
+          "url": "https://auraofintelligence.github.io/explorer-music-video-lab/builders/visual-brief.html",
+          "project": "explorer-music-video-lab",
+          "evidence": "script"
+        }
+      ],
+      "animated": false,
+      "bytes": 250802,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "explorer.hero-builders@1",
+      "title": "Production tools",
+      "alt": "Music video concept art for production tools in a sunlit studio overlooking the coast.",
+      "kind": "art",
+      "collection": "Explorer music video lab",
+      "edition": 3,
+      "project": "explorer-music-video-lab",
+      "tags": [
+        "music",
+        "video",
+        "animation",
+        "filmmaking",
+        "storyboard",
+        "hero",
+        "builders"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Explorer music video lab collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/explorer/v1/hero-builders.webp",
+      "preview": "previews/explorer.hero-builders@1.webp",
+      "width": 1600,
+      "height": 900,
+      "transparent": false,
+      "sha256": "a4e7a2fcf22a9e42c2bbd8f724f11c8fadbea9e4f0f56bfb01dbb69239a1435d",
+      "source": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/assets/img/hero-builders.webp",
+      "evidence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/README.md",
+      "credit": "Based on explorer-music-video-lab by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/explorer-music-video-lab\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/LICENCE.md",
+      "pages": [
+        {
+          "title": "Builders",
+          "url": "https://auraofintelligence.github.io/explorer-music-video-lab/builders/index.html",
+          "project": "explorer-music-video-lab",
+          "evidence": "script"
+        }
+      ],
+      "animated": false,
+      "bytes": 199896,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "explorer.hero-ecosystem@1",
+      "title": "Connected studios",
+      "alt": "Music video concept art for connected studios in a sunlit studio overlooking the coast.",
+      "kind": "art",
+      "collection": "Explorer music video lab",
+      "edition": 3,
+      "project": "explorer-music-video-lab",
+      "tags": [
+        "music",
+        "video",
+        "animation",
+        "filmmaking",
+        "storyboard",
+        "hero",
+        "ecosystem"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Explorer music video lab collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/explorer/v1/hero-ecosystem.webp",
+      "preview": "previews/explorer.hero-ecosystem@1.webp",
+      "width": 1600,
+      "height": 900,
+      "transparent": false,
+      "sha256": "dca2bfcab6fa66ecd6c9c57010c22f912172155154438a9f34685337aa743fa3",
+      "source": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/assets/img/hero-ecosystem.webp",
+      "evidence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/README.md",
+      "credit": "Based on explorer-music-video-lab by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/explorer-music-video-lab\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/LICENCE.md",
+      "pages": [
+        {
+          "title": "Ecosystem",
+          "url": "https://auraofintelligence.github.io/explorer-music-video-lab/ecosystem.html",
+          "project": "explorer-music-video-lab",
+          "evidence": "script"
+        }
+      ],
+      "animated": false,
+      "bytes": 272306,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "explorer.hero-home@1",
+      "title": "Music video editing studio",
+      "alt": "Music video concept art for music video editing studio in a sunlit studio overlooking the coast.",
+      "kind": "art",
+      "collection": "Explorer music video lab",
+      "edition": 3,
+      "project": "explorer-music-video-lab",
+      "tags": [
+        "music",
+        "video",
+        "animation",
+        "filmmaking",
+        "storyboard",
+        "hero",
+        "home"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Explorer music video lab collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/explorer/v1/hero-home.webp",
+      "preview": "previews/explorer.hero-home@1.webp",
+      "width": 1600,
+      "height": 900,
+      "transparent": false,
+      "sha256": "0a427541ba88a5675d38eceb3507e12b1c5572c8020a0e3dde3a90640454220d",
+      "source": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/assets/img/hero-home.webp",
+      "evidence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/README.md",
+      "credit": "Based on explorer-music-video-lab by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/explorer-music-video-lab\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/LICENCE.md",
+      "pages": [
+        {
+          "title": "Explorers Music Video Lab",
+          "url": "https://auraofintelligence.github.io/explorer-music-video-lab/",
+          "project": "explorer-music-video-lab",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 204698,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "explorer.hero-questions@1",
+      "title": "Story workshop",
+      "alt": "Music video concept art for story workshop in a sunlit studio overlooking the coast.",
+      "kind": "art",
+      "collection": "Explorer music video lab",
+      "edition": 3,
+      "project": "explorer-music-video-lab",
+      "tags": [
+        "music",
+        "video",
+        "animation",
+        "filmmaking",
+        "storyboard",
+        "hero",
+        "questions"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Explorer music video lab collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/explorer/v1/hero-questions.webp",
+      "preview": "previews/explorer.hero-questions@1.webp",
+      "width": 1600,
+      "height": 900,
+      "transparent": false,
+      "sha256": "df4d23c400c118bcb2cf6a9858bf8c29017574345c2ea19c6b7e1eafa14fdc69",
+      "source": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/assets/img/hero-questions.webp",
+      "evidence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/README.md",
+      "credit": "Based on explorer-music-video-lab by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/explorer-music-video-lab\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/LICENCE.md",
+      "pages": [
+        {
+          "title": "Questions",
+          "url": "https://auraofintelligence.github.io/explorer-music-video-lab/questions.html",
+          "project": "explorer-music-video-lab",
+          "evidence": "script"
+        }
+      ],
+      "animated": false,
+      "bytes": 171512,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "explorer.hero-sources@1",
+      "title": "Production reference desk",
+      "alt": "Music video concept art for production reference desk in a sunlit studio overlooking the coast.",
+      "kind": "art",
+      "collection": "Explorer music video lab",
+      "edition": 3,
+      "project": "explorer-music-video-lab",
+      "tags": [
+        "music",
+        "video",
+        "animation",
+        "filmmaking",
+        "storyboard",
+        "hero",
+        "sources"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Explorer music video lab collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/explorer/v1/hero-sources.webp",
+      "preview": "previews/explorer.hero-sources@1.webp",
+      "width": 1600,
+      "height": 900,
+      "transparent": false,
+      "sha256": "edfd53155a0eb7db3966b21abb43671a9706ce89fc119a196bb57fe99e72b843",
+      "source": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/assets/img/hero-sources.webp",
+      "evidence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/README.md",
+      "credit": "Based on explorer-music-video-lab by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/explorer-music-video-lab\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/LICENCE.md",
+      "pages": [
+        {
+          "title": "Sources",
+          "url": "https://auraofintelligence.github.io/explorer-music-video-lab/sources.html",
+          "project": "explorer-music-video-lab",
+          "evidence": "script"
+        }
+      ],
+      "animated": false,
+      "bytes": 210984,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "explorer.hero-workflow@1",
+      "title": "Editing workflow",
+      "alt": "Music video concept art for editing workflow in a sunlit studio overlooking the coast.",
+      "kind": "art",
+      "collection": "Explorer music video lab",
+      "edition": 3,
+      "project": "explorer-music-video-lab",
+      "tags": [
+        "music",
+        "video",
+        "animation",
+        "filmmaking",
+        "storyboard",
+        "hero",
+        "workflow"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Explorer music video lab collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/explorer/v1/hero-workflow.webp",
+      "preview": "previews/explorer.hero-workflow@1.webp",
+      "width": 1600,
+      "height": 900,
+      "transparent": false,
+      "sha256": "fd492e5fa85974740b086a96045e577e15b9758496e1d1398de1e510d975100f",
+      "source": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/assets/img/hero-workflow.webp",
+      "evidence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/README.md",
+      "credit": "Based on explorer-music-video-lab by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/explorer-music-video-lab\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/explorer-music-video-lab/blob/789713021e583674784266240a28d86e85d7ea96/LICENCE.md",
+      "pages": [
+        {
+          "title": "Workflow",
+          "url": "https://auraofintelligence.github.io/explorer-music-video-lab/workflow.html",
+          "project": "explorer-music-video-lab",
+          "evidence": "script"
+        }
+      ],
+      "animated": false,
+      "bytes": 201504,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
       "id": "fishing.finnius-cycle-frames@1",
       "title": "Finnius full body sequence",
       "alt": "Finnius full body sequence",
@@ -22192,6 +22801,162 @@
       ],
       "cell": 16,
       "frame": false
+    },
+    {
+      "id": "markets.export-doha-range@1",
+      "title": "Doha Corniche, Qatar",
+      "alt": "Concept illustration of a tunnel cutter and crew at a hypothetical work site in Doha Corniche, Qatar.",
+      "kind": "art",
+      "collection": "Sandworm international concepts",
+      "edition": 3,
+      "project": "sandworm-island-infrastructure",
+      "tags": [
+        "construction",
+        "transport",
+        "infrastructure",
+        "engineering",
+        "export",
+        "doha",
+        "range"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Sandworm international concepts collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/markets/v1/export-doha-range.webp",
+      "preview": "previews/markets.export-doha-range@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "b3a91aa1f0d384c2c38b13a00a1dde6f3ca8869bbfd4b799483352d1ae2e0f12",
+      "source": "https://github.com/auraofintelligence/sandworm-island-infrastructure/blob/a53070e269762ccd88159c9b5d3a05b7c1540809/public/images/export-doha-range.webp",
+      "evidence": "https://github.com/auraofintelligence/sandworm-island-infrastructure/blob/a53070e269762ccd88159c9b5d3a05b7c1540809/MARKETS-IMAGES.md",
+      "credit": "Based on sandworm-subterranean-systems by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/sandworm-subterranean-systems\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/sandworm-island-infrastructure/blob/a53070e269762ccd88159c9b5d3a05b7c1540809/LICENCE.md",
+      "pages": [],
+      "animated": false,
+      "bytes": 336156,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "markets.export-dubai-range@1",
+      "title": "Downtown Dubai, UAE",
+      "alt": "Concept illustration of a tunnel cutter and crew at a hypothetical work site in Downtown Dubai, UAE.",
+      "kind": "art",
+      "collection": "Sandworm international concepts",
+      "edition": 3,
+      "project": "sandworm-island-infrastructure",
+      "tags": [
+        "construction",
+        "transport",
+        "infrastructure",
+        "engineering",
+        "export",
+        "dubai",
+        "range"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Sandworm international concepts collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/markets/v1/export-dubai-range.webp",
+      "preview": "previews/markets.export-dubai-range@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "d6e60843cfd52f69f7404d1ed8977d02be133be17289192185e78ee7d02e1067",
+      "source": "https://github.com/auraofintelligence/sandworm-island-infrastructure/blob/a53070e269762ccd88159c9b5d3a05b7c1540809/public/images/export-dubai-range.webp",
+      "evidence": "https://github.com/auraofintelligence/sandworm-island-infrastructure/blob/a53070e269762ccd88159c9b5d3a05b7c1540809/MARKETS-IMAGES.md",
+      "credit": "Based on sandworm-subterranean-systems by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/sandworm-subterranean-systems\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/sandworm-island-infrastructure/blob/a53070e269762ccd88159c9b5d3a05b7c1540809/LICENCE.md",
+      "pages": [],
+      "animated": false,
+      "bytes": 344280,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "markets.export-egypt-range@1",
+      "title": "Ras El Hekma, Egypt",
+      "alt": "Concept illustration of a tunnel cutter and crew at a hypothetical work site in Ras El Hekma, Egypt.",
+      "kind": "art",
+      "collection": "Sandworm international concepts",
+      "edition": 3,
+      "project": "sandworm-island-infrastructure",
+      "tags": [
+        "construction",
+        "transport",
+        "infrastructure",
+        "engineering",
+        "export",
+        "egypt",
+        "range"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Sandworm international concepts collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/markets/v1/export-egypt-range.webp",
+      "preview": "previews/markets.export-egypt-range@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "7f6d3c5a322f0340a6d4780f1d825c75db97b4b760414ac7aa844d94b76f1603",
+      "source": "https://github.com/auraofintelligence/sandworm-island-infrastructure/blob/a53070e269762ccd88159c9b5d3a05b7c1540809/public/images/export-egypt-range.webp",
+      "evidence": "https://github.com/auraofintelligence/sandworm-island-infrastructure/blob/a53070e269762ccd88159c9b5d3a05b7c1540809/MARKETS-IMAGES.md",
+      "credit": "Based on sandworm-subterranean-systems by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/sandworm-subterranean-systems\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/sandworm-island-infrastructure/blob/a53070e269762ccd88159c9b5d3a05b7c1540809/LICENCE.md",
+      "pages": [],
+      "animated": false,
+      "bytes": 357332,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "markets.export-riyadh-range@1",
+      "title": "Al Olaya, Riyadh",
+      "alt": "Concept illustration of a tunnel cutter and crew at a hypothetical work site in Al Olaya, Riyadh.",
+      "kind": "art",
+      "collection": "Sandworm international concepts",
+      "edition": 3,
+      "project": "sandworm-island-infrastructure",
+      "tags": [
+        "construction",
+        "transport",
+        "infrastructure",
+        "engineering",
+        "export",
+        "riyadh",
+        "range"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Sandworm international concepts collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/markets/v1/export-riyadh-range.webp",
+      "preview": "previews/markets.export-riyadh-range@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "5b2440a6eeca83c6424af7aeefe153627ec897c3fc89bdda44dd56199a892ed9",
+      "source": "https://github.com/auraofintelligence/sandworm-island-infrastructure/blob/a53070e269762ccd88159c9b5d3a05b7c1540809/public/images/export-riyadh-range.webp",
+      "evidence": "https://github.com/auraofintelligence/sandworm-island-infrastructure/blob/a53070e269762ccd88159c9b5d3a05b7c1540809/MARKETS-IMAGES.md",
+      "credit": "Based on sandworm-subterranean-systems by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/sandworm-subterranean-systems\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/sandworm-island-infrastructure/blob/a53070e269762ccd88159c9b5d3a05b7c1540809/LICENCE.md",
+      "pages": [],
+      "animated": false,
+      "bytes": 378506,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
     },
     {
       "id": "marriages.hero-constellations@1",
@@ -53068,6 +53833,498 @@
       "frame": false
     },
     {
+      "id": "sire.arrivals-reunion@1",
+      "title": "Arrivals reunion",
+      "alt": "Three adult women welcome the long-haired Sire and his travel bag at a future coastal arrivals terrace, with a sea-glider docked behind them.",
+      "kind": "art",
+      "collection": "Australian Sire",
+      "edition": 3,
+      "project": "australiansire",
+      "tags": [
+        "storytelling",
+        "writing",
+        "fiction",
+        "island",
+        "arrivals",
+        "reunion"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Australian Sire collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/sire/v1/arrivals-reunion.webp",
+      "preview": "previews/sire.arrivals-reunion@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "86122d3a7389f767476c4aca05d00e947f122ba7403a14346d54a2dfe14bb6b2",
+      "source": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/assets/arrivals-reunion.webp",
+      "evidence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/ARTWORK.md",
+      "credit": "Based on Australian Sire by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/australiansire\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/LICENCE.md",
+      "pages": [
+        {
+          "title": "Global Group Marriages",
+          "url": "https://auraofintelligence.github.io/australiansire/group-marriages.html",
+          "project": "australiansire",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 309040,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "sire.festival@1",
+      "title": "Festival",
+      "alt": "A long-haired Australian writer listens as a woman approaches him at a colourful worldbuilding festival.",
+      "kind": "art",
+      "collection": "Australian Sire",
+      "edition": 3,
+      "project": "australiansire",
+      "tags": [
+        "storytelling",
+        "writing",
+        "fiction",
+        "island",
+        "festival"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Australian Sire collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/sire/v1/festival.webp",
+      "preview": "previews/sire.festival@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "05c2e59d6c9a9365bd87802145fb99a870b78ccca1907285ac3b78fe803bf127",
+      "source": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/assets/festival.webp",
+      "evidence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/ARTWORK.md",
+      "credit": "Based on Australian Sire by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/australiansire\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/LICENCE.md",
+      "pages": [
+        {
+          "title": "Australian Sire",
+          "url": "https://auraofintelligence.github.io/australiansire/",
+          "project": "australiansire",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 286648,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "sire.island-conversation@1",
+      "title": "Island conversation",
+      "alt": "Two women begin a cheerful conversation with Sire beside the bodyboards at an island surf pavilion.",
+      "kind": "art",
+      "collection": "Australian Sire",
+      "edition": 3,
+      "project": "australiansire",
+      "tags": [
+        "storytelling",
+        "writing",
+        "fiction",
+        "island",
+        "island",
+        "conversation"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Australian Sire collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/sire/v1/island-conversation.webp",
+      "preview": "previews/sire.island-conversation@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "34f05c06552e49ca952165b802061c20c9679bf1d655afde91454c86215a3060",
+      "source": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/assets/island-conversation.webp",
+      "evidence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/ARTWORK.md",
+      "credit": "Based on Australian Sire by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/australiansire\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/LICENCE.md",
+      "pages": [
+        {
+          "title": "Australian Sire",
+          "url": "https://auraofintelligence.github.io/australiansire/",
+          "project": "australiansire",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 251392,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "sire.ocean@1",
+      "title": "Underwater city",
+      "alt": "A woman envoy shows Sire an engineered underwater city through a copper-ribbed glass gallery.",
+      "kind": "art",
+      "collection": "Australian Sire",
+      "edition": 3,
+      "project": "australiansire",
+      "tags": [
+        "storytelling",
+        "writing",
+        "fiction",
+        "island",
+        "ocean"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Australian Sire collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/sire/v1/ocean.webp",
+      "preview": "previews/sire.ocean@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "be51ee74176a897475639fad70baf5e81b7a6b46a7dad0c36783da3aedb14bb6",
+      "source": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/assets/ocean.webp",
+      "evidence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/ARTWORK.md",
+      "credit": "Based on Australian Sire by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/australiansire\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/LICENCE.md",
+      "pages": [
+        {
+          "title": "The worlds around him",
+          "url": "https://auraofintelligence.github.io/australiansire/worlds.html",
+          "project": "australiansire",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 319100,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "sire.oracle@1",
+      "title": "Three journeys under the stars",
+      "alt": "Three physical journey models stand within a star-filled hollow geosphere.",
+      "kind": "art",
+      "collection": "Australian Sire",
+      "edition": 3,
+      "project": "australiansire",
+      "tags": [
+        "storytelling",
+        "writing",
+        "fiction",
+        "island",
+        "oracle"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Australian Sire collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/sire/v1/oracle.webp",
+      "preview": "previews/sire.oracle@1.webp",
+      "width": 1672,
+      "height": 941,
+      "transparent": false,
+      "sha256": "e592bf7ee41c140fbea9a80701eaf5dcae2b599a8400018bd30f8c72891a0105",
+      "source": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/assets/oracle.webp",
+      "evidence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/ARTWORK.md",
+      "credit": "Based on Australian Sire by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/australiansire\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/LICENCE.md",
+      "pages": [
+        {
+          "title": "Every country and territory",
+          "url": "https://auraofintelligence.github.io/australiansire/journey.html",
+          "project": "australiansire",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 196566,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "sire.reading-room-invitation@1",
+      "title": "Reading room invitation",
+      "alt": "Two adult readers, one visibly pregnant in saffron, begin a lively conversation with Sire over an illustrated book in a colourful reading room.",
+      "kind": "art",
+      "collection": "Australian Sire",
+      "edition": 3,
+      "project": "australiansire",
+      "tags": [
+        "storytelling",
+        "writing",
+        "fiction",
+        "island",
+        "reading",
+        "room",
+        "invitation"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Australian Sire collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/sire/v1/reading-room-invitation.webp",
+      "preview": "previews/sire.reading-room-invitation@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "cc507d24bce54ecd5e0ae4d5f905d14d7e364347f8833b0f2ddc9676a99a569a",
+      "source": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/assets/reading-room-invitation.webp",
+      "evidence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/ARTWORK.md",
+      "credit": "Based on Australian Sire by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/australiansire\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/LICENCE.md",
+      "pages": [
+        {
+          "title": "Why he writes",
+          "url": "https://auraofintelligence.github.io/australiansire/writing.html",
+          "project": "australiansire",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 427710,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "sire.seven-torus@1",
+      "title": "Seven connected worlds",
+      "alt": "Walkways connect seven richly coloured toroidal structures, with a library, studio and garden opening from the shared space.",
+      "kind": "art",
+      "collection": "Australian Sire",
+      "edition": 3,
+      "project": "australiansire",
+      "tags": [
+        "storytelling",
+        "writing",
+        "fiction",
+        "island",
+        "seven",
+        "torus"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Australian Sire collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/sire/v1/seven-torus.webp",
+      "preview": "previews/sire.seven-torus@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "a6560d137666c49143ad5ff477e519e31ba861b8bb52bcb826122d3e6ac1a9af",
+      "source": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/assets/seven-torus.webp",
+      "evidence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/ARTWORK.md",
+      "credit": "Based on Australian Sire by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/australiansire\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/LICENCE.md",
+      "pages": [
+        {
+          "title": "Find your way",
+          "url": "https://auraofintelligence.github.io/australiansire/sitemap.html",
+          "project": "australiansire",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 414110,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "sire.shared-table-evening@1",
+      "title": "Shared table evening",
+      "alt": "A pregnant woman in teal calls Sire over as adult friends share a laugh and prepare dinner in a colourful coastal home.",
+      "kind": "art",
+      "collection": "Australian Sire",
+      "edition": 3,
+      "project": "australiansire",
+      "tags": [
+        "storytelling",
+        "writing",
+        "fiction",
+        "island",
+        "shared",
+        "table",
+        "evening"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Australian Sire collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/sire/v1/shared-table-evening.webp",
+      "preview": "previews/sire.shared-table-evening@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "bb26cb24f24239b554b28cf578227cbabaabfbac9cb7965b1990656870ac74e0",
+      "source": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/assets/shared-table-evening.webp",
+      "evidence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/ARTWORK.md",
+      "credit": "Based on Australian Sire by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/australiansire\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/LICENCE.md",
+      "pages": [
+        {
+          "title": "Joyful responsible abundance",
+          "url": "https://auraofintelligence.github.io/australiansire/abundance.html",
+          "project": "australiansire",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 387002,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "sire.theatre-reception@1",
+      "title": "Theatre reception",
+      "alt": "A visibly pregnant singer in a garnet dress and her friend in emerald invite Sire to join their conversation in a future theatre lounge.",
+      "kind": "art",
+      "collection": "Australian Sire",
+      "edition": 3,
+      "project": "australiansire",
+      "tags": [
+        "storytelling",
+        "writing",
+        "fiction",
+        "island",
+        "theatre",
+        "reception"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Australian Sire collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/sire/v1/theatre-reception.webp",
+      "preview": "previews/sire.theatre-reception@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "d496eaa4a42725fae5f31f0dffba1ae3aa8e28d881df6288120d7e3a4a49d4ed",
+      "source": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/assets/theatre-reception.webp",
+      "evidence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/ARTWORK.md",
+      "credit": "Based on Australian Sire by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/australiansire\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/LICENCE.md",
+      "pages": [
+        {
+          "title": "What draws him",
+          "url": "https://auraofintelligence.github.io/australiansire/desire.html",
+          "project": "australiansire",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 340396,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "sire.threshold@1",
+      "title": "Mountain doorway",
+      "alt": "An adult woman envoy opens a mountain doorway and welcomes Sire in from the rain.",
+      "kind": "art",
+      "collection": "Australian Sire",
+      "edition": 3,
+      "project": "australiansire",
+      "tags": [
+        "storytelling",
+        "writing",
+        "fiction",
+        "island",
+        "threshold"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Australian Sire collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/sire/v1/threshold.webp",
+      "preview": "previews/sire.threshold@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "d0c43553f98c8e5e1c2095b340f16dcc1c8db5c970d9cb6f8b079a90314624eb",
+      "source": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/assets/threshold.webp",
+      "evidence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/ARTWORK.md",
+      "credit": "Based on Australian Sire by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/australiansire\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/LICENCE.md",
+      "pages": [
+        {
+          "title": "How encounters begin",
+          "url": "https://auraofintelligence.github.io/australiansire/encounters.html",
+          "project": "australiansire",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 354604,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "sire.writer@1",
+      "title": "Writer",
+      "alt": "An imagined portrait of the long-haired writer with glasses beside a harbour.",
+      "kind": "art",
+      "collection": "Australian Sire",
+      "edition": 3,
+      "project": "australiansire",
+      "tags": [
+        "storytelling",
+        "writing",
+        "fiction",
+        "island",
+        "writer"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Australian Sire collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/sire/v1/writer.webp",
+      "preview": "previews/sire.writer@1.webp",
+      "width": 1916,
+      "height": 821,
+      "transparent": false,
+      "sha256": "896c008e108de1870514b5f1e14f15c0cecbc77015dcefa03709befd29abc222",
+      "source": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/assets/writer.webp",
+      "evidence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/ARTWORK.md",
+      "credit": "Based on Australian Sire by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/australiansire\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/australiansire/blob/0ba843368bbd9d62ebce21c053c6b6a080efc317/LICENCE.md",
+      "pages": [
+        {
+          "title": "The writer behind Sire",
+          "url": "https://auraofintelligence.github.io/australiansire/writer.html",
+          "project": "australiansire",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 364452,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
       "id": "straddie.island-enquiry@1",
       "title": "Island enquiry",
       "alt": "Island enquiry",
@@ -56728,6 +57985,506 @@
       ],
       "animated": false,
       "bytes": 373338,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "tiggy.company-world@1",
+      "title": "Company in the garden",
+      "alt": "Tiggy talks closely with two adult women, one visibly pregnant, at an art-filled rooftop gathering in Mexico City.",
+      "kind": "art",
+      "collection": "Tiggy Bestmann",
+      "edition": 3,
+      "project": "tiggy-bestmann",
+      "tags": [
+        "artist",
+        "music",
+        "memory",
+        "storytelling",
+        "company",
+        "world"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Tiggy Bestmann collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/tiggy/v1/company-world.webp",
+      "preview": "previews/tiggy.company-world@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "dad05dd9766e744b0b5e0d0a9c11a8d0f8b38376de0b5c72a0e2374bd2cea7cc",
+      "source": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/assets/company-world.webp",
+      "evidence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/ARTWORK.md",
+      "credit": "Based on Tiggy Bestmann by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/tiggy-bestmann\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/LICENCE.md",
+      "pages": [
+        {
+          "title": "Love, desire and company",
+          "url": "https://auraofintelligence.github.io/tiggy-bestmann/company.html",
+          "project": "tiggy-bestmann",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 294486,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "tiggy.fool-mischief-v2@1",
+      "title": "Playful mischief",
+      "alt": "Long-haired Tiggy laughs with adult friends as a woman playfully tilts his orange hat at an imagined outdoor festival.",
+      "kind": "art",
+      "collection": "Tiggy Bestmann",
+      "edition": 3,
+      "project": "tiggy-bestmann",
+      "tags": [
+        "artist",
+        "music",
+        "memory",
+        "storytelling",
+        "fool",
+        "mischief",
+        "v2"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Tiggy Bestmann collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/tiggy/v1/fool-mischief-v2.webp",
+      "preview": "previews/tiggy.fool-mischief-v2@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "32889084ec30a3908e696802404260e6c7d95297cba8bcecf6c38ff59573e5aa",
+      "source": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/assets/fool-mischief-v2.webp",
+      "evidence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/ARTWORK.md",
+      "credit": "Based on Tiggy Bestmann by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/tiggy-bestmann\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/LICENCE.md",
+      "pages": [
+        {
+          "title": "The happy-go-lucky fool",
+          "url": "https://auraofintelligence.github.io/tiggy-bestmann/fool.html",
+          "project": "tiggy-bestmann",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 309600,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "tiggy.memory-atlas-v2@1",
+      "title": "Memory atlas",
+      "alt": "Tiggy and two adult artists explore a place-and-memory timeline beside a globe and human digital twin in a bright harbour studio.",
+      "kind": "art",
+      "collection": "Tiggy Bestmann",
+      "edition": 3,
+      "project": "tiggy-bestmann",
+      "tags": [
+        "artist",
+        "music",
+        "memory",
+        "storytelling",
+        "memory",
+        "atlas",
+        "v2"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Tiggy Bestmann collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/tiggy/v1/memory-atlas-v2.webp",
+      "preview": "previews/tiggy.memory-atlas-v2@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "2de4675766e14f88f9356b08edcae5b9818a52b281ac042b859a00697e8c2796",
+      "source": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/assets/memory-atlas-v2.webp",
+      "evidence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/ARTWORK.md",
+      "credit": "Based on Tiggy Bestmann by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/tiggy-bestmann\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/LICENCE.md",
+      "pages": [
+        {
+          "title": "Art, memory and Aura",
+          "url": "https://auraofintelligence.github.io/tiggy-bestmann/art.html",
+          "project": "tiggy-bestmann",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 347386,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "tiggy.music-sway-v2@1",
+      "title": "Sway music session",
+      "alt": "Tiggy experiments with an Audima Sway-inspired MIDI controller while two adult women, one visibly pregnant, enjoy the music in an imagined rehearsal space.",
+      "kind": "art",
+      "collection": "Tiggy Bestmann",
+      "edition": 3,
+      "project": "tiggy-bestmann",
+      "tags": [
+        "artist",
+        "music",
+        "memory",
+        "storytelling",
+        "music",
+        "sway",
+        "v2"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Tiggy Bestmann collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/tiggy/v1/music-sway-v2.webp",
+      "preview": "previews/tiggy.music-sway-v2@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "389d77c68f9b6dda058782c10bb6fa452c73c9e521b995e8d0b58020b73bff56",
+      "source": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/assets/music-sway-v2.webp",
+      "evidence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/ARTWORK.md",
+      "credit": "Based on Tiggy Bestmann by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/tiggy-bestmann\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/LICENCE.md",
+      "pages": [
+        {
+          "title": "Music and Glastonbury",
+          "url": "https://auraofintelligence.github.io/tiggy-bestmann/music.html",
+          "project": "tiggy-bestmann",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 218404,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "tiggy.naukuchiatal-festival@1",
+      "title": "Naukuchiatal festival",
+      "alt": "Long-haired Tiggy and two adult Indian women, one visibly pregnant, laugh around an illuminated musical sculpture at an imagined lakeside arts festival in Naukuchiatal, with green hills, a stage and a lively crowd behind them.",
+      "kind": "art",
+      "collection": "Tiggy Bestmann",
+      "edition": 3,
+      "project": "tiggy-bestmann",
+      "tags": [
+        "artist",
+        "music",
+        "memory",
+        "storytelling",
+        "naukuchiatal",
+        "festival"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Tiggy Bestmann collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/tiggy/v1/naukuchiatal-festival.webp",
+      "preview": "previews/tiggy.naukuchiatal-festival@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "3c989a94a4573490216ad7fbc19db7578374ed8e395120122c7d16be622efa4a",
+      "source": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/assets/naukuchiatal-festival.webp",
+      "evidence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/ARTWORK.md",
+      "credit": "Based on Tiggy Bestmann by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/tiggy-bestmann\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/LICENCE.md",
+      "pages": [
+        {
+          "title": "Tiggy Bestmann",
+          "url": "https://auraofintelligence.github.io/tiggy-bestmann/",
+          "project": "tiggy-bestmann",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 391470,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "tiggy.opening-world@1",
+      "title": "Opening world",
+      "alt": "Two adult women, one visibly pregnant, welcome the long-haired Tiggy at an Istanbul ferry landing and draw him into a lively conversation.",
+      "kind": "art",
+      "collection": "Tiggy Bestmann",
+      "edition": 3,
+      "project": "tiggy-bestmann",
+      "tags": [
+        "artist",
+        "music",
+        "memory",
+        "storytelling",
+        "opening",
+        "world"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Tiggy Bestmann collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/tiggy/v1/opening-world.webp",
+      "preview": "previews/tiggy.opening-world@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "ef48393f447c1576b95912c5b39a92249c7e1c7300464d414108e43e2c8772b6",
+      "source": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/assets/opening-world.webp",
+      "evidence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/ARTWORK.md",
+      "credit": "Based on Tiggy Bestmann by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/tiggy-bestmann\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/LICENCE.md",
+      "pages": [
+        {
+          "title": "Tiggy Bestmann",
+          "url": "https://auraofintelligence.github.io/tiggy-bestmann/",
+          "project": "tiggy-bestmann",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 284540,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "tiggy.out-about-world@1",
+      "title": "Evening gathering",
+      "alt": "Two adult Thai women invite Tiggy to an evening gathering beside a Bangkok canal and an arriving passenger boat.",
+      "kind": "art",
+      "collection": "Tiggy Bestmann",
+      "edition": 3,
+      "project": "tiggy-bestmann",
+      "tags": [
+        "artist",
+        "music",
+        "memory",
+        "storytelling",
+        "out",
+        "about",
+        "world"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Tiggy Bestmann collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/tiggy/v1/out-about-world.webp",
+      "preview": "previews/tiggy.out-about-world@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "f210e9993932445926d96b920d8eaeadceeab39ac327bfdc14db9e93af7bb332",
+      "source": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/assets/out-about-world.webp",
+      "evidence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/ARTWORK.md",
+      "credit": "Based on Tiggy Bestmann by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/tiggy-bestmann\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/LICENCE.md",
+      "pages": [
+        {
+          "title": "World travel",
+          "url": "https://auraofintelligence.github.io/tiggy-bestmann/out-about.html",
+          "project": "tiggy-bestmann",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 278158,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "tiggy.retreat@1",
+      "title": "Retreat",
+      "alt": "A visibly pregnant adult woman shares a playful light sculpture with Tiggy and another participant at an imagined coastal Aura retreat in Goa.",
+      "kind": "art",
+      "collection": "Tiggy Bestmann",
+      "edition": 3,
+      "project": "tiggy-bestmann",
+      "tags": [
+        "artist",
+        "music",
+        "memory",
+        "storytelling",
+        "retreat"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Tiggy Bestmann collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/tiggy/v1/retreat.webp",
+      "preview": "previews/tiggy.retreat@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "351dd5125f545b48fd56cec1a96fa3674fa2cfb15c739369759f01c7ab5949aa",
+      "source": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/assets/retreat.webp",
+      "evidence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/ARTWORK.md",
+      "credit": "Based on Tiggy Bestmann by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/tiggy-bestmann\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/LICENCE.md",
+      "pages": [
+        {
+          "title": "Aura retreats",
+          "url": "https://auraofintelligence.github.io/tiggy-bestmann/retreats.html",
+          "project": "tiggy-bestmann",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 280790,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "tiggy.water-photo-carry-v6@1",
+      "title": "Walking through the surf",
+      "alt": "Long-haired Tiggy walks through shallow surf with two smiling adult women. Each carries a bodyboard under an arm and a pair of short swim flippers in the same hand. A blue-green wave peels behind them.",
+      "kind": "art",
+      "collection": "Tiggy Bestmann",
+      "edition": 3,
+      "project": "tiggy-bestmann",
+      "tags": [
+        "artist",
+        "music",
+        "memory",
+        "storytelling",
+        "water",
+        "photo",
+        "carry",
+        "v6"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Tiggy Bestmann collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/tiggy/v1/water-photo-carry-v6.webp",
+      "preview": "previews/tiggy.water-photo-carry-v6@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "ece75c05399e6c35cebd7cc326e7be7f16911af9da9f051ab57426994657d00e",
+      "source": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/assets/water-photo-carry-v6.webp",
+      "evidence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/ARTWORK.md",
+      "credit": "Based on Tiggy Bestmann by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/tiggy-bestmann\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/LICENCE.md",
+      "pages": [
+        {
+          "title": "Bodyboarding",
+          "url": "https://auraofintelligence.github.io/tiggy-bestmann/water.html",
+          "project": "tiggy-bestmann",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 333364,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "tiggy.wayfinder@1",
+      "title": "Wayfinder",
+      "alt": "Brightly coloured sculptural archways lead along a sunny seaside festival walkway towards the ocean.",
+      "kind": "art",
+      "collection": "Tiggy Bestmann",
+      "edition": 3,
+      "project": "tiggy-bestmann",
+      "tags": [
+        "artist",
+        "music",
+        "memory",
+        "storytelling",
+        "wayfinder"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Tiggy Bestmann collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/tiggy/v1/wayfinder.webp",
+      "preview": "previews/tiggy.wayfinder@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "31c4ac2c8c9953215c1e2cb3e714878ab9621dd5ae62dffd1d3d14bdd1792a6b",
+      "source": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/assets/wayfinder.webp",
+      "evidence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/ARTWORK.md",
+      "credit": "Based on Tiggy Bestmann by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/tiggy-bestmann\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/LICENCE.md",
+      "pages": [
+        {
+          "title": "Site map",
+          "url": "https://auraofintelligence.github.io/tiggy-bestmann/sitemap.html",
+          "project": "tiggy-bestmann",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 298052,
+      "prompt": null,
+      "redraw": null,
+      "screens": []
+    },
+    {
+      "id": "tiggy.worldbuilding-festival-v2@1",
+      "title": "Worldbuilding festival",
+      "alt": "Tiggy and two adult worldbuilders, one visibly pregnant, share a civilisation model at an imagined future festival, with lunar and city simulations behind them.",
+      "kind": "art",
+      "collection": "Tiggy Bestmann",
+      "edition": 3,
+      "project": "tiggy-bestmann",
+      "tags": [
+        "artist",
+        "music",
+        "memory",
+        "storytelling",
+        "worldbuilding",
+        "festival",
+        "v2"
+      ],
+      "uses": [
+        "Hero",
+        "Story card"
+      ],
+      "style": "Follow the framing and palette of the Tiggy Bestmann collection. Credit the source and label generated scenes as illustrations.",
+      "file": "assets/tiggy/v1/worldbuilding-festival-v2.webp",
+      "preview": "previews/tiggy.worldbuilding-festival-v2@1.webp",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "sha256": "a90cc0cb93bece05aff0474146f2557c6898b61a7c53ad5bf3359677c2e6932e",
+      "source": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/assets/worldbuilding-festival-v2.webp",
+      "evidence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/ARTWORK.md",
+      "credit": "Based on Tiggy Bestmann by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/tiggy-bestmann\nUsed under the Strange But True Public Source Licence.",
+      "licence": "https://github.com/auraofintelligence/tiggy-bestmann/blob/1805634c747ea6c39f799bed26a9146ce9e7db42/LICENCE.md",
+      "pages": [
+        {
+          "title": "Beyond Earth",
+          "url": "https://auraofintelligence.github.io/tiggy-bestmann/possibilities.html",
+          "project": "tiggy-bestmann",
+          "evidence": "live HTML"
+        }
+      ],
+      "animated": false,
+      "bytes": 370100,
       "prompt": null,
       "redraw": null,
       "screens": []

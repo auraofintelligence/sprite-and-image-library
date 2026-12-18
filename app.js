@@ -12,9 +12,46 @@ try {saved=new Set(JSON.parse(localStorage.getItem('aura.library.saved')||'[]'))
 const dialog=$('detail');
 let latestEdition,assets,sites,pages,items,projectList,shown,limit,view,filters,focusId;
 const featured='queens.skydeck straddie.beach-camp map.community-sports geode.crystal-workstation sandy.club-sessions sandworm.ferry-hall fishing.finnius-full-body-frame-01 sandy-play.balanced-01-adult-mixed-volleyball anglers.angler-01-in-motion straddie.planet-telescope tourism.seaside-concert straddie.island-ferry hives.coastal-beekeeper learning.course-builder notice.radio-mast straddie.amethyst-key carnival.duck-pond geode.golden-orbits sandy.club-navigation straddie.sunset-guitar sandworm.terminal-cafe'.split(' ').map(x=>x+'@1');
-function init([catalog,network,links]){
+let report;
+const flagged=new Map();
+const mb=n=>(n/1e6).toFixed(1)+' MB';
+const bytes=n=>n>=1e6?(n/1e6).toFixed(2)+' MB':Math.round(n/1000)+' KB';
+const reasons={lossless:'Lossless WebP',webp:'Quality review',large:'Large file',manual:'Manual check'};
+function reviews(a){
+ return (flagged.get(a.id)||[]).filter(r=>!filters.review||filters.review==='all'||filters.review===r.reason||filters.review===r.role);
+}
+const saving=a=>reviews(a).reduce((sum,r)=>sum+r.saving,0);
+function auditPanel(){
+ const active=report&&filters.review&&['assets','saved'].includes(view);
+ $('audit').hidden=!active;
+ if(!active)return;
+ const rows=shown.flatMap(reviews);
+ const savings=rows.reduce((sum,r)=>sum+r.saving,0);
+ $('audit').innerHTML=`<div class="usage"><strong>Archive · ${mb(report.total)} of 1 GB</strong>
+ <meter value="${report.total}" max="${report.budget}" high="${report.warning}" optimum="0" aria-label="Archive usage"></meter>
+ <span>${mb(report.originals)} originals · ${mb(report.previews)} previews · ${mb(report.total-report.originals-report.previews)} other files</span></div>
+ <div><strong>${rows.length} files for review · ${mb(savings)} potential saving</strong>
+ <p>Estimates cover the current results. Lossless trials preserve every pixel. Quality trials need a visual check. Large files without a qualifying saving count as zero. No files were replaced.</p>
+ <a href="storage.json">Review data ↗</a> · <a href="https://github.com/auraofintelligence/sprite-and-image-library#storage-review">How files are flagged ↗</a></div>`;
+}
+function reviewText(r){
+ const role=r.role==='preview'?'Preview':'Original';
+ return `${role} · ${reasons[r.reason]} · ${bytes(r.bytes)}${r.saving?' → '+bytes(r.bytes-r.saving)+' (−'+Math.round(100*r.saving/r.bytes)+'%)':''}`;
+}
+function init([catalog,network,links,storage]){
  sites=network.projects;
  assets=catalog.assets;
+ if(storage?.count===assets.length){
+   report=storage;
+   for(const row of report.review){
+     if(!flagged.has(row.id))flagged.set(row.id,[]);
+     flagged.get(row.id).push(row);
+   }
+   $('storage').hidden=false;
+   const warn=report.total>=report.warning;
+   $('storage').classList.toggle('warn',warn);
+   $('storage').textContent=`${warn?'Storage alert · ':''}${mb(report.total)} / 1 GB · WebP review (${flagged.size}) →`;
+ }
  latestEdition=assets.reduce((v,a)=>Math.max(v,a.edition),1);
  items=new Map(assets.map(a=>[a.id,a]));
  const index=new Map();
@@ -48,6 +85,7 @@ function restore(){
  view=['sites','pages','saved'].includes(p.get('view'))?p.get('view'):'assets';
  filters={kind:p.get('kind')||'all'};
  for(const key of fields)filters[key]=p.get(key)||'';
+ if(!report)filters.review='';
  if(view==='pages'&&filters.sort==='With artwork'){filters.coverage=filters.sort;filters.sort=''}
  if(filters.project&&!Object.hasOwn(sites,filters.project))filters.project=projectList.find(s=>s.title===filters.project)?.key||'';
  panelOpen=fields.some(k=>k!=='sort'&&filters[k]);
@@ -64,8 +102,9 @@ function url(extra={},push=false){
 const compare=new Intl.Collator('en-AU',{numeric:true,sensitivity:'base'}).compare;
 const byName=(a,b)=>compare(a.title,b.title);
 const alpha=['Name A–Z','Name Z–A'];
-const fields=['collection','use','sort','project','shape','format','placement','type','size','coverage','topic','edition'];
+const fields=['collection','use','sort','project','shape','format','placement','type','size','coverage','topic','edition','review'];
 const sorts={
+ 'WebP savings':(a,b)=>saving(b)-saving(a)||b.bytes-a.bytes,
  'Latest additions':(a,b)=>b.edition-a.edition,
  'Name A–Z':byName,'Name Z–A':(a,b)=>byName(b,a),
  'Collection':(a,b)=>compare(a.collection,b.collection)||byName(a,b),
@@ -97,7 +136,8 @@ function select(name,placeholder,values){
 }
 function assetPanel(){
  return select('project','All projects',projectList.filter(s=>s.assets.length).sort(byName).map(s=>[s.key,s.title]))+
- select('edition','All batches',[['latest','Latest batch']])+
+ select('edition','All batches',[['latest','Latest batch'],...unique(assets.map(a=>String(a.edition))).reverse().map(n=>[n,'Batch '+n])])+
+ (report?select('review','WebP review',[['all','All flagged'],['file','Flagged originals'],['preview','Flagged previews'],...Object.entries(reasons).filter(([k])=>report.review.some(r=>r.reason===k))]):'')+
  select('collection','All collections',unique(assets.map(a=>a.collection)))+
  select('use','All uses',unique(assets.flatMap(a=>a.uses)))+
  select('shape','Any shape',['Landscape','Portrait','Square'])+
@@ -108,7 +148,8 @@ function assetPanel(){
 }
 function assetMatches(a){
  const f=filters;
- if(f.edition==='latest'&&a.edition!==latestEdition)return false;
+ if(f.edition&&a.edition!==(f.edition==='latest'?latestEdition:Number(f.edition)))return false;
+ if(f.review&&!reviews(a).length)return false;
  if(f.project&&a.project!==f.project&&!a.pages.some(p=>p.project===f.project))return false;
  if(f.collection&&a.collection!==f.collection||f.use&&!a.uses.includes(f.use)||f.format&&a.format!==f.format)return false;
  if(f.shape&&f.shape!==(a.width===a.height?'Square':a.width>a.height?'Landscape':'Portrait'))return false;
@@ -146,7 +187,7 @@ function render(update=true){
    controls='<div class="tabs">'+Object.entries(kinds).map(([k,t])=>`<button data-kind="${k}" class="${filters.kind===k?'active':''}">${t}<small>${k==='all'?base.length:base.filter(a=>a.kind===k).length}</small></button>`).join('')+'</div>';
    panel=assetPanel();
    shown=base.filter(a=>filters.kind==='all'||filters.kind===a.kind);
-   options=['Latest additions',...alpha,'Most pages','Collection','Project','Sheet order','Largest','Smallest','File size ↑','File size ↓'];
+   options=['Latest additions',...(report?['WebP savings']:[]),...alpha,'Most pages','Collection','Project','Sheet order','Largest','Smallest','File size ↑','File size ↓'];
  }else{
    controls=`<h2>${view==='sites'?'Project directory':'Page directory'}</h2>`;
    options=[...alpha,'Most assets',view==='sites'?'Most pages':'Project'];
@@ -173,7 +214,7 @@ function render(update=true){
  $('toolbar').innerHTML=controls;
  const reset=query.length||Object.entries(filters).some(([k,v])=>v&&v!=='all');
  $('status').innerHTML=`${shown.length.toLocaleString()} ${view==='sites'?'projects':view==='pages'?'pages':view==='saved'?(shown.length===1?'saved asset':'saved assets'):(shown.length===1?'asset':'assets')} ${reset?'<button data-reset>Clear filters</button>':''}`;
- paint();
+ auditPanel();paint();
 }
 
 function saveButton(a){
@@ -183,7 +224,7 @@ function saveButton(a){
 function card(a,i){
  if(view==='sites')return `<article class="listing"><h3><button data-site="${esc(a.key)}">${esc(a.title)}</button></h3><p>${esc(a.description)}</p><div class="sourceName">${a.assets.length} assets · ${a.pages.length} pages</div>${link(a.site||a.repo,a.site?'Visit site':'Source')} <button data-site="${esc(a.key)}">Explore →</button></article>`;
  if(view==='pages')return `<article class="listing"><button class="labels" data-site="${esc(a.project)}">${esc(sites[a.project].title)}</button><h3>${link(a.url,a.title)}</h3><small>${esc(new URL(a.url).pathname)}</small>${a.ids.length?`<p><button data-page="${esc(a.url)}">View artwork (${a.ids.length}) →</button></p>`:''}</article>`;
- return `<article class="card"><button class="open" data-id="${a.id}"><span class="visual ${a.kind} tone${i%5} ${a.id.startsWith('prototype.')?'prototype':''}"><img loading="${i<4?'eager':'lazy'}" fetchpriority="${i<4?'high':'auto'}" alt="" src="${a.preview}"></span><span class="caption"><span class="sourceName">${esc(a.collection)}</span><strong title="${esc(a.title)}">${esc(a.title)}</strong><span class="meta"><i class="${a.kind}"></i>${a.frame?'Frame':a.animated?'Animated '+label[a.kind].toLowerCase():label[a.kind]} · ${a.width} × ${a.height}<span>${a.cells?a.cells.length+' cells':a.pages.length?a.pages.length+' pg':''}</span></span></span></button>${saveButton(a)}</article>`;
+ return `<article class="card"><button class="open" data-id="${a.id}"><span class="visual ${a.kind} tone${i%5} ${a.id.startsWith('prototype.')?'prototype':''}"><img loading="${i<4?'eager':'lazy'}" fetchpriority="${i<4?'high':'auto'}" alt="" src="${a.preview}"></span><span class="caption"><span class="sourceName">${esc(a.collection)}</span><strong title="${esc(a.title)}">${esc(a.title)}</strong>${(filters.review||filters.sort===`WebP savings`)?reviews(a).map(r=>`<span class="trial">${reviewText(r)}</span>`).join(``):``}<span class="meta"><i class="${a.kind}"></i>${a.frame?'Frame':a.animated?'Animated '+label[a.kind].toLowerCase():label[a.kind]} · ${a.width} × ${a.height}<span>${a.cells?a.cells.length+' cells':a.pages.length?a.pages.length+' pg':''}</span></span></span></button>${saveButton(a)}</article>`;
 }
 function paint(){
  $('grid').innerHTML=shown.slice(0,limit).map(card).join('')||`<p>${view==='saved'&&!saved.size?'Use the heart on an asset to save it in this browser.':'No matches. Try fewer words or clear the filters.'}</p>`;
@@ -226,7 +267,8 @@ function showAsset(id,push=true){
  const sprite=parent?`<h3>Sheet and location</h3><button class="labels" data-id="${parent.id}">${esc(parent.title)} →</button> · Cell ${a.cell} of ${parent.cells.length} · Origin ${a.rect[0]}, ${a.rect[1]} px · ${a.rect[2]} × ${a.rect[3]} px on sheet`:'';
  show(`<div class="labels">${esc(a.collection)} / ${label[a.kind]}</div><h2>${esc(a.title)}</h2>
  <div class="row"><div class="big ${a.kind}"><img src="${a.file}" alt="${esc(a.alt)}">${sheetMap(a)}</div><div>
- <code>${id}</code><p>${a.width} × ${a.height} px · ${a.format} · ${a.bytes>=1048576?(a.bytes/1048576).toFixed(1)+' MB':Math.ceil(a.bytes/1024)+' KB'} ${a.animated?'· Animated':''} ${a.transparent?'· Transparent':''}</p>
+ <code>${id}</code><p>${a.width} × ${a.height} px · ${a.format} · ${bytes(a.bytes)} ${a.animated?'· Animated':''} ${a.transparent?'· Transparent':''}</p>
+ ${(flagged.get(id)||[]).map(r=>`<aside class="trial">${reviewText(r)}<br>${r.saving?'Estimated saving '+bytes(r.saving)+'. ':'No qualifying saving. '}${r.reason==='lossless'?'Pixel match verified.':r.reason==='webp'?'Inspect detail before re-encoding.':'Review manually.'}${r.reason==='lossless'&&r.webp&&r.webp<r.lossless?' Quality 85 trial '+bytes(r.webp)+' (lossy).':''}</aside>`).join('')}
  <div class="buttons"><a class="primary" href="${a.file}" download>Download</a><button data-copy="id">Copy ID</button><button data-copy="file">Copy URL</button><button data-copy="record">Copy record</button><button data-copy="link">Share link</button></div>
  <p>${esc(a.uses.join(' · '))}</p><p class="muted">${esc(a.style)}</p>${sprite}
  </div></div>
@@ -280,4 +322,9 @@ dialog.onclose=()=>{if(!dialog.open)url()};
 dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
 window.onpopstate=restore;
 document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==$('q')&&!dialog.open){e.preventDefault();$('q').focus()}});
-Promise.all(['catalog','network','links'].map(async f=>{const r=await fetch(f+'.json?v=3');if(!r.ok)throw Error(f);return r.json()})).then(init).catch(e=>{$('status').textContent='Could not load the library. Reload the page or open the JSON catalogue below.';console.error(e)});
+async function data(f){
+ const r=await fetch(f+'.json?v=4');
+ if(!r.ok)throw Error(f);
+ return r.json();
+}
+Promise.all([data('catalog'),data('network'),data('links'),data('storage').catch(()=>null)]).then(init).catch(e=>{$('status').textContent='Could not load the library. Reload the page or open the JSON catalogue below.';console.error(e)});

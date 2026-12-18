@@ -26,3 +26,15 @@ dialog{width:min(950px,95vw);border:0;border-radius:18px;padding:0;color:inherit
  .sourceName{font-size:11px}
  .meta{flex-wrap:wrap}
 }
+
+.results{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin:17px 0}
+.results #status{margin:0}
+#storage{font-size:14px;font-weight:600;text-decoration:none}
+#storage:hover{text-decoration:underline}
+#storage.warn{color:#9d3516}
+#audit:not([hidden]){display:grid;grid-template-columns:1fr 1.3fr;gap:24px;padding:20px;background:#e5f2ef;color:#183d39;border:1px solid #c1dbd5;border-radius:14px;margin:14px 0 22px;font-size:14px}
+#audit p{margin:4px 0}
+#audit strong{font-size:16px}
+.usage meter{display:block;width:100%;height:22px;margin:4px 0;accent-color:#076c65}
+.trial{display:block;color:#6f4512;background:#fff2dc;border-radius:7px;font-size:13px;line-height:1.45;padding:6px 8px;margin:8px 0;white-space:normal}
+@media(max-width:740px){#audit:not([hidden]){grid-template-columns:1fr;gap:14px;padding:15px}.results{margin:12px 0}#storage{font-size:13px}}

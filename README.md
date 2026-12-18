@@ -6,13 +6,23 @@ Search for a subject, project, page, collection or intended use. Open [Island fe
 
 ## Browse the expanded collection
 
-The 18 December 2026 snapshot includes 1,132 assets from 40 repositories across 46 collections. The 597 sprites include 96 animation frames and 173 prototype cutouts. There are also 28 full sheets and 507 GenAI illustrations. The directory covers 198 projects, including projects without artwork in this library. It draws on public links and sitemaps. Some page titles come from URL paths, and individual destinations can change.
+The 18 December 2026 snapshot includes 1,171 assets from 43 repositories across 50 collections. The 597 sprites include 96 animation frames and 173 prototype cutouts. There are also 28 full sheets and 546 GenAI illustrations. The directory covers 198 projects, including projects without artwork in this library. It draws on public links and sitemaps. Some page titles come from URL paths, and individual destinations can change.
 
-- [See the 762 additions](https://auraofintelligence.github.io/sprite-and-image-library/?edition=latest) or sort by Latest additions to keep older work in the results. Batches track library intake, independent of creation dates and file versions.
+- [See the newest batch](https://auraofintelligence.github.io/sprite-and-image-library/?edition=latest) or sort by Latest additions to keep older work in the results. Batches track library intake, independent of creation dates and file versions.
 - [Browse frames in sheet order](https://auraofintelligence.github.io/sprite-and-image-library/?type=Animation%20frames&sort=Sheet%20order) or [find transparent sprites by pixel area](https://auraofintelligence.github.io/sprite-and-image-library/?kind=sprite&type=Transparent&sort=Largest).
 - [Find pages with the most mapped artwork](https://auraofintelligence.github.io/sprite-and-image-library/?view=pages&coverage=With%20artwork&sort=Most%20assets) or [projects with the most indexed pages](https://auraofintelligence.github.io/sprite-and-image-library/?view=sites&sort=Most%20pages).
 
 Combine Filters with search and sorting, then share the address bar link. Open an asset for its named sheet, individual exports, public uses, source and credit.
+
+## Storage review
+
+[Open the WebP review list](https://auraofintelligence.github.io/sprite-and-image-library/?review=all&sort=WebP%20savings) · [Lossless candidates](https://auraofintelligence.github.io/sprite-and-image-library/?review=lossless&sort=WebP%20savings) · [Review data](storage.json)
+
+The 1 GB budget counts files in the current revision including originals, previews, metadata, tools and the site. Measurements use decimal units. Git history and local caches are separate. A warning appears from 800 MB. Run `python tools/storage.py` for an exact committed size or `python tools/storage.py --audit` to refresh the gallery report from the working tree. Full builds refresh it automatically. The first audit is slower because it tests every original and preview. Subsequent runs cache trial sizes locally by file hash and encoder version.
+
+- PNGs get a lossless WebP trial checked against decoded RGBA pixels. All raster files also get a WebP trial at quality 85 for originals or 80 for previews. Trials use the same dimensions and check alpha, frame count, timing and loop settings. Re-encoding an existing WebP can degrade detail.
+- A candidate must save at least 20% and 50 KB for originals or 20 KB for previews. Prefer lossless savings whenever they qualify. Originals of 1 MB or more and previews of 100 KB or more get flagged even without qualifying savings. Trials that fail the structural checks require manual review.
+- Estimated savings assume one replacement per qualifying file. The tests run in memory. No replacements are made. Check appearance, licensing, sheet coordinates and downstream compatibility before approving any change. Adding a second encoding while retaining a pinned original increases archive size.
 
 ## Shared files
 

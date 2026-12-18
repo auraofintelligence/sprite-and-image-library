@@ -1,0 +1,155 @@
+{
+  "key": "sire",
+  "edition": 3,
+  "version": 1,
+  "collection": "Australian Sire",
+  "project": "australiansire",
+  "source": "australiansire",
+  "commit": "0ba843368bbd9d62ebce21c053c6b6a080efc317",
+  "webroot": "",
+  "evidence": "ARTWORK.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on Australian Sire by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/australiansire\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "storytelling",
+    "writing",
+    "fiction",
+    "island"
+  ],
+  "style": "Follow the framing and palette of the Australian Sire collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "arrivals-reunion",
+      "title": "Arrivals reunion",
+      "kind": "art",
+      "sourcePath": "assets/arrivals-reunion.webp",
+      "sha256": "86122d3a7389f767476c4aca05d00e947f122ba7403a14346d54a2dfe14bb6b2",
+      "tags": [
+        "arrivals",
+        "reunion"
+      ],
+      "alt": "Three adult women welcome the long-haired Sire and his travel bag at a future coastal arrivals terrace, with a sea-glider docked behind them."
+    },
+    {
+      "key": "festival",
+      "title": "Festival",
+      "kind": "art",
+      "sourcePath": "assets/festival.webp",
+      "sha256": "05c2e59d6c9a9365bd87802145fb99a870b78ccca1907285ac3b78fe803bf127",
+      "tags": [
+        "festival"
+      ],
+      "alt": "A long-haired Australian writer listens as a woman approaches him at a colourful worldbuilding festival."
+    },
+    {
+      "key": "island-conversation",
+      "title": "Island conversation",
+      "kind": "art",
+      "sourcePath": "assets/island-conversation.webp",
+      "sha256": "34f05c06552e49ca952165b802061c20c9679bf1d655afde91454c86215a3060",
+      "tags": [
+        "island",
+        "conversation"
+      ],
+      "alt": "Two women begin a cheerful conversation with Sire beside the bodyboards at an island surf pavilion."
+    },
+    {
+      "key": "ocean",
+      "title": "Underwater city",
+      "kind": "art",
+      "sourcePath": "assets/ocean.webp",
+      "sha256": "be51ee74176a897475639fad70baf5e81b7a6b46a7dad0c36783da3aedb14bb6",
+      "tags": [
+        "ocean"
+      ],
+      "alt": "A woman envoy shows Sire an engineered underwater city through a copper-ribbed glass gallery."
+    },
+    {
+      "key": "oracle",
+      "title": "Three journeys under the stars",
+      "kind": "art",
+      "sourcePath": "assets/oracle.webp",
+      "sha256": "e592bf7ee41c140fbea9a80701eaf5dcae2b599a8400018bd30f8c72891a0105",
+      "tags": [
+        "oracle"
+      ],
+      "alt": "Three physical journey models stand within a star-filled hollow geosphere."
+    },
+    {
+      "key": "reading-room-invitation",
+      "title": "Reading room invitation",
+      "kind": "art",
+      "sourcePath": "assets/reading-room-invitation.webp",
+      "sha256": "cc507d24bce54ecd5e0ae4d5f905d14d7e364347f8833b0f2ddc9676a99a569a",
+      "tags": [
+        "reading",
+        "room",
+        "invitation"
+      ],
+      "alt": "Two adult readers, one visibly pregnant in saffron, begin a lively conversation with Sire over an illustrated book in a colourful reading room."
+    },
+    {
+      "key": "seven-torus",
+      "title": "Seven connected worlds",
+      "kind": "art",
+      "sourcePath": "assets/seven-torus.webp",
+      "sha256": "a6560d137666c49143ad5ff477e519e31ba861b8bb52bcb826122d3e6ac1a9af",
+      "tags": [
+        "seven",
+        "torus"
+      ],
+      "alt": "Walkways connect seven richly coloured toroidal structures, with a library, studio and garden opening from the shared space."
+    },
+    {
+      "key": "shared-table-evening",
+      "title": "Shared table evening",
+      "kind": "art",
+      "sourcePath": "assets/shared-table-evening.webp",
+      "sha256": "bb26cb24f24239b554b28cf578227cbabaabfbac9cb7965b1990656870ac74e0",
+      "tags": [
+        "shared",
+        "table",
+        "evening"
+      ],
+      "alt": "A pregnant woman in teal calls Sire over as adult friends share a laugh and prepare dinner in a colourful coastal home."
+    },
+    {
+      "key": "theatre-reception",
+      "title": "Theatre reception",
+      "kind": "art",
+      "sourcePath": "assets/theatre-reception.webp",
+      "sha256": "d496eaa4a42725fae5f31f0dffba1ae3aa8e28d881df6288120d7e3a4a49d4ed",
+      "tags": [
+        "theatre",
+        "reception"
+      ],
+      "alt": "A visibly pregnant singer in a garnet dress and her friend in emerald invite Sire to join their conversation in a future theatre lounge."
+    },
+    {
+      "key": "threshold",
+      "title": "Mountain doorway",
+      "kind": "art",
+      "sourcePath": "assets/threshold.webp",
+      "sha256": "d0c43553f98c8e5e1c2095b340f16dcc1c8db5c970d9cb6f8b079a90314624eb",
+      "tags": [
+        "threshold"
+      ],
+      "alt": "An adult woman envoy opens a mountain doorway and welcomes Sire in from the rain."
+    },
+    {
+      "key": "writer",
+      "title": "Writer",
+      "kind": "art",
+      "sourcePath": "assets/writer.webp",
+      "sha256": "896c008e108de1870514b5f1e14f15c0cecbc77015dcefa03709befd29abc222",
+      "tags": [
+        "writer"
+      ],
+      "alt": "An imagined portrait of the long-haired writer with glasses beside a harbour."
+    }
+  ]
+}
