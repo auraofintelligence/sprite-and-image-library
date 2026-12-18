@@ -6401,5 +6401,525 @@
     "keys": [
       "hero-workflow"
     ]
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "culture-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/",
+    "title": "Right to Repair · Home",
+    "keys": [
+      "digital-twin",
+      "dunwich",
+      "cooperative"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/",
+    "title": "Right to Repair · Home",
+    "keys": [
+      "open-sketchbook",
+      "field-trip-backpack",
+      "shared-picnic-table",
+      "workshop-cabin",
+      "outdoor-presentation",
+      "pocket-ai-projector",
+      "island-ferry",
+      "island-radio-dish",
+      "connected-campus",
+      "living-earth"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "network-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/",
+    "title": "Right to Repair · Home",
+    "keys": [
+      "connections-hero"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "resilience-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/",
+    "title": "Right to Repair · Home",
+    "keys": [
+      "network-1536"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "middle-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/",
+    "title": "Right to Repair · Home",
+    "keys": [
+      "national-discovery"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "reuse-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#why",
+    "title": "Right to Repair · Why repair?",
+    "keys": [
+      "material-streams"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "reuse-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#workshop",
+    "title": "Right to Repair · The workshop",
+    "keys": [
+      "microfactory-tools"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "resilience-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#library",
+    "title": "Right to Repair · Repair library",
+    "keys": [
+      "practice-1536"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "culture-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#training",
+    "title": "Right to Repair · Education & training",
+    "keys": [
+      "cooperative"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "culture-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#twins",
+    "title": "Right to Repair · Digital twins",
+    "keys": [
+      "uses"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "middle-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#cost",
+    "title": "Right to Repair · Economics",
+    "keys": [
+      "economics"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "middle-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#participate",
+    "title": "Right to Repair · Participate",
+    "keys": [
+      "connections"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "map-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#participate",
+    "title": "Right to Repair · Participate",
+    "keys": [
+      "trades-repairs",
+      "workshop-maker-space",
+      "education-learning",
+      "community-club"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "network-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#about",
+    "title": "Right to Repair · About",
+    "keys": [
+      "sources-hero"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "map-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/0",
+    "title": "Right to Repair · Mallon Street",
+    "keys": [
+      "workshop-maker-space"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/0",
+    "title": "Right to Repair · Mallon Street",
+    "keys": [
+      "ferry-terminal",
+      "project-roundtable",
+      "ai-workshop-desk",
+      "coastal-field-station",
+      "lighthouse-and-ferry"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "sandworm-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/1",
+    "title": "Right to Repair · Junner Street",
+    "keys": [
+      "ferry-hall"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "map-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/1",
+    "title": "Right to Repair · Junner Street",
+    "keys": [
+      "ferry-terminal"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/1",
+    "title": "Right to Repair · Junner Street",
+    "keys": [
+      "ferry-terminal",
+      "project-roundtable",
+      "ai-workshop-desk",
+      "coastal-field-station",
+      "lighthouse-and-ferry"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "reuse-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/2",
+    "title": "Right to Repair · One Mile",
+    "keys": [
+      "home-reuse-depot"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "map-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/2",
+    "title": "Right to Repair · One Mile",
+    "keys": [
+      "trades-repairs"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/2",
+    "title": "Right to Repair · One Mile",
+    "keys": [
+      "ferry-terminal",
+      "project-roundtable",
+      "ai-workshop-desk",
+      "coastal-field-station",
+      "lighthouse-and-ferry"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "culture-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/3",
+    "title": "Right to Repair · Amity Point",
+    "keys": [
+      "cooperative"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "map-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/3",
+    "title": "Right to Repair · Amity Point",
+    "keys": [
+      "community-club"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/3",
+    "title": "Right to Repair · Amity Point",
+    "keys": [
+      "ferry-terminal",
+      "project-roundtable",
+      "ai-workshop-desk",
+      "coastal-field-station",
+      "lighthouse-and-ferry"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "resilience-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/4",
+    "title": "Right to Repair · Point Lookout",
+    "keys": [
+      "network-1536"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "map-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/4",
+    "title": "Right to Repair · Point Lookout",
+    "keys": [
+      "education-learning"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/4",
+    "title": "Right to Repair · Point Lookout",
+    "keys": [
+      "ferry-terminal",
+      "project-roundtable",
+      "ai-workshop-desk",
+      "coastal-field-station",
+      "lighthouse-and-ferry"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "sandworm-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/5",
+    "title": "Right to Repair · Main Beach",
+    "keys": [
+      "coastal-station"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "map-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/5",
+    "title": "Right to Repair · Main Beach",
+    "keys": [
+      "waste-recycling"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#island/5",
+    "title": "Right to Repair · Main Beach",
+    "keys": [
+      "ferry-terminal",
+      "project-roundtable",
+      "ai-workshop-desk",
+      "coastal-field-station",
+      "lighthouse-and-ferry"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "network-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/0",
+    "title": "Right to Repair · Walk the floor",
+    "keys": [
+      "sources-hero"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/0",
+    "title": "Right to Repair · Walk the floor",
+    "keys": [
+      "open-sketchbook"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "resilience-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/1",
+    "title": "Right to Repair · Pack the first kit",
+    "keys": [
+      "continuity-test-1536"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/1",
+    "title": "Right to Repair · Pack the first kit",
+    "keys": [
+      "field-trip-backpack"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/2",
+    "title": "Right to Repair · Host a repair day",
+    "keys": [
+      "shared-picnic-table"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/3",
+    "title": "Right to Repair · Open the shared room",
+    "keys": [
+      "workshop-cabin"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/4",
+    "title": "Right to Repair · Teach a repair skill",
+    "keys": [
+      "outdoor-presentation"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "culture-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/5",
+    "title": "Right to Repair · Catalogue island equipment",
+    "keys": [
+      "digital-twin"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/5",
+    "title": "Right to Repair · Catalogue island equipment",
+    "keys": [
+      "pocket-ai-projector"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "middle-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/6",
+    "title": "Right to Repair · Send a job across the bay",
+    "keys": [
+      "federation"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/6",
+    "title": "Right to Repair · Send a job across the bay",
+    "keys": [
+      "island-ferry"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "middle-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/7",
+    "title": "Right to Repair · Run an outage drill",
+    "keys": [
+      "installation"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/7",
+    "title": "Right to Repair · Run an outage drill",
+    "keys": [
+      "island-radio-dish"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "network-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/8",
+    "title": "Right to Repair · Exchange approved offers",
+    "keys": [
+      "structure-hero"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/8",
+    "title": "Right to Repair · Exchange approved offers",
+    "keys": [
+      "island-ferry",
+      "island-radio-dish",
+      "connected-campus"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "middle-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/9",
+    "title": "Right to Repair · Launch another community",
+    "keys": [
+      "national-discovery"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
+  },
+  {
+    "project": "Right-to-repair",
+    "pack": "straddie-v1",
+    "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/9",
+    "title": "Right to Repair · Launch another community",
+    "keys": [
+      "living-earth"
+    ],
+    "evidence": "Rendered in public workshop, including selectable views"
   }
 ]

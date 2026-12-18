@@ -8455,6 +8455,24 @@
           "url": "https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/cooperative.html",
           "project": "ready-set-co-op-cultural-intelligence-node",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Education & training",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#training",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Amity Point",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/3",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -8542,6 +8560,18 @@
           "url": "https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/digital-twin.html",
           "project": "ready-set-co-op-cultural-intelligence-node",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Catalogue island equipment",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/5",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -8585,6 +8615,12 @@
           "url": "https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/dunwich.html",
           "project": "ready-set-co-op-cultural-intelligence-node",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -8708,6 +8744,12 @@
           "url": "https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/uses.html",
           "project": "ready-set-co-op-cultural-intelligence-node",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Digital twins",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#twins",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -20848,7 +20890,20 @@
       "evidence": "https://github.com/auraofintelligence/ready-set-co-op-trust-hub/blob/2af7ba6148958be855345af7c16a31969972dce7/assets/map-icons/catalog.json",
       "credit": "Based on ready-set-co-op-trust-hub by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/ready-set-co-op-trust-hub\nUsed under the Strange But True Public Source Licence.",
       "licence": "https://github.com/auraofintelligence/ready-set-co-op-trust-hub/blob/2af7ba6148958be855345af7c16a31969972dce7/LICENCE.md",
-      "pages": [],
+      "pages": [
+        {
+          "title": "Right to Repair · Participate",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#participate",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · One Mile",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/2",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        }
+      ],
       "animated": false,
       "bytes": 42727,
       "sheet": "map.business-services@1",
@@ -21204,7 +21259,20 @@
       "evidence": "https://github.com/auraofintelligence/ready-set-co-op-trust-hub/blob/2af7ba6148958be855345af7c16a31969972dce7/assets/map-icons/catalog.json",
       "credit": "Based on ready-set-co-op-trust-hub by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/ready-set-co-op-trust-hub\nUsed under the Strange But True Public Source Licence.",
       "licence": "https://github.com/auraofintelligence/ready-set-co-op-trust-hub/blob/2af7ba6148958be855345af7c16a31969972dce7/LICENCE.md",
-      "pages": [],
+      "pages": [
+        {
+          "title": "Right to Repair · Participate",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#participate",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Mallon Street",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/0",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        }
+      ],
       "animated": false,
       "bytes": 66745,
       "sheet": "map.business-services@1",
@@ -21357,7 +21425,20 @@
       "evidence": "https://github.com/auraofintelligence/ready-set-co-op-trust-hub/blob/2af7ba6148958be855345af7c16a31969972dce7/assets/map-icons/catalog.json",
       "credit": "Based on ready-set-co-op-trust-hub by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/ready-set-co-op-trust-hub\nUsed under the Strange But True Public Source Licence.",
       "licence": "https://github.com/auraofintelligence/ready-set-co-op-trust-hub/blob/2af7ba6148958be855345af7c16a31969972dce7/LICENCE.md",
-      "pages": [],
+      "pages": [
+        {
+          "title": "Right to Repair · Participate",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#participate",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Amity Point",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/3",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        }
+      ],
       "animated": false,
       "bytes": 56273,
       "sheet": "map.community-sports@1",
@@ -22018,7 +22099,20 @@
       "evidence": "https://github.com/auraofintelligence/ready-set-co-op-trust-hub/blob/2af7ba6148958be855345af7c16a31969972dce7/assets/map-icons/catalog.json",
       "credit": "Based on ready-set-co-op-trust-hub by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/ready-set-co-op-trust-hub\nUsed under the Strange But True Public Source Licence.",
       "licence": "https://github.com/auraofintelligence/ready-set-co-op-trust-hub/blob/2af7ba6148958be855345af7c16a31969972dce7/LICENCE.md",
-      "pages": [],
+      "pages": [
+        {
+          "title": "Right to Repair · Participate",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#participate",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Point Lookout",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/4",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        }
+      ],
       "animated": false,
       "bytes": 50588,
       "sheet": "map.community-sports@1",
@@ -22173,7 +22267,14 @@
       "evidence": "https://github.com/auraofintelligence/ready-set-co-op-trust-hub/blob/2af7ba6148958be855345af7c16a31969972dce7/assets/map-icons/catalog.json",
       "credit": "Based on ready-set-co-op-trust-hub by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/ready-set-co-op-trust-hub\nUsed under the Strange But True Public Source Licence.",
       "licence": "https://github.com/auraofintelligence/ready-set-co-op-trust-hub/blob/2af7ba6148958be855345af7c16a31969972dce7/LICENCE.md",
-      "pages": [],
+      "pages": [
+        {
+          "title": "Right to Repair · Junner Street",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/1",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        }
+      ],
       "animated": false,
       "bytes": 58040,
       "sheet": "map.facilities-public@1",
@@ -22701,7 +22802,14 @@
       "evidence": "https://github.com/auraofintelligence/ready-set-co-op-trust-hub/blob/2af7ba6148958be855345af7c16a31969972dce7/assets/map-icons/catalog.json",
       "credit": "Based on ready-set-co-op-trust-hub by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/ready-set-co-op-trust-hub\nUsed under the Strange But True Public Source Licence.",
       "licence": "https://github.com/auraofintelligence/ready-set-co-op-trust-hub/blob/2af7ba6148958be855345af7c16a31969972dce7/LICENCE.md",
-      "pages": [],
+      "pages": [
+        {
+          "title": "Right to Repair · Main Beach",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/5",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        }
+      ],
       "animated": false,
       "bytes": 47115,
       "sheet": "map.facilities-public@1",
@@ -23667,6 +23775,12 @@
           "url": "https://auraofintelligence.github.io/installing-the-missing-middle/connections.html",
           "project": "installing-the-missing-middle",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Participate",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#participate",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -23710,6 +23824,12 @@
           "url": "https://auraofintelligence.github.io/installing-the-missing-middle/economics.html",
           "project": "installing-the-missing-middle",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Economics",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#cost",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -23753,6 +23873,12 @@
           "url": "https://auraofintelligence.github.io/installing-the-missing-middle/federation.html",
           "project": "installing-the-missing-middle",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Send a job across the bay",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/6",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -23839,6 +23965,12 @@
           "url": "https://auraofintelligence.github.io/installing-the-missing-middle/installation.html",
           "project": "installing-the-missing-middle",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Run an outage drill",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/7",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -23926,6 +24058,18 @@
           "url": "https://auraofintelligence.github.io/installing-the-missing-middle/national-discovery.html",
           "project": "installing-the-missing-middle",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Launch another community",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/9",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -25376,6 +25520,12 @@
           "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/connections.html",
           "project": "multi-site-Minjerribah-network",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -25851,6 +26001,18 @@
           "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/sources.html",
           "project": "multi-site-Minjerribah-network",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · About",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#about",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Walk the floor",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/0",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -25895,6 +26057,12 @@
           "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/structure.html",
           "project": "multi-site-Minjerribah-network",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Exchange approved offers",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/8",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -45848,6 +46016,12 @@
           "url": "https://auraofintelligence.github.io/aura-disaster-resilience/network.html",
           "project": "aura-disaster-resilience",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Pack the first kit",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/1",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -46208,6 +46382,18 @@
           "url": "https://auraofintelligence.github.io/aura-disaster-resilience/network.html",
           "project": "aura-disaster-resilience",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Point Lookout",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/4",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -46348,6 +46534,12 @@
           "url": "https://auraofintelligence.github.io/aura-disaster-resilience/practice.html",
           "project": "aura-disaster-resilience",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Repair library",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#library",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -46670,6 +46862,12 @@
           "url": "https://auraofintelligence.github.io/straddie-tip-loop-lab/",
           "project": "straddie-tip-loop-lab",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · One Mile",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/2",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -46759,6 +46957,12 @@
           "url": "https://auraofintelligence.github.io/straddie-tip-loop-lab/streams.html",
           "project": "straddie-tip-loop-lab",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Why repair?",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#why",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -46803,6 +47007,12 @@
           "url": "https://auraofintelligence.github.io/straddie-tip-loop-lab/microfactory.html",
           "project": "straddie-tip-loop-lab",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · The workshop",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#workshop",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -46988,6 +47198,12 @@
           "url": "https://sandwormsystems.xyz/gumpi-terminal",
           "project": "sandworm-subterranean-systems",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Junner Street",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/1",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -47090,6 +47306,12 @@
           "url": "https://sandwormsystems.xyz/tunnel-studio",
           "project": "sandworm-subterranean-systems",
           "evidence": "script"
+        },
+        {
+          "title": "Right to Repair · Main Beach",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/5",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -54634,6 +54856,18 @@
           "url": "https://meetmeonstraddie.strangebuttrue.xyz/join-in",
           "project": "meet-me-on-straddie",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Catalogue island equipment",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/5",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -54901,6 +55135,18 @@
           "url": "https://meetmeonstraddie.strangebuttrue.xyz/gatherings",
           "project": "meet-me-on-straddie",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Walk the floor",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/0",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -55060,6 +55306,18 @@
           "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-faculty-away-day",
           "project": "meet-me-on-straddie",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Pack the first kit",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/1",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -55330,7 +55588,44 @@
       "evidence": "https://github.com/auraofintelligence/meet-me-on-straddie/blob/8152259bd51e1ada37ad3c925667f6d94eab4242/build.py",
       "credit": "Based on meet-me-on-straddie by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/meet-me-on-straddie\nUsed under the Strange But True Public Source Licence.",
       "licence": "https://github.com/auraofintelligence/meet-me-on-straddie/blob/8152259bd51e1ada37ad3c925667f6d94eab4242/LICENCE.md",
-      "pages": [],
+      "pages": [
+        {
+          "title": "Right to Repair · Mallon Street",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/0",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Junner Street",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/1",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · One Mile",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/2",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Amity Point",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/3",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Point Lookout",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/4",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Main Beach",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/5",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        }
+      ],
       "animated": false,
       "bytes": 426257,
       "sheet": "straddie.island-experiences@1",
@@ -55374,7 +55669,44 @@
       "evidence": "https://github.com/auraofintelligence/meet-me-on-straddie/blob/8152259bd51e1ada37ad3c925667f6d94eab4242/build.py",
       "credit": "Based on meet-me-on-straddie by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/meet-me-on-straddie\nUsed under the Strange But True Public Source Licence.",
       "licence": "https://github.com/auraofintelligence/meet-me-on-straddie/blob/8152259bd51e1ada37ad3c925667f6d94eab4242/LICENCE.md",
-      "pages": [],
+      "pages": [
+        {
+          "title": "Right to Repair · Mallon Street",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/0",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Junner Street",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/1",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · One Mile",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/2",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Amity Point",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/3",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Point Lookout",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/4",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Main Beach",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/5",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        }
+      ],
       "animated": false,
       "bytes": 414352,
       "sheet": "straddie.island-experiences@1",
@@ -55462,7 +55794,20 @@
       "evidence": "https://github.com/auraofintelligence/meet-me-on-straddie/blob/8152259bd51e1ada37ad3c925667f6d94eab4242/build.py",
       "credit": "Based on meet-me-on-straddie by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/meet-me-on-straddie\nUsed under the Strange But True Public Source Licence.",
       "licence": "https://github.com/auraofintelligence/meet-me-on-straddie/blob/8152259bd51e1ada37ad3c925667f6d94eab4242/LICENCE.md",
-      "pages": [],
+      "pages": [
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Host a repair day",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/2",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        }
+      ],
       "animated": false,
       "bytes": 437343,
       "sheet": "straddie.island-experiences@1",
@@ -55604,7 +55949,44 @@
       "evidence": "https://github.com/auraofintelligence/meet-me-on-straddie/blob/8152259bd51e1ada37ad3c925667f6d94eab4242/build.py",
       "credit": "Based on meet-me-on-straddie by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/meet-me-on-straddie\nUsed under the Strange But True Public Source Licence.",
       "licence": "https://github.com/auraofintelligence/meet-me-on-straddie/blob/8152259bd51e1ada37ad3c925667f6d94eab4242/LICENCE.md",
-      "pages": [],
+      "pages": [
+        {
+          "title": "Right to Repair · Mallon Street",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/0",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Junner Street",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/1",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · One Mile",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/2",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Amity Point",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/3",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Point Lookout",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/4",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Main Beach",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/5",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        }
+      ],
       "animated": false,
       "bytes": 392797,
       "sheet": "straddie.community-gatherings@1",
@@ -55648,7 +56030,44 @@
       "evidence": "https://github.com/auraofintelligence/meet-me-on-straddie/blob/8152259bd51e1ada37ad3c925667f6d94eab4242/build.py",
       "credit": "Based on meet-me-on-straddie by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/meet-me-on-straddie\nUsed under the Strange But True Public Source Licence.",
       "licence": "https://github.com/auraofintelligence/meet-me-on-straddie/blob/8152259bd51e1ada37ad3c925667f6d94eab4242/LICENCE.md",
-      "pages": [],
+      "pages": [
+        {
+          "title": "Right to Repair · Mallon Street",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/0",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Junner Street",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/1",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · One Mile",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/2",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Amity Point",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/3",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Point Lookout",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/4",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Main Beach",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/5",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        }
+      ],
       "animated": false,
       "bytes": 309595,
       "sheet": "straddie.community-gatherings@1",
@@ -55780,7 +56199,20 @@
       "evidence": "https://github.com/auraofintelligence/meet-me-on-straddie/blob/8152259bd51e1ada37ad3c925667f6d94eab4242/build.py",
       "credit": "Based on meet-me-on-straddie by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/meet-me-on-straddie\nUsed under the Strange But True Public Source Licence.",
       "licence": "https://github.com/auraofintelligence/meet-me-on-straddie/blob/8152259bd51e1ada37ad3c925667f6d94eab4242/LICENCE.md",
-      "pages": [],
+      "pages": [
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Teach a repair skill",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/4",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        }
+      ],
       "animated": false,
       "bytes": 485271,
       "sheet": "straddie.community-gatherings@1",
@@ -55928,6 +56360,24 @@
           "url": "https://meetmeonstraddie.strangebuttrue.xyz/ideas",
           "project": "meet-me-on-straddie",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Send a job across the bay",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/6",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Exchange approved offers",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/8",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -56030,6 +56480,18 @@
           "url": "https://meetmeonstraddie.strangebuttrue.xyz/ideas",
           "project": "meet-me-on-straddie",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Open the shared room",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/3",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -56351,6 +56813,18 @@
           "url": "https://meetmeonstraddie.strangebuttrue.xyz/ideas",
           "project": "meet-me-on-straddie",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Exchange approved offers",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/8",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -56453,6 +56927,18 @@
           "url": "https://meetmeonstraddie.strangebuttrue.xyz/ideas",
           "project": "meet-me-on-straddie",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Launch another community",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/9",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -56768,6 +57254,24 @@
           "url": "https://meetmeonstraddie.strangebuttrue.xyz/ideas",
           "project": "meet-me-on-straddie",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Home",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Run an outage drill",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/7",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Exchange approved offers",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#expansion/8",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
@@ -57233,6 +57737,42 @@
           "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-ferry-gateway",
           "project": "meet-me-on-straddie",
           "evidence": "live HTML"
+        },
+        {
+          "title": "Right to Repair · Mallon Street",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/0",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Junner Street",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/1",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · One Mile",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/2",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Amity Point",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/3",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Point Lookout",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/4",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
+        },
+        {
+          "title": "Right to Repair · Main Beach",
+          "url": "https://auraofintelligence.github.io/Right-to-repair/#island/5",
+          "project": "Right-to-repair",
+          "evidence": "Rendered in public workshop, including selectable views"
         }
       ],
       "animated": false,
