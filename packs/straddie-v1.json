@@ -1,0 +1,554 @@
+{
+  "key": "straddie",
+  "version": 1,
+  "collection": "Straddie miniatures",
+  "project": "meet-me-on-straddie",
+  "source": "meet-me-on-straddie",
+  "commit": "8152259bd51e1ada37ad3c925667f6d94eab4242",
+  "webroot": "public/",
+  "evidence": "build.py",
+  "credit": "Based on meet-me-on-straddie by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/meet-me-on-straddie\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Navigation",
+    "Topic cards",
+    "Illustration"
+  ],
+  "tags": [
+    "Minjerribah",
+    "North Stradbroke Island",
+    "transparent",
+    "icon"
+  ],
+  "style": "Keep the square frame, soft studio shadows, jewel colours and warm brass details. Use the full transparent cell without stretching.",
+  "items": [
+    {
+      "key": "island-enquiry",
+      "title": "Island enquiry",
+      "kind": "sheet",
+      "sourcePath": "public/assets/experience-detail-sprites-a.webp",
+      "sha256": "0b293aac633cb28e3257c9baddab47c03934ace0912d70ca12581cd57df6f9b4",
+      "tags": [],
+      "grid": [
+        3,
+        2
+      ],
+      "cells": [
+        {
+          "key": "salon-armchairs",
+          "title": "Salon armchairs",
+          "tags": [
+            "ideas-salon"
+          ]
+        },
+        {
+          "key": "digital-coastline",
+          "title": "Digital coastline",
+          "tags": [
+            "place-and-model"
+          ]
+        },
+        {
+          "key": "shell-field-journal",
+          "title": "Shell field journal",
+          "tags": [
+            "citizen-science"
+          ]
+        },
+        {
+          "key": "pocket-ai-projector",
+          "title": "Pocket AI projector",
+          "tags": [
+            "ai-in-your-hands"
+          ]
+        },
+        {
+          "key": "evidence-lens",
+          "title": "Evidence lens",
+          "tags": [
+            "evidence-clinic"
+          ]
+        },
+        {
+          "key": "community-shopfronts",
+          "title": "Community shopfronts",
+          "tags": [
+            "community-wealth"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "creative-workshops",
+      "title": "Creative workshops",
+      "kind": "sheet",
+      "sourcePath": "public/assets/experience-detail-sprites-b.webp",
+      "sha256": "4048efff257b1a43ef7725fc368be8f738b4acb90083083f0287ce30dfc8551d",
+      "tags": [],
+      "grid": [
+        3,
+        2
+      ],
+      "cells": [
+        {
+          "key": "open-sketchbook",
+          "title": "Open sketchbook",
+          "tags": [
+            "creative-lab"
+          ]
+        },
+        {
+          "key": "film-night-tv",
+          "title": "Film night TV",
+          "tags": [
+            "screen-and-discuss"
+          ]
+        },
+        {
+          "key": "island-board-game",
+          "title": "Island board game",
+          "tags": [
+            "game-design"
+          ]
+        },
+        {
+          "key": "field-trip-backpack",
+          "title": "Field trip backpack",
+          "tags": [
+            "faculty-away-day"
+          ]
+        },
+        {
+          "key": "puzzle-desk-lamp",
+          "title": "Puzzle desk lamp",
+          "tags": [
+            "research-clinic"
+          ]
+        },
+        {
+          "key": "retreat-lantern",
+          "title": "Retreat lantern",
+          "tags": [
+            "island-enquiry-retreat"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "island-experiences",
+      "title": "Island experiences",
+      "kind": "sheet",
+      "sourcePath": "public/assets/experience-sprites.webp",
+      "sha256": "f07930df41943359d13911143ac841768a7189fd53e129df1c829aefd8d1b539",
+      "tags": [],
+      "grid": [
+        3,
+        2
+      ],
+      "cells": [
+        {
+          "key": "conversation-cups",
+          "title": "Conversation cups",
+          "tags": [
+            "conversation"
+          ]
+        },
+        {
+          "key": "lighthouse-and-ferry",
+          "title": "Lighthouse and ferry",
+          "tags": [
+            "projects"
+          ]
+        },
+        {
+          "key": "ai-workshop-desk",
+          "title": "AI workshop desk",
+          "tags": [
+            "workshop"
+          ]
+        },
+        {
+          "key": "outdoor-cinema",
+          "title": "Outdoor cinema",
+          "tags": [
+            "music-film"
+          ]
+        },
+        {
+          "key": "shared-picnic-table",
+          "title": "Shared picnic table",
+          "tags": [
+            "shared-table"
+          ]
+        },
+        {
+          "key": "holiday-cottage",
+          "title": "Holiday cottage",
+          "tags": [
+            "stay"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "community-gatherings",
+      "title": "Community gatherings",
+      "kind": "sheet",
+      "sourcePath": "public/assets/gathering-sprites.webp",
+      "sha256": "4f8bca03bf2f0e3d4df191844f60133029459d672614241958347e9a092b2e4f",
+      "tags": [],
+      "grid": [
+        3,
+        2
+      ],
+      "cells": [
+        {
+          "key": "coastal-field-station",
+          "title": "Coastal field station",
+          "tags": [
+            "university-field-day"
+          ]
+        },
+        {
+          "key": "project-roundtable",
+          "title": "Project roundtable",
+          "tags": [
+            "planning"
+          ]
+        },
+        {
+          "key": "boatbuilding-bench",
+          "title": "Boatbuilding bench",
+          "tags": [
+            "making"
+          ]
+        },
+        {
+          "key": "vinyl-picnic",
+          "title": "Vinyl picnic",
+          "tags": [
+            "music"
+          ]
+        },
+        {
+          "key": "outdoor-presentation",
+          "title": "Outdoor presentation",
+          "tags": [
+            "conference"
+          ]
+        },
+        {
+          "key": "verandah-at-dusk",
+          "title": "Verandah at dusk",
+          "tags": [
+            "gathering"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "project-tools",
+      "title": "Project tools",
+      "kind": "sheet",
+      "sourcePath": "public/assets/project-sprites.webp",
+      "sha256": "5e9c7e4ff0a535428e425e60b0581543ffe062d1db79ad651be734d51e980307",
+      "tags": [],
+      "grid": [
+        3,
+        2
+      ],
+      "cells": [
+        {
+          "key": "island-ferry",
+          "title": "Island ferry",
+          "tags": [
+            "transport"
+          ]
+        },
+        {
+          "key": "amethyst-key",
+          "title": "Amethyst key",
+          "tags": [
+            "geode"
+          ]
+        },
+        {
+          "key": "workshop-cabin",
+          "title": "Workshop cabin",
+          "tags": [
+            "tools"
+          ]
+        },
+        {
+          "key": "map-and-compass",
+          "title": "Map and compass",
+          "tags": [
+            "direction"
+          ]
+        },
+        {
+          "key": "film-projector",
+          "title": "Film projector",
+          "tags": [
+            "cinema"
+          ]
+        },
+        {
+          "key": "planet-telescope",
+          "title": "Planet telescope",
+          "tags": [
+            "astronomy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chapter-themes",
+      "title": "Chapter themes",
+      "kind": "sheet",
+      "sourcePath": "public/assets/theme-sprites.webp",
+      "sha256": "9005467174725f7825890f2bd685b68e73f4bcea0a50f5fcbd62f6ed62d68f96",
+      "tags": [],
+      "grid": [
+        3,
+        2
+      ],
+      "cells": [
+        {
+          "key": "mind-and-journal",
+          "title": "Mind and journal",
+          "tags": [
+            "intelligence"
+          ]
+        },
+        {
+          "key": "connected-campus",
+          "title": "Connected campus",
+          "tags": [
+            "infrastructure"
+          ]
+        },
+        {
+          "key": "council-table",
+          "title": "Council table",
+          "tags": [
+            "governance"
+          ]
+        },
+        {
+          "key": "living-earth",
+          "title": "Living Earth",
+          "tags": [
+            "environment"
+          ]
+        },
+        {
+          "key": "story-studio",
+          "title": "Story studio",
+          "tags": [
+            "creative-media"
+          ]
+        },
+        {
+          "key": "lunar-observatory",
+          "title": "Lunar observatory",
+          "tags": [
+            "space"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "research-guides",
+      "title": "Research guides",
+      "kind": "sheet",
+      "sourcePath": "public/assets/topic-guides-sprites.webp",
+      "sha256": "4d75369828b5ab3ce1ef83973dab1c7433d89cca01aa6bbb18534e6aaaf2afa2",
+      "tags": [],
+      "grid": [
+        3,
+        2
+      ],
+      "cells": [
+        {
+          "key": "books-and-scales",
+          "title": "Books and scales",
+          "tags": [
+            "justice"
+          ]
+        },
+        {
+          "key": "prism-and-signals",
+          "title": "Prism and signals",
+          "tags": [
+            "science"
+          ]
+        },
+        {
+          "key": "island-radio-dish",
+          "title": "Island radio dish",
+          "tags": [
+            "satellite"
+          ]
+        },
+        {
+          "key": "coastal-geology",
+          "title": "Coastal geology",
+          "tags": [
+            "sand"
+          ]
+        },
+        {
+          "key": "games-and-film",
+          "title": "Games and film",
+          "tags": [
+            "entertainment"
+          ]
+        },
+        {
+          "key": "wildflower-globe",
+          "title": "Wildflower globe",
+          "tags": [
+            "biodiversity"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "visitor-activities",
+      "title": "Visitor activities",
+      "kind": "sheet",
+      "sourcePath": "public/assets/visit-experience-sprites.webp",
+      "sha256": "6c82b6c62204f14f4d4cf06cf787af5ebb00e56c8b70227b5a11c91f3876af07",
+      "tags": [],
+      "grid": [
+        3,
+        2
+      ],
+      "cells": [
+        {
+          "key": "golden-question",
+          "title": "Golden question",
+          "tags": [
+            "one-good-question"
+          ]
+        },
+        {
+          "key": "bread-for-two",
+          "title": "Bread for two",
+          "tags": [
+            "shared-table"
+          ]
+        },
+        {
+          "key": "sunset-guitar",
+          "title": "Sunset guitar",
+          "tags": [
+            "sunset-salon"
+          ]
+        },
+        {
+          "key": "ferry-terminal",
+          "title": "Ferry terminal",
+          "tags": [
+            "ferry-gateway"
+          ]
+        },
+        {
+          "key": "island-keepsakes",
+          "title": "Island keepsakes",
+          "tags": [
+            "aura-workshop"
+          ]
+        },
+        {
+          "key": "beach-paddles",
+          "title": "Beach paddles",
+          "tags": [
+            "play-and-belong"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "clubs-and-recreation",
+      "title": "Clubs and recreation",
+      "kind": "sheet",
+      "sourcePath": "public/assets/visit-gathering-club-sprites.webp",
+      "sha256": "3d8206170b57dade8a81c14b396b1b1131dfda02a9be7f4f510845f7bc2c5dbd",
+      "tags": [],
+      "grid": [
+        3,
+        2
+      ],
+      "cells": [
+        {
+          "key": "beach-chairs",
+          "title": "Beach chairs",
+          "tags": [
+            "conversation"
+          ]
+        },
+        {
+          "key": "starlight-cinema",
+          "title": "Starlight cinema",
+          "tags": [
+            "creative-evening"
+          ]
+        },
+        {
+          "key": "beach-volleyball",
+          "title": "Beach volleyball",
+          "tags": [
+            "sandy-sports"
+          ]
+        },
+        {
+          "key": "fishing-tackle",
+          "title": "Fishing tackle",
+          "tags": [
+            "fishing"
+          ]
+        },
+        {
+          "key": "sports-journal",
+          "title": "Sports journal",
+          "tags": [
+            "sports"
+          ]
+        },
+        {
+          "key": "cinema-armchair",
+          "title": "Cinema armchair",
+          "tags": [
+            "film-club"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "community-noticeboard",
+      "title": "Community noticeboard",
+      "kind": "sprite",
+      "sourcePath": "public/assets/community-programme-sprite.webp",
+      "sha256": "0ea0b52c452283792886c64c30b48025360a5474eedc0e8840e513a17d344b75",
+      "tags": [
+        "gardening",
+        "news",
+        "gloves"
+      ]
+    },
+    {
+      "key": "beach-camp",
+      "title": "Beach camp",
+      "kind": "sprite",
+      "sourcePath": "public/assets/straddie-camp-out-sprite.webp",
+      "sha256": "a4cda218025954b9aee87f786e03c8526d0d0b5b6bcfa8b78f61a79ff65c733a",
+      "tags": [
+        "camping",
+        "tent",
+        "lantern",
+        "outdoor"
+      ]
+    }
+  ]
+}

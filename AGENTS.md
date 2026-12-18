@@ -1,0 +1,13 @@
+# Shared artwork protocol
+
+1. Search catalog.json by subject, intended use, project and SHA-256 before creating another asset. Inspect its collection, neighbouring sprites, source, licence, credit and style. Prototype prompts describe possible redraws. Preserve the difference between a source prompt and a suggested prompt.
+2. Pin the full ID such as `straddie.island-ferry@1`. Copy the full file into the consuming project, verify its SHA-256 and keep attribution with it. Use a descriptive alt text in context. Give decorative icons empty alt text. Label imagined scenes as illustrations.
+3. Record a confirmed public use in placements.json. Include project key, pack (e.g. straddie-v1), title, public URL, keys and evidence. For a rendered sheet cell include its key and the sheet key. For a standalone export include only the sprite. Never infer placement of every sprite from a single sheet download.
+4. Prefer confirmed project domains and Cloudflare deployments. Retain GitHub as provenance. Keep private, preview, admin and sign-in URLs out of public records. Verify a page before claiming use. Directory links and thematic relationships are separate from placements.
+5. Add a reviewed pack under packs/<collection>-v<integer>.json using an existing pack as a template. Use lower-case kebab-case keys and descriptive names for sheets and every sprite. Store full originals in assets/<collection>/v<integer>/<key>.<extension>. Pin a public source commit, exact source path, licence, credit, evidence, SHA-256, style, tags and suggested uses. Keep sensitive references out of prompts. Publish changed pixels as a new version, keeping old file paths and IDs intact.
+6. List sheet cells left to right, then down. Cell numbers start at one. Pixel rectangles [x,y,width,height] start at the top left, zero based. Override a cell rect when the original grid is irregular. Check every crop at full size. The build exports individual PNGs, thumbnails and the catalogue.
+7. Use Python 3.10+ and Pillow 11.3.0 for `python tools/build.py`. Review the diff, run `node --check app.js` and check the site before publishing. Avoid committing machine paths or local inventories. The site is public on push to main.
+
+## Refresh sources
+
+Run tools/network.py with a reviewed sibling project-atlas checkout. Review domain overrides. tools/links.py prints candidate public page links for review. tools/usage.py --live reads pinned sibling Git sources and refreshes usage.json. Keep manually reviewed script, CSS and export mappings in placements.json. Run tools/check_links.py --all to find failed public destinations. Review changes before committing any refresh.

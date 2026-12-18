@@ -1,0 +1,384 @@
+{
+  "key": "geode",
+  "version": 1,
+  "collection": "Geode studies",
+  "project": "aura-genesis-geode-atlas",
+  "source": "aura-genesis-geode-atlas",
+  "commit": "3d01a169a44bf5a47f33a8d2fc5197e4f85070e0",
+  "webroot": "",
+  "evidence": "content/hero-artwork.json",
+  "credit": "Based on aura-genesis-geode-atlas by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/aura-genesis-geode-atlas\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Chapter opener"
+  ],
+  "tags": [
+    "crystal",
+    "jade",
+    "concept",
+    "cinematic"
+  ],
+  "style": "Keep the left side dark for type. Use ivory mineral surfaces, muted jade shadows and champagne highlights. Treat the workstation as speculative design.",
+  "items": [
+    {
+      "key": "crystal-workstation",
+      "title": "Crystal workstation",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-index-v3.webp",
+      "sha256": "33d4bc295a6e062bfccc93821904594f42e8cd371d13b65acf77d4b9e483360b",
+      "tags": [
+        "index"
+      ],
+      "alt": "Compact ivory mineral Geode with a side-mounted reflection screen, XR dock and wearable sensor connections",
+      "prompt": "Use case: precise-object-edit. Edit the attached website hero. Preserve its ivory mineral shell, champagne nonstructural seams, dark jade studio and right-hand composition. Widen the interior side bay enough for the active equipment without turning the enclosure into a room. Show a compact one-person seated ACTIVE SELF-REFLECTION WORKSTATION inside the chamber. Allow usable shoulder, elbow and head space for an upright adult, plus a genuine side equipment bay. Fit a reachable 18-inch haptic touchscreen on a clearly articulated side mount, parked beside the chair facing inward, showing restrained abstract reflection cards and a timeline without readable text. Add a recognisable lightweight VR/XR headset on a dedicated side dock, two neatly parked wearable bands, a small recessed sensor connection panel with distinct sockets and tidy cable channels, and a discreet receiver module. Reserve arm movement room for touch or XR. Equipment is within the shell, not mounted on the door; it folds back alongside the seat to preserve a broad near-full-height entry. No tray across the lap or doorway, no wires across the threshold. Show floor-level transfer access, a full-height transparent door swung fully aside, smooth internal surfaces. One upright adjustable chair, no bed, no sleeping scene, no walkable room. This is a speculative layout concept, no compliance stamps or claims. No people, no written labels, no logos. Separate compute remains external. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "mineral-shell",
+      "title": "Mineral shell",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-geopolymer-v3.webp",
+      "sha256": "0d63646a50912cce5ec19bf03a1c363d991c42c438b3f8d6caf850c3950d509d",
+      "tags": [
+        "geopolymer"
+      ],
+      "alt": "Cast geopolymer Geode concept with an upright reflection workstation, haptic display and sensor bay",
+      "prompt": "Use case: precise-object-edit. Edit the attached cast-geopolymer chamber. Preserve buff quartz aggregate exterior, small polished inlays, nonstructural gold seams, external compute cabinet and practical materials-laboratory setting. Change the interior into an active workstation and provide the space to use it. Show a compact one-person seated ACTIVE SELF-REFLECTION WORKSTATION inside the chamber. Allow usable shoulder, elbow and head space for an upright adult, plus a genuine side equipment bay. Fit a reachable 18-inch haptic touchscreen on a clearly articulated side mount, parked beside the chair facing inward, showing restrained abstract reflection cards and a timeline without readable text. Add a recognisable lightweight VR/XR headset on a dedicated side dock, two neatly parked wearable bands, a small recessed sensor connection panel with distinct sockets and tidy cable channels, and a discreet receiver module. Reserve arm movement room for touch or XR. Equipment is within the shell, not mounted on the door; it folds back alongside the seat to preserve a broad near-full-height entry. No tray across the lap or doorway, no wires across the threshold. Show floor-level transfer access, a full-height transparent door swung fully aside, smooth internal surfaces. One upright adjustable chair, no bed, no sleeping scene, no walkable room. This is a speculative layout concept, no compliance stamps or claims. No people, no written labels, no logos. All compute stays in the external cabinet. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "crystalline-chamber",
+      "title": "Crystalline chamber",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-crystalline-v3.webp",
+      "sha256": "582859d02193d7271160894ffe001d1cec0f14f8bf554ca7bfcaf998c629a85f",
+      "tags": [
+        "crystalline"
+      ],
+      "alt": "Crystalline and fused-silica Geode concept with room for touch interaction, XR and wearable sensing",
+      "prompt": "Use case: precise-object-edit. Edit the attached crystalline/fused-silica and blended-mineral chamber. Preserve lilac, mint and champagne mineral identity, smooth interior and external compute workstation. Expand the useful side bay and shoulder clearance while keeping a compact one-person enclosure. Show a compact one-person seated ACTIVE SELF-REFLECTION WORKSTATION inside the chamber. Allow usable shoulder, elbow and head space for an upright adult, plus a genuine side equipment bay. Fit a reachable 18-inch haptic touchscreen on a clearly articulated side mount, parked beside the chair facing inward, showing restrained abstract reflection cards and a timeline without readable text. Add a recognisable lightweight VR/XR headset on a dedicated side dock, two neatly parked wearable bands, a small recessed sensor connection panel with distinct sockets and tidy cable channels, and a discreet receiver module. Reserve arm movement room for touch or XR. Equipment is within the shell, not mounted on the door; it folds back alongside the seat to preserve a broad near-full-height entry. No tray across the lap or doorway, no wires across the threshold. Show floor-level transfer access, a full-height transparent door swung fully aside, smooth internal surfaces. One upright adjustable chair, no bed, no sleeping scene, no walkable room. This is a speculative layout concept, no compliance stamps or claims. No people, no written labels, no logos. Show no embedded compute; processing remains outside. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "computational-chamber",
+      "title": "Computational chamber",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-computational-v3.webp",
+      "sha256": "b5a314759676b636c1ff2120f05baaea7ee04c7bc08674d952955daad890ed9f",
+      "tags": [
+        "computational"
+      ],
+      "alt": "Future crystalline Geode with embedded compute tiles, a haptic reflection display, XR dock and sensor connections",
+      "prompt": "Use case: precise-object-edit. Edit the attached future computational crystalline Geode. Preserve the dark obsidian, quartz and lilac shell with small embedded serviceable compute tiles and subtle optical traces. Show a compact one-person seated ACTIVE SELF-REFLECTION WORKSTATION inside the chamber. Allow usable shoulder, elbow and head space for an upright adult, plus a genuine side equipment bay. Fit a reachable 18-inch haptic touchscreen on a clearly articulated side mount, parked beside the chair facing inward, showing restrained abstract reflection cards and a timeline without readable text. Add a recognisable lightweight VR/XR headset on a dedicated side dock, two neatly parked wearable bands, a small recessed sensor connection panel with distinct sockets and tidy cable channels, and a discreet receiver module. Reserve arm movement room for touch or XR. Equipment is within the shell, not mounted on the door; it folds back alongside the seat to preserve a broad near-full-height entry. No tray across the lap or doorway, no wires across the threshold. Show floor-level transfer access, a full-height transparent door swung fully aside, smooth internal surfaces. One upright adjustable chair, no bed, no sleeping scene, no walkable room. This is a speculative layout concept, no compliance stamps or claims. No people, no written labels, no logos. Future embedded compute is conceptual and visible as small functional shell regions, separate from the inward-facing screen and connection bay. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "material-samples",
+      "title": "Material samples",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-pathways-v3.webp",
+      "sha256": "0ae82518729ac60564ef96c5de5f71756483724c5620508aac1b297160ce7083",
+      "tags": [
+        "pathways"
+      ],
+      "alt": "Four physical material studies representing the conventional, cast, crystalline and computational pathways",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the pathways chapter of the Aura Genesis Geode Atlas. Four distinct material samples on a dark studio workbench: a manufactured metal and transparent polymer sample, a warm quartz-aggregate cast panel, a translucent glass-and-crystal bonded sample, and a dark crystalline functional tile with subtle optical routing. An elegant tactile progression in four objects, each clearly different, photographed obliquely. No miniature chambers and no cylinder. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "open-doorway",
+      "title": "Open doorway",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-entry-egress-v3.webp",
+      "sha256": "ef147bb3a082f6b085596b9563d29744a3110a085b0a162661fa0829de70247d",
+      "tags": [
+        "entry-egress"
+      ],
+      "alt": "Full-size access mock-up with a clear entry, side-stowed screen and unobstructed assisted-transfer area",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the entry-egress chapter of the Aura Genesis Geode Atlas. A human-factors test studio with a FULL-SIZE non-operating one-seat chamber entry mock-up on the right: broad upright frame, transparent door swung completely aside, smooth low threshold and clear front floor, upright chair, side-mounted display folded against sidewall, neatly docked XR headset and sensors. Measuring tools on an external bench imply a design review, no dimension text or certifications. Clearly a compact prototype and no chamber-shaped room. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "dusk-workstation",
+      "title": "Dusk workstation",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-genesis-v3.webp",
+      "sha256": "0631cb71cd7a42d15bebb947f42ed2765825c586316e44e54bb8ef67d5dcacd3",
+      "tags": [
+        "genesis"
+      ],
+      "alt": "An active personal reflection rehearsal with a touch display, docked XR headset and wearable sensors",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the genesis chapter of the Aura Genesis Geode Atlas. An intimate ordinary-room self-reflection workspace: a seated adult seen from behind, alert and actively touching a gently angled tablet with abstract reflection cards and a timeline; a VR/XR headset is docked to the side and wearable sensors sit in an organised tray. Warm human presence, eyes open, upright posture, one quiet personal desk. This is a non-pressure interface rehearsal, no hyperbaric chamber. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "time-and-reflection",
+      "title": "Time and reflection",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-calendar-v3.webp",
+      "sha256": "e9bfe26d94202fe65f16ca7a562889a240d3a3ecfecf0f61c5314086f02675e2",
+      "tags": [
+        "calendar"
+      ],
+      "alt": "Three distinct timekeeping objects beside an unlabelled planner",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the calendar chapter of the Aura Genesis Geode Atlas. Three beautiful different physical timekeeping instruments on a jade desk: a simple analogue clock face without numbers, an hourglass and a circular mechanical timer with blank ticks. Alongside them, a carefully arranged paper weekly planner of blank blocks. Distinct clocks represent session time, everyday life and learning time. Tactile cream paper, champagne metal, soft morning light. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "research-desk",
+      "title": "Research desk",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-truth-engine-v3.webp",
+      "sha256": "08bf1c9b23c11c52c7928151190f525f8c9b7302062800bc726d7e25fe98710f",
+      "tags": [
+        "truth-engine"
+      ],
+      "alt": "A participant reviewing observations alongside their own reflection and notes",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the truth-engine chapter of the Aura Genesis Geode Atlas. A thoughtful adult seated upright at an ordinary-room research desk, shown in side profile studying two translucent display panels with abstract signal traces and their own blurred reflection in dark glass. A notebook and pencil ready for correction. Empathetic, thoughtful inquiry rather than lie detector, no red-green verdicts or truth scores, no magical brain glow. The visual is an illustrative research scene, no claimed results. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "crystal-specimens",
+      "title": "Crystal specimens",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-materials-v3.webp",
+      "sha256": "cf0d83c721d6535a0e24d1f0cb087017b1ed4fd4595961362f815b5d482641a4",
+      "tags": [
+        "materials"
+      ],
+      "alt": "Mineral and metal specimens with blank provenance cards and a magnifying loupe",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the materials chapter of the Aura Genesis Geode Atlas. Museum-quality macro photograph of an open natural-history mineral tray containing quartz, amethyst, rose quartz, green mineral, copper and gold-coloured metal witness samples, with small blank provenance cards and a loupe. Natural imperfections and polished/cut surfaces side by side. All clustered on the right with dark empty workbench to the left. No fake symbols or tribal motifs. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "wearable-sensors",
+      "title": "Wearable sensors",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-sensing-v3.webp",
+      "sha256": "9027da21520cbe2011419d62df5bca6da1e1848088963f79162ad3a7e6132892",
+      "tags": [
+        "sensing"
+      ],
+      "alt": "Wearable sensors, an XR headset and organised wired and wireless connection hardware",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the sensing chapter of the Aura Genesis Geode Atlas. Detailed photographic still life of wearable acquisition equipment in a fitted side-service tray: wrist sensor band, soft EEG-style headband, small optical fingertip sensor, lightweight XR headset, neatly coiled detachable leads, and a recessed connection panel with distinct sockets plus a discreet wireless receiver. Components are organised with clear physical space between them. A faint compact chamber doorway is out of focus at far right. No health scores, no readings or brand names. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "personal-workspace",
+      "title": "Personal workspace",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-personal-aura-v3.webp",
+      "sha256": "547d38ad2cb2e7e5037a14bc0e517b6cbcdb87541a08ea96520ee90ea731d001",
+      "tags": [
+        "personal-aura"
+      ],
+      "alt": "A personal memory archive arranged beside a touch-based matrix of records",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the personal-aura chapter of the Aura Genesis Geode Atlas. A refined physical memory archive on a personal workbench: translucent glass trays containing small photographs with no readable faces, coloured index tabs, a notebook, and a slim touch display showing a spacious abstract matrix of cards. Personal objects and records have an understandable place, with warm intimate illumination. No holographic brain, no torus drawing. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "private-records",
+      "title": "Private records",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-sovereignty-v3.webp",
+      "sha256": "5c7ef983abd146403aa2dd96ab468d726d57df55096b59a6eac3f127ec82a4a0",
+      "tags": [
+        "sovereignty"
+      ],
+      "alt": "Open, screened and closed archive compartments expressing different access scopes",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the sovereignty chapter of the Aura Genesis Geode Atlas. Three physically distinct archival compartments built into a beautiful jade and walnut cabinet: an open shared shelf with a few blank cards, a frosted sliding compartment, and a closed solid personal drawer with a discreet key. Emphasise graduated access and personal choice, refined tactile joinery rather than padlock or cybersecurity clip art. No readable labels. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "connected-instruments",
+      "title": "Connected instruments",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-intelligence-v3.webp",
+      "sha256": "438007be2f9a135940dccd723415af58a9ff6811f9b3f46e14da0db6aa293cd7",
+      "tags": [
+        "intelligence"
+      ],
+      "alt": "A tested modular prototype beside task records and a correction notebook",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the intelligence chapter of the Aura Genesis Geode Atlas. A human hand at an ordinary research desk reviewing a small modular robotics assembly beside a touch display of abstract task cards, a corrected prototype part and a notebook. Useful intelligence becomes a tested physical task, precise engineering workshop realism, no humanoid robot, no glowing brain. Keep the human cropped at hands and torso. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "coastal-studio",
+      "title": "Coastal studio",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-immersion-v3.webp",
+      "sha256": "0837d658f24efcfa49203f8114b7d844b38a14021d3d5b1a03bf5b74e914d724",
+      "tags": [
+        "immersion"
+      ],
+      "alt": "A coastal home studio connecting creative work, everyday routines and outdoor life",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the immersion chapter of the Aura Genesis Geode Atlas. A calm coastal home studio opening onto native coastal vegetation at dawn: a creative workbench with a sketchbook and hand tools, a small breakfast setting, walking shoes near an open door, warm natural everyday light. A real place for an active life outside the session, not a resort or supernatural wellness imagery. No identifiable borrowed building or artwork. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "teacher-workshop",
+      "title": "Teacher workshop",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-teacher-training-v3.webp",
+      "sha256": "eefb751c21fc1d0b297c94eb9e8d45e04ffa9f23a4dc71ae383bcd25f4a2720d",
+      "tags": [
+        "teacher-training"
+      ],
+      "alt": "Adults learning through demonstration beside six portfolios and a globe",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the teacher-training chapter of the Aura Genesis Geode Atlas. A beautiful adult learning studio with a broad workbench bearing six differently textured portfolio folios, practical prototypes and a globe, two adult learners and a teacher in a quiet active discussion on the right. Deep jade cabinetry and warm daylight, learning through demonstration. No text on folios or invented logos. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "learning-partners",
+      "title": "Learning partners",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-learning-1-v3.webp",
+      "sha256": "62db0d860a8626d125f9e8d9277ad0fae7e8b1e2c2faf6716115122f9ae91597",
+      "tags": [
+        "learning-1"
+      ],
+      "alt": "A learner arranging a life map and explaining it to another adult",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the learning-1 chapter of the Aura Genesis Geode Atlas. An adult learner composing a personal life map at a desk using small photographs, a mirror, handwritten-looking but unreadable blank cards, natural objects and an open journal. A second adult listens in a gentle teach-back conversation. Hands actively arranging records, grounded and reflective. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "making-together",
+      "title": "Making together",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-learning-2-v3.webp",
+      "sha256": "d39721dcdd8ec4b24e15d5e1d3ba9cda63b5f665659e82edde30ff511eab0e8f",
+      "tags": [
+        "learning-2"
+      ],
+      "alt": "Adults practising retrieval and correcting a physical model",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the learning-2 chapter of the Aura Genesis Geode Atlas. A practical learning bench: one adult reconstructs a small wooden mechanical model from memory while another compares it to a physical example, with indexed cards, pencil corrections and sketches that contain no readable text. Warm concentration and visible iteration, distinct from a computer-lab scene. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "group-experiment",
+      "title": "Group experiment",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-learning-3-v3.webp",
+      "sha256": "55921e38c9b741c00055fe178bef2dbaa2df789d865d14e1130b5ed9f4b69980",
+      "tags": [
+        "learning-3"
+      ],
+      "alt": "A team testing and repairing an environmental sensor prototype",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the learning-3 chapter of the Aura Genesis Geode Atlas. An adult team at a compact technical workshop testing a small environmental sensor prototype. One person holds a replacement module, another checks a restrained screen with abstract traces, a third observes a miniature landscape testbed. Useful collaboration, practical repair, photographic realism. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "learning-circle",
+      "title": "Learning circle",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-learning-4-v3.webp",
+      "sha256": "cec3c018639ca5cd1f68bee32d236eadf8be577fc2a916945b018b7fca332710",
+      "tags": [
+        "learning-4"
+      ],
+      "alt": "A community group discussing a neighbourhood model and shared spaces",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the learning-4 chapter of the Aura Genesis Geode Atlas. A welcoming community planning workshop: a diverse small adult group around a tactile neighbourhood model with houses, a community garden, paths and water, listening to one another and repositioning a small model piece. Calm cooperative decision-making, no uniforms, no traditional ceremonial symbols or implied cultural authority. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "sunlit-laboratory",
+      "title": "Sunlit laboratory",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-learning-5-v3.webp",
+      "sha256": "0e1791416796b5ff12af432ed48382339f43ce2e81b9ba0f71902fb5ddc4073f",
+      "tags": [
+        "learning-5"
+      ],
+      "alt": "Compute hardware, material specimens and living plants on a research bench",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the learning-5 chapter of the Aura Genesis Geode Atlas. An integrated research workbench beside a planted terrarium: a small compute enclosure, material witness samples, a calibrated measuring instrument with no readable markings, and living plants. Afternoon light reveals relationships among energy, materials, ecology and habitats. Real components, no fantasy circuitry vines. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "lunar-studio",
+      "title": "Lunar studio",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-learning-6-v3.webp",
+      "sha256": "96f519409aa6a158c433872ce5e759e7833507b9eddcbc52e160e15e61c9120d",
+      "tags": [
+        "learning-6"
+      ],
+      "alt": "A speculative mission-planning desk overlooking a lunar research landscape",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the learning-6 chapter of the Aura Genesis Geode Atlas. A scientist-educator's future mission-planning desk near a large window overlooking a plausible lunar research landscape under a dark sky, a small Earth above the horizon. On the right of desk: physical spacecraft model, portfolio notebook, mineral specimen and a modest screen with an abstract trajectory. Speculative educational concept, no existing mission branding and no giant fantasy planets. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "mineral-research",
+      "title": "Mineral research",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-research-v3.webp",
+      "sha256": "7878031a1c5f7191ad030cacea06211cd2c28de3ed4224456b7834c6d9190c2f",
+      "tags": [
+        "research"
+      ],
+      "alt": "A material witness sample beside optical measurement equipment",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the research chapter of the Aura Genesis Geode Atlas. Macro editorial laboratory photograph of a quartz-rich witness sample held beside an optical instrument and microscope, experiment notebook and several distinctly numbered-looking but UNLABELLED specimen capsules. The focus is the measured surface and physical apparatus, with careful restrained light. No invented charts, values or proven-result stamps. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "design-roadmap",
+      "title": "Design roadmap",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-roadmap-v3.webp",
+      "sha256": "bdf164f99b748b671845bfe36a804cf965586f1bd8a785b3486eabe44df289d9",
+      "tags": [
+        "roadmap"
+      ],
+      "alt": "A sequence of material coupons, curved panels and test assemblies",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the roadmap chapter of the Aura Genesis Geode Atlas. A working prototype-development bench showing successive stages of one component: raw aggregate in a shallow tray, a small cast coupon, a curved panel, a serviceable assembly and a bench-test fixture, arranged in depth toward the right. Tactile process evidence and tools, no drawn arrows, road graphic or timeline labels. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "hillside-campus",
+      "title": "Hillside campus",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-partners-v3.webp",
+      "sha256": "8fe395e2b27ba4510bc9c7d58aebc998bb265790cbfc51ef7624de9640833e87",
+      "tags": [
+        "partners"
+      ],
+      "alt": "An imagined coastal network of learning, workshop and community spaces",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the partners chapter of the Aura Genesis Geode Atlas. An original coastal cooperative campus at twilight seen obliquely from above: several modest distinct buildings including a learning studio, workshop, community garden and shared gathering veranda connected by lit pedestrian paths. Vegetation and coastal water in background, thoughtful human scale. Fictional illustrative campus; do not copy an existing partner site's buildings or pictures, no maps or logos. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "bound-documents",
+      "title": "Bound documents",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-documents-v3.webp",
+      "sha256": "1979007c7299cbfd0d445eb2fe97f5b7da9e0298a4ed45be4c1437aeaaf4355f",
+      "tags": [
+        "documents"
+      ],
+      "alt": "Three source volumes and reading notes on an archival desk",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the documents chapter of the Aura Genesis Geode Atlas. Archival still life of THREE substantial ivory-bound source volumes with completely blank spines, open loose papers with illegible fine texture, a bookmark and a mineral paperweight on a jade library desk. Rich paper textures, warm reading light, no rendered book titles or invented source text. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "reference-books",
+      "title": "Reference books",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-references-v3.webp",
+      "sha256": "6f4a38955823a43a8af6425224ab974b6128231373e81f3f93aef5a69da64862",
+      "tags": [
+        "references"
+      ],
+      "alt": "Journals, source cards and a magnifying lens at a research desk",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the references chapter of the Aura Genesis Geode Atlas. A beautiful scholarly reference desk with open journals, a glass magnifying lens, indexed citation cards with no readable text, a small screen with abstract research cards and a faint library backdrop. Focus on following evidence across physical records rather than a generic pile of books, refined directional light. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "golden-orbits",
+      "title": "Golden orbits",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-sitemap-v3.webp",
+      "sha256": "982efc9c90e34c171a13a8725c21242c8362f572ab1012d87810a871e7911fb1",
+      "tags": [
+        "sitemap"
+      ],
+      "alt": "A physical mineral-and-metal orrery representing connected routes through the atlas",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the sitemap chapter of the Aura Genesis Geode Atlas. A sophisticated physical astronomical orrery photographed in a dark jade observatory: six delicate champagne-metal orbital rings and small natural mineral spheres around a subtle central warm light, tactile precision-engineered sculpture. A metaphor for exploring connected chapters, not a literal solar-system diagram. No labels, no computer-drawn icon, no diagram or flat vector styling. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "studio-notes",
+      "title": "Studio notes",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-about-v3.webp",
+      "sha256": "a47244202f6fdcd73e23e82c18cab87268ae8a689d4bf9d99f48d1e47c7d5154",
+      "tags": [
+        "about"
+      ],
+      "alt": "A project workbench with material studies, notes and a prototype fixture",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the about chapter of the Aura Genesis Geode Atlas. A designer's workshop containing a small polished geode sample, an open plain notebook, a camera, paper material studies and the edge of a real prototype fixture. Human craftsmanship and ongoing research, warm hands arranging a sample at far right. No fake organisation seals, no logos, no identifiable borrowed art. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    },
+    {
+      "key": "hidden-doorway",
+      "title": "Hidden doorway",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-404-v3.webp",
+      "sha256": "8c0db99251ac242f8faf600004fa2008ac251d69f1cf249933af3520ba044fec",
+      "tags": [
+        "404"
+      ],
+      "alt": "A softly lit doorway and compass suggesting a route back to the atlas",
+      "prompt": "Use case: stylized-concept. Asset type: a unique hero image for the 404 chapter of the Aura Genesis Geode Atlas. A single softly illuminated open doorway at the end of a quiet dark jade library passage, a small mineral object and a brass compass on a ledge in the foreground. An inviting route back to an archive, restrained architecture and tactile realism, no cavern, no labels or numbers. Wide 16:9 editorial website hero. Photorealistic cinematic product and architectural photography, tactile materials and precise lighting. Deep dark jade, ivory, restrained champagne, mint and lilac. Compose the main subject entirely in the RIGHT 55 percent; keep LEFT 45 percent quiet, dark, low-detail negative space for large website text. Wide enough that the full subject and floor contact remain visible. No rendered text, logos, watermark, diagram, SVG aesthetic or crude geometric illustration. Produce one cohesive photograph-style image, not a collage or split panel."
+    }
+  ]
+}

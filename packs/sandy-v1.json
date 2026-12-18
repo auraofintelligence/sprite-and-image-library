@@ -1,0 +1,275 @@
+{
+  "key": "sandy",
+  "version": 1,
+  "collection": "Sandy Sports",
+  "project": "Sandy-Sports-Club",
+  "source": "Sandy-Sports-Club",
+  "commit": "ce95ec7db03c1df11f81f32ce0b72e8bc7208aae",
+  "webroot": "",
+  "evidence": "pages.css",
+  "credit": "Based on Sandy Sports Club proposal by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\r\nOriginal project: https://github.com/auraofintelligence/Sandy-Sports-Club\r\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Navigation",
+    "Sport",
+    "Event cards"
+  ],
+  "tags": [
+    "Straddie",
+    "sports",
+    "club"
+  ],
+  "style": "Keep the beach colours and bright daylight. Use the original SVG view boxes for navigation crops.",
+  "items": [
+    {
+      "key": "club-sessions",
+      "title": "Club sessions",
+      "kind": "sheet",
+      "sourcePath": "assets/conditions/session-icons.webp",
+      "sha256": "44bb9c80c39c8f59cae68cca92f7528bd76e2ff1eb19a7aebf875fbd58edb0b0",
+      "tags": [],
+      "grid": [
+        4,
+        4
+      ],
+      "cells": [
+        {
+          "key": "sand-courts",
+          "title": "Sand courts",
+          "tags": []
+        },
+        {
+          "key": "volleyball-trio",
+          "title": "Volleyball trio",
+          "tags": []
+        },
+        {
+          "key": "volunteer-tent",
+          "title": "Volunteer tent",
+          "tags": []
+        },
+        {
+          "key": "music-speaker",
+          "title": "Music speaker",
+          "tags": []
+        },
+        {
+          "key": "club-wristbands",
+          "title": "Club wristbands",
+          "tags": []
+        },
+        {
+          "key": "prize-wheel",
+          "title": "Prize wheel",
+          "tags": []
+        },
+        {
+          "key": "event-crew",
+          "title": "Event crew",
+          "tags": []
+        },
+        {
+          "key": "club-calendar",
+          "title": "Club calendar",
+          "tags": []
+        },
+        {
+          "key": "megaphone",
+          "title": "Megaphone",
+          "tags": []
+        },
+        {
+          "key": "sunset-envelope",
+          "title": "Sunset envelope",
+          "tags": []
+        },
+        {
+          "key": "passenger-ferry",
+          "title": "Passenger ferry",
+          "tags": []
+        },
+        {
+          "key": "island-bus",
+          "title": "Island bus",
+          "tags": []
+        },
+        {
+          "key": "club-stall",
+          "title": "Club stall",
+          "tags": []
+        },
+        {
+          "key": "session-checklist",
+          "title": "Session checklist",
+          "tags": []
+        },
+        {
+          "key": "key-handover",
+          "title": "Key handover",
+          "tags": []
+        },
+        {
+          "key": "seedling-and-ball",
+          "title": "Seedling and ball",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "key": "weather-states",
+      "title": "Weather states",
+      "kind": "sheet",
+      "sourcePath": "assets/conditions/weather-states.webp",
+      "sha256": "0f9091c370c9463d11f218f809924c0bbac724ea29c7ce57d68e34578d5c2cd4",
+      "tags": [],
+      "grid": [
+        3,
+        2
+      ],
+      "cells": [
+        {
+          "key": "sunny-sky",
+          "title": "Sunny sky",
+          "tags": []
+        },
+        {
+          "key": "partly-cloudy",
+          "title": "Partly cloudy",
+          "tags": []
+        },
+        {
+          "key": "overcast-sky",
+          "title": "Overcast sky",
+          "tags": []
+        },
+        {
+          "key": "rain-cloud",
+          "title": "Rain cloud",
+          "tags": []
+        },
+        {
+          "key": "thunderstorm",
+          "title": "Thunderstorm",
+          "tags": []
+        },
+        {
+          "key": "crescent-moon",
+          "title": "Crescent moon",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "key": "club-navigation",
+      "title": "Club navigation",
+      "kind": "sheet",
+      "sourcePath": "assets/navigation/sandy-nav-art-v2.webp",
+      "sha256": "6be5f490c551d3e58c9c355fa6372aac5fdecc15ce876658b6625c7e5052399c",
+      "tags": [],
+      "grid": [
+        3,
+        3
+      ],
+      "cells": [
+        {
+          "key": "beach-volleyball-net",
+          "title": "Beach volleyball net",
+          "tags": [],
+          "rect": [
+            2,
+            2,
+            507,
+            336
+          ]
+        },
+        {
+          "key": "volunteer-gazebo",
+          "title": "Volunteer gazebo",
+          "tags": [],
+          "rect": [
+            515,
+            2,
+            507,
+            336
+          ]
+        },
+        {
+          "key": "sports-equipment",
+          "title": "Sports equipment",
+          "tags": [],
+          "rect": [
+            1028,
+            2,
+            506,
+            336
+          ]
+        },
+        {
+          "key": "sand-paddles",
+          "title": "Sand paddles",
+          "tags": [],
+          "rect": [
+            2,
+            343,
+            507,
+            316
+          ]
+        },
+        {
+          "key": "beach-cinema",
+          "title": "Beach cinema",
+          "tags": [],
+          "rect": [
+            515,
+            343,
+            507,
+            316
+          ]
+        },
+        {
+          "key": "membership-card",
+          "title": "Membership card",
+          "tags": [],
+          "rect": [
+            1028,
+            343,
+            506,
+            316
+          ]
+        },
+        {
+          "key": "net-setup",
+          "title": "Net setup",
+          "tags": [],
+          "rect": [
+            2,
+            664,
+            507,
+            358
+          ]
+        },
+        {
+          "key": "clubhouse",
+          "title": "Clubhouse",
+          "tags": [],
+          "rect": [
+            515,
+            664,
+            507,
+            358
+          ]
+        },
+        {
+          "key": "club-plan",
+          "title": "Club plan",
+          "tags": [],
+          "rect": [
+            1028,
+            664,
+            506,
+            358
+          ]
+        }
+      ]
+    }
+  ]
+}

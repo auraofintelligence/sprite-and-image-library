@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-AU"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sprite &amp; Image Library · Aura of Intelligence</title>
+<meta name="description" content="Search named sprites, complete sheets, generated illustrations and the public projects and pages where they appear.">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body>
+<header><div class="wrap bar">
+<a class="brand" href="./"><img width="34" height="36" src="mark.svg" alt="">Aura of Intelligence</a>
+<nav aria-label="Explore"><button data-view="assets">Library</button><button data-view="sites">Projects</button><button data-view="pages">Pages</button></nav>
+<div class="actions"><button id="saved" data-view="saved">Saved</button><button id="guide">Guide</button><a href="https://github.com/auraofintelligence/sprite-and-image-library" aria-label="View on GitHub" id="git">GitHub ↗</a></div>
+</div></header>
+<section class="hero"><div class="wrap">
+<h1>Sprite <em>&amp;</em> Image Library</h1>
+<p id="summary">Explore the artwork and the projects that share it.</p>
+<label class="search"><span id="glass"></span><input id="q" type="search" placeholder="Search assets, projects and pages…" aria-label="Search assets, projects and pages" autocomplete="off"><kbd>/</kbd></label>
+<button id="feature" data-id="geode.hillside-campus@1">Hillside campus ↗</button>
+</div></section>
+<main class="wrap">
+<div id="totals" role="navigation" aria-label="Search across the network"></div>
+<div id="toolbar"></div>
+<div id="status" aria-live="polite">Opening the library…</div>
+<div id="grid"></div><button id="more" hidden>Show more</button>
+<noscript>Use the <a href="catalog.json">asset catalogue</a> or <a href="network.json">project directory</a>. Interactive search requires JavaScript.</noscript>
+</main>
+<footer><div class="wrap">Aura of Intelligence · Luke Nathan Hayes / Strange But True <a href="README.md">Credits &amp; reuse</a> <a href="catalog.json">Catalogue JSON</a> <a href="AGENTS.md">Agent protocol</a></div></footer>
+<dialog id="detail" aria-label="Library details"><form method="dialog"><button aria-label="Close" class="close">×</button></form><div id="content"></div></dialog>
+</body></html>

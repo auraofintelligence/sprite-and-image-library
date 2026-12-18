@@ -1,0 +1,121 @@
+{
+  "key": "learning",
+  "version": 1,
+  "collection": "Ready SET Co-op",
+  "project": "ready-set-co-op-trust-hub",
+  "source": "ready-set-co-op-trust-hub",
+  "commit": "2af7ba6148958be855345af7c16a31969972dce7",
+  "webroot": "",
+  "evidence": "course-builder.css",
+  "credit": "Based on ready-set-co-op-trust-hub by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/ready-set-co-op-trust-hub\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Education",
+    "Navigation"
+  ],
+  "tags": [
+    "learning",
+    "course",
+    "training"
+  ],
+  "style": "Use the square lilac field, rounded purple clay forms and lime accents.",
+  "items": [
+    {
+      "key": "course-builder",
+      "title": "Course builder",
+      "kind": "sheet",
+      "sourcePath": "assets/course-builder/course-builder-sprites.png",
+      "sha256": "4367c1b55fe65b862dd565d6f56b37a169c63dab98c128e1879394f65f4db8fd",
+      "tags": [],
+      "grid": [
+        4,
+        3
+      ],
+      "cells": [
+        {
+          "key": "writing-notebook",
+          "title": "Writing notebook",
+          "tags": [
+            "write"
+          ]
+        },
+        {
+          "key": "screen-capture",
+          "title": "Screen capture",
+          "tags": [
+            "screenshot"
+          ]
+        },
+        {
+          "key": "video-camera",
+          "title": "Video camera",
+          "tags": [
+            "video"
+          ]
+        },
+        {
+          "key": "question-cards",
+          "title": "Question cards",
+          "tags": [
+            "questions"
+          ]
+        },
+        {
+          "key": "ai-pencil",
+          "title": "AI pencil",
+          "tags": [
+            "ai"
+          ]
+        },
+        {
+          "key": "folder-handover",
+          "title": "Folder handover",
+          "tags": [
+            "handover"
+          ]
+        },
+        {
+          "key": "volunteer-vest",
+          "title": "Volunteer vest",
+          "tags": [
+            "volunteer"
+          ]
+        },
+        {
+          "key": "lesson-preview",
+          "title": "Lesson preview",
+          "tags": [
+            "preview"
+          ]
+        },
+        {
+          "key": "practical-checklist",
+          "title": "Practical checklist",
+          "tags": [
+            "practical"
+          ]
+        },
+        {
+          "key": "course-settings",
+          "title": "Course settings",
+          "tags": [
+            "settings"
+          ]
+        },
+        {
+          "key": "lesson-library",
+          "title": "Lesson library",
+          "tags": [
+            "library"
+          ]
+        },
+        {
+          "key": "assessment-badge",
+          "title": "Assessment badge",
+          "tags": [
+            "assess"
+          ]
+        }
+      ]
+    }
+  ]
+}

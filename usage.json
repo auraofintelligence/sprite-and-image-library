@@ -1,0 +1,921 @@
+[
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/404.html",
+    "title": "Page not found",
+    "source": "404.html",
+    "keys": [
+      "hidden-doorway"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/about.html",
+    "title": "An atlas for work in progress.",
+    "source": "about.html",
+    "keys": [
+      "studio-notes"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/calendar.html",
+    "title": "Keep the three clocks clear.",
+    "source": "calendar.html",
+    "keys": [
+      "time-and-reflection"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/computational.html",
+    "title": "When the shell becomes a system.",
+    "source": "computational.html",
+    "keys": [
+      "computational-chamber"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/crystalline.html",
+    "title": "Shape light, sound and structure.",
+    "source": "crystalline.html",
+    "keys": [
+      "crystalline-chamber"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/documents.html",
+    "title": "The source room.",
+    "source": "documents.html",
+    "keys": [
+      "bound-documents"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/entry-egress.html",
+    "title": "Entry and exit shape the chamber.",
+    "source": "entry-egress.html",
+    "keys": [
+      "open-doorway"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/genesis.html",
+    "title": "A personal adventure in depth.",
+    "source": "genesis.html",
+    "keys": [
+      "dusk-workstation"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/geopolymer.html",
+    "title": "Cast a mineral environment.",
+    "source": "geopolymer.html",
+    "keys": [
+      "mineral-shell"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/immersion.html",
+    "title": "A life around the session.",
+    "source": "immersion.html",
+    "keys": [
+      "coastal-studio"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/",
+    "title": "Aura Genesis Protocol",
+    "source": "index.html",
+    "keys": [
+      "crystal-workstation"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/intelligence.html",
+    "title": "From a record to useful action.",
+    "source": "intelligence.html",
+    "keys": [
+      "connected-instruments"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/learning-1.html",
+    "title": "A self with room to grow",
+    "source": "learning-1.html",
+    "keys": [
+      "learning-partners"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/learning-2.html",
+    "title": "Turn reflection into capability",
+    "source": "learning-2.html",
+    "keys": [
+      "making-together"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/learning-3.html",
+    "title": "Make intelligence useful",
+    "source": "learning-3.html",
+    "keys": [
+      "group-experiment"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/learning-4.html",
+    "title": "A civic life with other minds",
+    "source": "learning-4.html",
+    "keys": [
+      "learning-circle"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/learning-5.html",
+    "title": "Follow the physical dependencies",
+    "source": "learning-5.html",
+    "keys": [
+      "sunlit-laboratory"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/learning-6.html",
+    "title": "Carry the work beyond the familiar",
+    "source": "learning-6.html",
+    "keys": [
+      "lunar-studio"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/materials.html",
+    "title": "Every material has two stories.",
+    "source": "materials.html",
+    "keys": [
+      "crystal-specimens"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/partners.html",
+    "title": "Part of a wider constellation.",
+    "source": "partners.html",
+    "keys": [
+      "hillside-campus"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/pathways.html",
+    "title": "Four ways into the Geode.",
+    "source": "pathways.html",
+    "keys": [
+      "material-samples"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/personal-aura.html",
+    "title": "Give your information a place.",
+    "source": "personal-aura.html",
+    "keys": [
+      "personal-workspace"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/references.html",
+    "title": "Sources",
+    "source": "references.html",
+    "keys": [
+      "reference-books"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/research.html",
+    "title": "Turn wonder into a question.",
+    "source": "research.html",
+    "keys": [
+      "mineral-research"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/roadmap.html",
+    "title": "Build what the next question needs.",
+    "source": "roadmap.html",
+    "keys": [
+      "design-roadmap"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/sensing.html",
+    "title": "Observe with context.",
+    "source": "sensing.html",
+    "keys": [
+      "wearable-sensors"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/sitemap.html",
+    "title": "Sitemap",
+    "source": "sitemap.html",
+    "keys": [
+      "golden-orbits"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/sovereignty.html",
+    "title": "Public. Private. Secret.",
+    "source": "sovereignty.html",
+    "keys": [
+      "private-records"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/teacher-training.html",
+    "title": "Sixty days. A widening world.",
+    "source": "teacher-training.html",
+    "keys": [
+      "teacher-workshop"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-genesis-geode-atlas",
+    "pack": "geode-v1",
+    "url": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/truth-engine.html",
+    "title": "An invitation to examine meaning.",
+    "source": "truth-engine.html",
+    "keys": [
+      "research-desk"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "bees-and-allies",
+    "pack": "hives-v1",
+    "url": "https://auraofintelligence.github.io/bees-and-allies/biosecurity.html",
+    "title": "Biosecurity",
+    "source": "biosecurity.html",
+    "keys": [
+      "hive-inspection"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "bees-and-allies",
+    "pack": "hives-v1",
+    "url": "https://auraofintelligence.github.io/bees-and-allies/",
+    "title": "Bees & Allies",
+    "source": "index.html",
+    "keys": [
+      "coastal-beekeeper"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "bees-and-allies",
+    "pack": "hives-v1",
+    "url": "https://auraofintelligence.github.io/bees-and-allies/institute.html",
+    "title": "Institute",
+    "source": "institute.html",
+    "keys": [
+      "field-school"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "bees-and-allies",
+    "pack": "hives-v1",
+    "url": "https://auraofintelligence.github.io/bees-and-allies/island-lab.html",
+    "title": "Island Lab",
+    "source": "island-lab.html",
+    "keys": [
+      "island-laboratory"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "bees-and-allies",
+    "pack": "hives-v1",
+    "url": "https://auraofintelligence.github.io/bees-and-allies/local-hives.html",
+    "title": "Local Hives",
+    "source": "local-hives.html",
+    "keys": [
+      "local-beekeepers"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "bees-and-allies",
+    "pack": "hives-v1",
+    "url": "https://auraofintelligence.github.io/bees-and-allies/partners.html",
+    "title": "Partners",
+    "source": "partners.html",
+    "keys": [
+      "research-partners"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "bees-and-allies",
+    "pack": "hives-v1",
+    "url": "https://auraofintelligence.github.io/bees-and-allies/research.html",
+    "title": "Research",
+    "source": "research.html",
+    "keys": [
+      "honey-samples"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "bees-and-allies",
+    "pack": "hives-v1",
+    "url": "https://auraofintelligence.github.io/bees-and-allies/sources.html",
+    "title": "Sources",
+    "source": "sources.html",
+    "keys": [
+      "field-records"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "sandworm-subterranean-systems",
+    "pack": "sandworm-v1",
+    "url": "https://sandwormsystems.xyz/gumpi-industry",
+    "title": "What could island crews make and maintain?",
+    "source": "public/gumpi-industry.html",
+    "keys": [
+      "island-ceramics",
+      "terminal-cafe"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "sandworm-subterranean-systems",
+    "pack": "sandworm-v1",
+    "url": "https://sandwormsystems.xyz/gumpi-terminal",
+    "title": "The proposed ferry hall at Junner Street",
+    "source": "public/gumpi-terminal.html",
+    "keys": [
+      "ferry-hall",
+      "island-ceramics",
+      "seafood-counter",
+      "terminal-cafe"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "sandworm-subterranean-systems",
+    "pack": "sandworm-v1",
+    "url": "https://sandwormsystems.xyz/smbi-subway",
+    "title": "SMBI · Inter-island subway",
+    "source": "public/smbi-subway.html",
+    "keys": [
+      "coastal-station",
+      "dune-entrance",
+      "station-lift"
+    ],
+    "evidence": "script"
+  },
+  {
+    "project": "sandworm-subterranean-systems",
+    "pack": "sandworm-v1",
+    "url": "https://sandwormsystems.xyz/tunnel-studio",
+    "title": "Tunnel studio · Dunwich and Minjerribah",
+    "source": "public/tunnel-studio.html",
+    "keys": [
+      "coastal-station",
+      "dune-entrance",
+      "station-lift"
+    ],
+    "evidence": "script"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/clubs",
+    "title": "Clubs & community",
+    "source": "public/clubs.html",
+    "keys": [
+      "beach-volleyball",
+      "clubs-and-recreation",
+      "fishing-tackle"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-ai-in-your-hands",
+    "title": "AI in your own hands",
+    "source": "public/experience-ai-in-your-hands.html",
+    "keys": [
+      "island-enquiry",
+      "pocket-ai-projector"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-aura-workshop",
+    "title": "Your memories, your meaning",
+    "source": "public/experience-aura-workshop.html",
+    "keys": [
+      "island-keepsakes",
+      "visitor-activities"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-citizen-science",
+    "title": "Small observations, bigger questions",
+    "source": "public/experience-citizen-science.html",
+    "keys": [
+      "island-enquiry",
+      "shell-field-journal"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-community-wealth",
+    "title": "Who owns the future?",
+    "source": "public/experience-community-wealth.html",
+    "keys": [
+      "community-shopfronts",
+      "island-enquiry"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-creative-lab",
+    "title": "Make the idea visible",
+    "source": "public/experience-creative-lab.html",
+    "keys": [
+      "creative-workshops",
+      "open-sketchbook"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-evidence-clinic",
+    "title": "From a claim to a better question",
+    "source": "public/experience-evidence-clinic.html",
+    "keys": [
+      "evidence-lens",
+      "island-enquiry"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-faculty-away-day",
+    "title": "A day to connect the work",
+    "source": "public/experience-faculty-away-day.html",
+    "keys": [
+      "creative-workshops",
+      "field-trip-backpack"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-ferry-gateway",
+    "title": "The ferry gateway, reimagined",
+    "source": "public/experience-ferry-gateway.html",
+    "keys": [
+      "ferry-terminal",
+      "visitor-activities"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-game-design",
+    "title": "Play with the possibilities",
+    "source": "public/experience-game-design.html",
+    "keys": [
+      "creative-workshops",
+      "island-board-game"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-ideas-salon",
+    "title": "The grand narrative, around a table",
+    "source": "public/experience-ideas-salon.html",
+    "keys": [
+      "island-enquiry",
+      "salon-armchairs"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-island-enquiry-retreat",
+    "title": "A few days with the work",
+    "source": "public/experience-island-enquiry-retreat.html",
+    "keys": [
+      "creative-workshops",
+      "retreat-lantern"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-one-good-question",
+    "title": "Got questions? Shoot them through.",
+    "source": "public/experience-one-good-question.html",
+    "keys": [
+      "golden-question",
+      "visitor-activities"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-place-and-model",
+    "title": "A place and its digital twin",
+    "source": "public/experience-place-and-model.html",
+    "keys": [
+      "digital-coastline",
+      "island-enquiry"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-play-and-belong",
+    "title": "Play, belonging and community capability",
+    "source": "public/experience-play-and-belong.html",
+    "keys": [
+      "beach-paddles",
+      "visitor-activities"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-research-clinic",
+    "title": "Ideas worth following",
+    "source": "public/experience-research-clinic.html",
+    "keys": [
+      "creative-workshops",
+      "puzzle-desk-lamp"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-screen-and-discuss",
+    "title": "A screen, a story, a conversation",
+    "source": "public/experience-screen-and-discuss.html",
+    "keys": [
+      "creative-workshops",
+      "film-night-tv"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-shared-table",
+    "title": "A shared table, a wider conversation",
+    "source": "public/experience-shared-table.html",
+    "keys": [
+      "bread-for-two",
+      "visitor-activities"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-straddie-camp-out",
+    "title": "Straddie camp-out",
+    "source": "public/experience-straddie-camp-out.html",
+    "keys": [
+      "beach-camp"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experience-sunset-salon",
+    "title": "Sunset, songs and possibilities",
+    "source": "public/experience-sunset-salon.html",
+    "keys": [
+      "sunset-guitar",
+      "visitor-activities"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/experiences",
+    "title": "Sessions with Luke",
+    "source": "public/experiences.html",
+    "keys": [
+      "creative-workshops",
+      "island-enquiry",
+      "island-keepsakes",
+      "open-sketchbook",
+      "salon-armchairs",
+      "visitor-activities"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/gatherings",
+    "title": "Gather around the work",
+    "source": "public/gatherings.html",
+    "keys": [
+      "conversation-cups",
+      "creative-workshops",
+      "island-enquiry",
+      "island-experiences",
+      "island-keepsakes",
+      "open-sketchbook",
+      "salon-armchairs",
+      "visitor-activities"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/ideas",
+    "title": "Ideas library",
+    "source": "public/ideas.html",
+    "keys": [
+      "amethyst-key",
+      "books-and-scales",
+      "chapter-themes",
+      "coastal-geology",
+      "connected-campus",
+      "council-table",
+      "film-projector",
+      "games-and-film",
+      "island-ferry",
+      "island-radio-dish",
+      "living-earth",
+      "lunar-observatory",
+      "map-and-compass",
+      "mind-and-journal",
+      "planet-telescope",
+      "prism-and-signals",
+      "project-tools",
+      "research-guides",
+      "story-studio",
+      "wildflower-globe",
+      "workshop-cabin"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/",
+    "title": "A Fair Go in the Age of Superintelligence",
+    "source": "public/index.html",
+    "keys": [
+      "chapter-themes",
+      "conversation-cups",
+      "island-experiences",
+      "lunar-observatory",
+      "mind-and-journal"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/join-in",
+    "title": "Catch up on Straddie",
+    "source": "public/join-in.html",
+    "keys": [
+      "bread-for-two",
+      "creative-workshops",
+      "film-night-tv",
+      "island-enquiry",
+      "pocket-ai-projector",
+      "visitor-activities"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "meet-me-on-straddie",
+    "pack": "straddie-v1",
+    "url": "https://meetmeonstraddie.strangebuttrue.xyz/stay",
+    "title": "A longer visit with the work",
+    "source": "public/stay.html",
+    "keys": [
+      "holiday-cottage",
+      "island-experiences"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-tourism",
+    "pack": "tourism-v1",
+    "url": "https://auraofintelligence.github.io/aura-tourism/accessible-visits.html",
+    "title": "An enjoyable visit, on your terms",
+    "source": "accessible-visits.html",
+    "keys": [
+      "coastal-memories"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-tourism",
+    "pack": "tourism-v1",
+    "url": "https://auraofintelligence.github.io/aura-tourism/connected-places.html",
+    "title": "From Straddie to a wider world",
+    "source": "connected-places.html",
+    "keys": [
+      "island-market"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-tourism",
+    "pack": "tourism-v1",
+    "url": "https://auraofintelligence.github.io/aura-tourism/develop-together.html",
+    "title": "Test the benefit. Shape what comes next.",
+    "source": "develop-together.html",
+    "keys": [
+      "coastal-memories"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-tourism",
+    "pack": "tourism-v1",
+    "url": "https://auraofintelligence.github.io/aura-tourism/hosts-and-community.html",
+    "title": "Good experiences grow through people",
+    "source": "hosts-and-community.html",
+    "keys": [
+      "seaside-concert"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-tourism",
+    "pack": "tourism-v1",
+    "url": "https://auraofintelligence.github.io/aura-tourism/",
+    "title": "Tourism, personal intelligence and a fair go",
+    "source": "index.html",
+    "keys": [
+      "coastal-memories",
+      "island-market",
+      "seaside-concert"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-tourism",
+    "pack": "tourism-v1",
+    "url": "https://auraofintelligence.github.io/aura-tourism/music-sport-culture-nature.html",
+    "title": "Find something that moves you",
+    "source": "music-sport-culture-nature.html",
+    "keys": [
+      "seaside-concert"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-tourism",
+    "pack": "tourism-v1",
+    "url": "https://auraofintelligence.github.io/aura-tourism/personal-aura.html",
+    "title": "A personal Aura, shaped by your life",
+    "source": "personal-aura.html",
+    "keys": [
+      "island-market"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-tourism",
+    "pack": "tourism-v1",
+    "url": "https://auraofintelligence.github.io/aura-tourism/reflection-and-memory.html",
+    "title": "Keep the meaning. Leave room to change.",
+    "source": "reflection-and-memory.html",
+    "keys": [
+      "coastal-memories"
+    ],
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-tourism",
+    "pack": "tourism-v1",
+    "url": "https://auraofintelligence.github.io/aura-tourism/travel-stories.html",
+    "title": "A solo day. A weekend together.",
+    "source": "travel-stories.html",
+    "keys": [
+      "island-market"
+    ],
+    "evidence": "live HTML"
+  }
+]

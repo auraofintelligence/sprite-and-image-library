@@ -1,0 +1,60 @@
+{
+  "key": "tourism",
+  "version": 1,
+  "collection": "Aura Tourism",
+  "project": "aura-tourism",
+  "source": "aura-tourism",
+  "commit": "d2ae831c0fabe60e9c842af67c9925a92840b68d",
+  "webroot": "",
+  "evidence": "content/artwork.json",
+  "credit": "Based on aura-tourism by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/aura-tourism\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Feature",
+    "Story card"
+  ],
+  "tags": [
+    "coast",
+    "travel",
+    "Minjerribah",
+    "community"
+  ],
+  "style": "Warm Queensland light and vivid purple fabric. Keep the red horn torus geometry intact. People and experiences are fictional.",
+  "items": [
+    {
+      "key": "island-market",
+      "title": "Island market",
+      "kind": "art",
+      "sourcePath": "assets/images/coastal-day-geometry-v4.webp",
+      "sha256": "bb2d71df3c6e41edc482ddc759015d6c18fe75a916847402c6375eb61060a43a",
+      "tags": [
+        "coastal-day"
+      ],
+      "alt": "Fictional island visitors and a guide exploring a selected red faceted horn-torus workspace on a tablet beside a vivid Queensland coast.",
+      "prompt": "Precise object edit. Image 1 is the photographic edit target; Image 2 is the exact geometry reference only. Change ONLY pixels inside the foreground tablet display. Replace its open rainbow doughnut with the LEFT reference-board model: one thick rounded RED horn torus, closed central pinch (no open hole), 12×24 quadrilateral facet grid and one gold selected facet, shown in the tablet's existing perspective. Keep a useful dark UI and existing photo tiles; add seven tiny FILLED colour selector dots, red orange yellow green blue indigo violet, not ring icons. Do not paste reference-board words or white background. Preserve the tablet bezel and EVERY foreground finger, hand and arm exactly, composited in front of the display. Preserve all people, faces, poses, purple clothing, XR equipment, robot, ocean, foliage, framing and natural lighting. No changes outside the tablet screen; no hourglass, funnel, magnetic field, open doughnut, glow wash, new text or logo."
+    },
+    {
+      "key": "seaside-concert",
+      "title": "Seaside concert",
+      "kind": "art",
+      "sourcePath": "assets/images/music-evening-geometry-v4.webp",
+      "sha256": "0878dbba54ee9d769a897209c839777f801274420e88d8c9bdd782d9be18ec08",
+      "tags": [
+        "music-evening"
+      ],
+      "alt": "Fictional coastal performers and a wheelchair user making music beside a rounded red faceted horn-torus teaching model, with beach sport nearby.",
+      "prompt": "Edit image 1 only: replace the lower-left glowing tabletop wire sculpture with the exact thick RED rounded horn torus shown on the LEFT of reference image 2. Closed central pinch, no open centre hole; quad grid and one gold facet. Keep its wooden base and scale. Preserve every person, face, hand, instrument, wheelchair, activity, beach, light and framing. Change nothing else. No hourglass or funnel. Do not copy board text."
+    },
+    {
+      "key": "coastal-memories",
+      "title": "Coastal memories",
+      "kind": "art",
+      "sourcePath": "assets/images/nature-reflection-geometry-v4.webp",
+      "sha256": "19f82da3f0190219f46c55f07ef7e46a4ec7320a7d440408a21ae5a92bcb685c",
+      "tags": [
+        "nature-reflection"
+      ],
+      "alt": "Fictional visitors reviewing chosen memories beside selected red horn-torus displays and a coastal maker space; the pointing hand remains visible.",
+      "prompt": "Precise tiny UI repair to image 1. On the LARGE FOREGROUND monitor ONLY, remove the entire row of eight coloured selector dots below the red horn-torus model. Replace that row with ONE small solid red selected-shell indicator dot at the row's left end; leave the rest of that strip plain dark screen background. This is a selected-red-shell view, not a seven-selector strip. Preserve the red faceted horn-torus model and gold facet exactly; preserve all photo tiles, monitor bezel, rear screen, every hand/finger/arm, all people and the complete scene exactly. Image 2 remains the geometry reference, but do not redraw the model or copy any text. No other changes."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "key": "hives",
+  "version": 1,
+  "collection": "Bees and Allies",
+  "project": "bees-and-allies",
+  "source": "bees-and-allies",
+  "commit": "2cf6d87134b2c1aadb99b14e926b3ff844b2373f",
+  "webroot": "",
+  "evidence": "sources.html",
+  "credit": "Based on bees-and-allies by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/bees-and-allies\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Education"
+  ],
+  "tags": [
+    "pollinators",
+    "bees",
+    "honey",
+    "research"
+  ],
+  "style": "Natural coastal light, documentary framing and warm honey tones. Label as imagined scenes of a proposal.",
+  "items": [
+    {
+      "key": "coastal-beekeeper",
+      "title": "Coastal beekeeper",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/home-hero.webp",
+      "sha256": "c8de5aa91818c7f65cf64da8306e9349c191b0bf7f78046f895e766e5a03e090",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "hive-inspection",
+      "title": "Hive inspection",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/biosecurity-hero.webp",
+      "sha256": "c05ceeb24324301d02e674dd35eae609c846817096bcd05c635b15a46efd3d9b",
+      "tags": [
+        "biosecurity"
+      ]
+    },
+    {
+      "key": "field-school",
+      "title": "Field school",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/institute-hero.webp",
+      "sha256": "0433b21a7be8a2300ee9e76abc47bb72e492553566f8df08e95742d7327e7db7",
+      "tags": [
+        "institute"
+      ]
+    },
+    {
+      "key": "island-laboratory",
+      "title": "Island laboratory",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/island-lab-hero.webp",
+      "sha256": "132582b833d8816a90dc91e22c5d367c1707c6f24014f830bbb2de3301c2ba84",
+      "tags": [
+        "island-lab"
+      ]
+    },
+    {
+      "key": "local-beekeepers",
+      "title": "Local beekeepers",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/local-hives-hero.webp",
+      "sha256": "8b4c3770b59d3b8071f676713ee2414a4f3c1da82b337adf8eda1063211c343b",
+      "tags": [
+        "local-hives"
+      ]
+    },
+    {
+      "key": "research-partners",
+      "title": "Research partners",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/partners-hero.webp",
+      "sha256": "08b20f452166847e7f9815b23ebd60b34c8972926d91045ce88c30fd8711b375",
+      "tags": [
+        "partners"
+      ]
+    },
+    {
+      "key": "honey-samples",
+      "title": "Honey samples",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/research-hero.webp",
+      "sha256": "7e9bb403b29e101995c6b89b00a2ec88bf352ea20b21bedb22c0aa48bde9d8e5",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "key": "field-records",
+      "title": "Field records",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/sources-hero.webp",
+      "sha256": "94a525a663e6eae57e42694438b8f2f59fe387d1230ae2bf62959b448ba078e5",
+      "tags": [
+        "sources"
+      ]
+    }
+  ]
+}

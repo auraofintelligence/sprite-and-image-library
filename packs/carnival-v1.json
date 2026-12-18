@@ -1,0 +1,163 @@
+{
+  "key": "carnival",
+  "version": 1,
+  "collection": "Carnival of Opportunities",
+  "project": "carnival-of-opportunities",
+  "source": "carnival-of-opportunities",
+  "commit": "a342683810ce780c470064249cb13fa030ec4632",
+  "webroot": "",
+  "evidence": "DESIGN-NOTES.md",
+  "credit": "Based on Carnival of Opportunities by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/carnival-of-opportunities\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Game",
+    "Navigation"
+  ],
+  "tags": [
+    "carnival",
+    "game",
+    "fairground"
+  ],
+  "style": "Use antique brass, painted wood and enamel on deep aubergine with warm studio light.",
+  "items": [
+    {
+      "key": "midway-classics",
+      "title": "Midway classics",
+      "kind": "sheet",
+      "sourcePath": "assets/images/icon-sheets/sheet-1.webp",
+      "sha256": "30807af8442c650b020d3dd713bb90aecd2c1b1e9e6da580dcd044fdef5a30ff",
+      "tags": [],
+      "grid": [
+        4,
+        2
+      ],
+      "cells": [
+        {
+          "key": "orbit-wheel",
+          "title": "Orbit Wheel",
+          "tags": [
+            "orbit-wheel"
+          ]
+        },
+        {
+          "key": "duck-pond",
+          "title": "Duck Pond",
+          "tags": [
+            "duck-pond"
+          ]
+        },
+        {
+          "key": "peg-drop",
+          "title": "Peg Drop",
+          "tags": [
+            "peg-drop"
+          ]
+        },
+        {
+          "key": "balloon-mixer",
+          "title": "Balloon Mixer",
+          "tags": [
+            "balloon-mixer"
+          ]
+        },
+        {
+          "key": "lucky-ticket",
+          "title": "Lucky Ticket",
+          "tags": [
+            "lucky-ticket"
+          ]
+        },
+        {
+          "key": "coin-toss",
+          "title": "Coin Toss",
+          "tags": [
+            "coin-toss"
+          ]
+        },
+        {
+          "key": "dice-duel",
+          "title": "Dice Duel",
+          "tags": [
+            "dice-duel"
+          ]
+        },
+        {
+          "key": "shell-shuffle",
+          "title": "Shell Shuffle",
+          "tags": [
+            "shell-shuffle"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "carnival-curiosities",
+      "title": "Carnival curiosities",
+      "kind": "sheet",
+      "sourcePath": "assets/images/icon-sheets/sheet-2.webp",
+      "sha256": "15400dd345aafb38320297e90bcb78066e5491892f6f76fffb73af8e2efa5c44",
+      "tags": [],
+      "grid": [
+        4,
+        2
+      ],
+      "cells": [
+        {
+          "key": "ring-toss",
+          "title": "Ring Toss",
+          "tags": [
+            "ring-toss"
+          ]
+        },
+        {
+          "key": "coconut-shy",
+          "title": "Coconut Shy",
+          "tags": [
+            "coconut-shy"
+          ]
+        },
+        {
+          "key": "bell-striker",
+          "title": "Bell Striker",
+          "tags": [
+            "bell-striker"
+          ]
+        },
+        {
+          "key": "prize-crane",
+          "title": "Prize Crane",
+          "tags": [
+            "prize-crane"
+          ]
+        },
+        {
+          "key": "postcard-pair",
+          "title": "Postcard Pair",
+          "tags": [
+            "postcard-pair"
+          ]
+        },
+        {
+          "key": "fortune-cookie",
+          "title": "Fortune Cookie",
+          "tags": [
+            "fortune-cookie"
+          ]
+        },
+        {
+          "key": "mystery-doors",
+          "title": "Mystery Doors",
+          "tags": [
+            "mystery-doors"
+          ]
+        },
+        {
+          "key": "constellation-draw",
+          "title": "Constellation Draw",
+          "tags": [
+            "constellation-draw"
+          ]
+        }
+      ]
+    }
+  ]
+}

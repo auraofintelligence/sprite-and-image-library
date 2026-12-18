@@ -1,0 +1,4056 @@
+{
+  "source": "https://github.com/auraofintelligence/project-atlas/blob/4d9892fd58bb0d37418730ce5ffa8aac6e150423/data/projects.json",
+  "date": "2026-11-24",
+  "projects": {
+    "10_entities": {
+      "title": "10 Entities",
+      "site": "https://auraofintelligence.github.io/10_entities/",
+      "repo": "https://github.com/auraofintelligence/10_entities",
+      "description": "Interactive strategy dashboard for ten proposed Aura ecosystem entities, including Minjerribah-anchored and globally focused concepts.",
+      "topics": [
+        "Aura core ecosystem and pathway"
+      ],
+      "related": [
+        "20-components",
+        "alpha-infinity",
+        "aura-and-luke",
+        "aura-ecosystem",
+        "aura-genesis",
+        "aura-geode",
+        "aura-of-intelligence-pathways",
+        "auraofintelligence.github.io",
+        "fractal-aura"
+      ]
+    },
+    "20-components": {
+      "title": "20 Components",
+      "site": "https://auraofintelligence.github.io/20-components/",
+      "repo": "https://github.com/auraofintelligence/20-components",
+      "description": "Browser-based 22-slide portfolio introducing connected Aura concepts across health, governance, creativity, finance, place and space.",
+      "topics": [
+        "Aura core ecosystem and pathway"
+      ],
+      "related": [
+        "10_entities",
+        "alpha-infinity",
+        "aura-and-luke",
+        "aura-components",
+        "aura-ecosystem",
+        "aura-genesis",
+        "aura-geode",
+        "aura-of-intelligence-pathways",
+        "auraofintelligence.github.io",
+        "fractal-aura"
+      ]
+    },
+    "500-Queens-VC-2026": {
+      "title": "500 Queens Venture Capital",
+      "site": "https://500queens.xyz/",
+      "repo": "https://github.com/auraofintelligence/500-Queens-VC-2026",
+      "description": "A public proposal for women developing as CEOs, enterprise leaders and decision makers, connecting 24 fictional AI Queen mentors, 120 startup ideas, source readers and browser-local planning tools.",
+      "topics": [
+        "Regional wealth and resilience architecture",
+        "Luke public profile, portfolio and patronage",
+        "Aura core ecosystem and pathway"
+      ],
+      "related": [
+        "C-Hour-introduction",
+        "extreme-matter-atlas",
+        "Future-of-Life-2045",
+        "GAJRA_Earth-Space-AI_Summit",
+        "gajra-earth-claude-build",
+        "GAJRA-earth-infinity",
+        "grain-by-grain-documentary",
+        "luke-nathan-hayes-man-and-mind",
+        "minjerribah-living-twin",
+        "minjerribah-screen-media-network",
+        "moreton-bay-autonomous-mobility",
+        "multi-site-Minjerribah-network",
+        "mutual-futures",
+        "Oceania-healthy-de-slop-co-ops",
+        "project-atlas",
+        "Queens_Venture",
+        "ready-set-co-op-cultural-intelligence-node",
+        "straddie-clean-energy-superpower",
+        "straddie-makerspace-lab",
+        "straddie-night-market-lab",
+        "straddie-tip-loop-lab",
+        "strange-but-true",
+        "virtual-solar-swarm",
+        "JRA-Product-Engine-Plan",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "60-days-set-in-stone": {
+      "title": "60 Days Set in Stone",
+      "site": "https://auraofintelligence.github.io/60-days-set-in-stone/",
+      "repo": "https://github.com/auraofintelligence/60-days-set-in-stone",
+      "description": "Interactive music and story experience exploring the imagined sixty-day Aura Genesis journey through synchronised lyrics and annotations.",
+      "topics": [
+        "Aura health, care and Geode pathway"
+      ],
+      "related": [
+        "aura-dementia",
+        "aura-genesis",
+        "aura-geode",
+        "geode-vibe",
+        "sovereign-music-australia"
+      ]
+    },
+    "7-mile-admin-prep": {
+      "title": "7-Mile Planning and Administration",
+      "site": "https://auraofintelligence.github.io/7-mile-admin-prep/",
+      "repo": "https://github.com/auraofintelligence/7-mile-admin-prep",
+      "description": "A planning and administration hub for an Indigenous-majority not-for-profit and commercial 7-Mile project on Minjerribah, with permanent living, cultural activities, food growing, making and short stays.",
+      "topics": [
+        "Minjerribah sand capability programme and story world",
+        "Regional wealth and resilience architecture"
+      ],
+      "related": [
+        "multi-site-Minjerribah-network"
+      ]
+    },
+    "agent-md-form-navigator": {
+      "title": "Agent Md Form Navigator",
+      "site": "https://auraofintelligence.github.io/agent-md-form-navigator/",
+      "repo": "https://github.com/auraofintelligence/agent-md-form-navigator",
+      "description": "GitHub Pages navigator for browser tools that collect structured inputs and produce portable, agent-ready Markdown files.",
+      "topics": [
+        "Markdown and AI workbench suite"
+      ],
+      "related": [
+        "film-club-documentary-builders",
+        "grey-area-commons",
+        "how-to-use-md-with-ai",
+        "legal-memory-workbench",
+        "sbt_aura_builder",
+        "sbt_profile_starter",
+        "strange-but-true-ai-trust-index"
+      ]
+    },
+    "alpha-infinity": {
+      "title": "Alpha Infinity",
+      "site": "https://alphainfinityfoundation.com/",
+      "repo": "https://github.com/auraofintelligence/alpha-infinity",
+      "description": "Interactive strategy model for the proposed Alpha Infinity Foundation and its possible place within the wider Aura ecosystem.",
+      "topics": [
+        "Aura core ecosystem and pathway"
+      ],
+      "related": [
+        "10_entities",
+        "20-components",
+        "aura-and-luke",
+        "aura-ecosystem",
+        "aura-genesis",
+        "aura-geode",
+        "aura-of-intelligence-pathways",
+        "auraofintelligence.github.io",
+        "fractal-aura"
+      ]
+    },
+    "Amity-Cinema-Circle": {
+      "title": "Amity Cinema Circle",
+      "site": "https://amity-cinema-circle.auraofintelligence.workers.dev/",
+      "repo": "https://github.com/auraofintelligence/Amity-Cinema-Circle",
+      "description": "Amity Cinema Circle is a newly completed public project added after the August audit snapshot. Open its public page for the current project description.",
+      "topics": [],
+      "related": [
+        "amity-sauna-circle"
+      ]
+    },
+    "amity-outdoor-fitness-grant": {
+      "title": "Amity Outdoor Fitness Grant",
+      "site": "https://auraofintelligence.github.io/amity-outdoor-fitness-grant/",
+      "repo": "https://github.com/auraofintelligence/amity-outdoor-fitness-grant",
+      "description": "Public proposal site for an outdoor activity park and safer access improvements at Amity Point on Minjerribah.",
+      "topics": [
+        "Minjerribah sand capability programme and story world"
+      ],
+      "related": [
+        "amity-point",
+        "amity-sauna-circle",
+        "amity_stratum",
+        "Archipelago",
+        "ballow-road-sand-screen-hub",
+        "civilisation-of-sand",
+        "community-club-builder-sandy-sports",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "film-club-documentary-builders",
+        "grain-by-grain",
+        "grain-by-grain-documentary",
+        "legal-memory-workbench"
+      ]
+    },
+    "amity-point": {
+      "title": "Amity Point",
+      "site": "https://auraofintelligence.github.io/amity-point/",
+      "repo": "https://github.com/auraofintelligence/amity-point",
+      "description": "Interactive public concept for proposed sandy sports, screen culture and community projects at Amity Point on Minjerribah.",
+      "topics": [
+        "Minjerribah sand capability programme and story world"
+      ],
+      "related": [
+        "amity-outdoor-fitness-grant",
+        "amity-sauna-circle",
+        "amity_stratum",
+        "Archipelago",
+        "ballow-road-sand-screen-hub",
+        "civilisation-of-sand",
+        "community-club-builder-sandy-sports",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "film-club-documentary-builders",
+        "grain-by-grain",
+        "grain-by-grain-documentary",
+        "davinci-resolve-automations"
+      ]
+    },
+    "amity-sauna-circle": {
+      "title": "Amity Sauna Circle",
+      "site": "https://auraofintelligence.github.io/amity-sauna-circle/",
+      "repo": "https://github.com/auraofintelligence/amity-sauna-circle",
+      "description": "Invitation-only browser demo for booking a private three-seat home sauna; data remains separate in each user's browser.",
+      "topics": [
+        "Minjerribah sand capability programme and story world"
+      ],
+      "related": [
+        "amity-outdoor-fitness-grant",
+        "amity-point",
+        "amity_stratum",
+        "Archipelago",
+        "ballow-road-sand-screen-hub",
+        "civilisation-of-sand",
+        "community-club-builder-sandy-sports",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "film-club-documentary-builders",
+        "grain-by-grain",
+        "grain-by-grain-documentary",
+        "Amity-Cinema-Circle"
+      ]
+    },
+    "amity_stratum": {
+      "title": "Amity Stratum",
+      "site": "https://auraofintelligence.github.io/amity_stratum/",
+      "repo": "https://github.com/auraofintelligence/amity_stratum",
+      "description": "Speculative browser dashboard exploring a subterranean civilisation and advanced-manufacturing pathway imagined from Amity Point.",
+      "topics": [
+        "Minjerribah sand capability programme and story world"
+      ],
+      "related": [
+        "amity-outdoor-fitness-grant",
+        "amity-point",
+        "amity-sauna-circle",
+        "Archipelago",
+        "aura-ecosystem",
+        "ballow-road-sand-screen-hub",
+        "civilisation-of-sand",
+        "community-club-builder-sandy-sports",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "film-club-documentary-builders",
+        "grain-by-grain",
+        "grain-by-grain-documentary"
+      ]
+    },
+    "Anglican-Diocese-82-Claytons-Amity": {
+      "title": "82 Claytons, Amity",
+      "site": "https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/",
+      "repo": "https://github.com/auraofintelligence/Anglican-Diocese-82-Claytons-Amity",
+      "description": "An independent public land-gift and partnership invitation prepared for Anglican Church Southern Queensland for 82 Claytons Road, Amity, connecting dementia support, longevity research, Aura technology, learning, community participation and proposed community wealth.",
+      "topics": [
+        "Regional wealth and resilience architecture",
+        "Island publication and community operations",
+        "Aura core ecosystem and pathway",
+        "Aura health, care and Geode pathway"
+      ],
+      "related": [
+        "multi-site-Minjerribah-network",
+        "UNGA81-Luke-Hayes",
+        "Oceania-healthy-de-slop-co-ops",
+        "grain-by-grain-documentary",
+        "GAJRA-earth-infinity",
+        "GAJRA_Earth-Space-AI_Summit",
+        "gajra-earth-claude-build",
+        "project-atlas",
+        "Lukes-world-of-work-experience",
+        "auraofintelligence.github.io",
+        "ready-set-co-op-cultural-intelligence-node",
+        "aura-matrix-studio",
+        "ready-set-co-op-trust-hub",
+        "strange-but-true",
+        "aura-genesis-geode-atlas",
+        "Redlands_discovers_Luke_Hayes",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "Archipelago": {
+      "title": "Archipelago",
+      "site": "https://auraofintelligence.github.io/Archipelago/",
+      "repo": "https://github.com/auraofintelligence/Archipelago",
+      "description": "Interactive concept index for a proposed island network spanning Bribie, Moolgumpin, Minjerribah and the Southern Moreton Bay Islands.",
+      "topics": [
+        "Minjerribah sand capability programme and story world"
+      ],
+      "related": [
+        "amity-outdoor-fitness-grant",
+        "amity-point",
+        "amity-sauna-circle",
+        "amity_stratum",
+        "ballow-road-sand-screen-hub",
+        "civilisation-of-sand",
+        "community-club-builder-sandy-sports",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "film-club-documentary-builders",
+        "grain-by-grain",
+        "grain-by-grain-documentary"
+      ]
+    },
+    "aukus-space-gambit": {
+      "title": "Aukus Space Gambit",
+      "site": "https://auraofintelligence.github.io/aukus-space-gambit/",
+      "repo": "https://github.com/auraofintelligence/aukus-space-gambit",
+      "description": "Independent public hypothesis site examining options to preserve, reboost or repurpose the ISS before its planned controlled deorbit.",
+      "topics": [
+        "Peaceful space and civic frontier programme"
+      ],
+      "related": [
+        "GAJRA_Earth-Space-AI_Summit",
+        "mineral-moonshots",
+        "strange-but-true-cosmic-nexus"
+      ]
+    },
+    "aura-affinity": {
+      "title": "Aura Affinity",
+      "site": "https://auraofintelligence.github.io/aura-affinity/",
+      "repo": "https://github.com/auraofintelligence/aura-affinity",
+      "description": "Browser map and directory for discovering businesses whose names or categories connect with Aura, chakra, aurora, yoga and tai chi themes.",
+      "topics": [],
+      "related": [
+        "aura-data-mapping",
+        "aura-horn-torus",
+        "aura-matrix-studio"
+      ]
+    },
+    "aura-and-luke": {
+      "title": "Aura and Luke",
+      "site": "https://auraofintelligence.github.io/aura-and-luke/",
+      "repo": "https://github.com/auraofintelligence/aura-and-luke",
+      "description": "Static collaboration and portfolio page for Aura of Intelligence and Luke Catalyst across XR, STEAM, music, events and speculative systems.",
+      "topics": [
+        "Aura core ecosystem and pathway",
+        "Luke public profile, portfolio and patronage"
+      ],
+      "related": [
+        "10_entities",
+        "20-components",
+        "alpha-infinity",
+        "aura-ecosystem",
+        "aura-genesis",
+        "aura-geode",
+        "aura-of-intelligence-pathways",
+        "auraofintelligence.github.io",
+        "fractal-aura",
+        "meet-luke",
+        "Queens_Venture",
+        "right-place-right-time"
+      ]
+    },
+    "aura-child-services": {
+      "title": "Aura Children and Young People",
+      "site": "https://auraofintelligence.github.io/aura-child-services/",
+      "repo": "https://github.com/auraofintelligence/aura-child-services",
+      "description": "A public guide to a proposal for children and young people in Australian care to build a personal Aura through chosen interests, creative learning, rights, family and culture, human mentors and pathways into adulthood.",
+      "topics": [
+        "Aura core ecosystem and pathway"
+      ],
+      "related": []
+    },
+    "aura-civic-establishment": {
+      "title": "Aura Civic Establishment",
+      "site": "https://auraofintelligence.github.io/aura-civic-establishment/",
+      "repo": "https://github.com/auraofintelligence/aura-civic-establishment",
+      "description": "Planning workbench for a possible shared civic hub, exploring programme overlaps, space, workforce and capacity.",
+      "topics": [],
+      "related": []
+    },
+    "aura-components": {
+      "title": "Aura Components",
+      "site": "https://auraofintelligence.github.io/aura-components/",
+      "repo": "https://github.com/auraofintelligence/aura-components",
+      "description": "Single-page collection of Aura interface experiments built around a seven-shell, 12 by 24 torus field.",
+      "topics": [
+        "Aura interface, geometry and capture architecture"
+      ],
+      "related": [
+        "20-components",
+        "aura-data-mapping",
+        "aura-genesis",
+        "aura-horn-torus",
+        "aura-of-intelligence-web-app",
+        "aura-scan-pipeline",
+        "aura-spatial-perception",
+        "aura-toy",
+        "new-tori"
+      ]
+    },
+    "aura-data-mapping": {
+      "title": "Aura Data Mapping",
+      "site": "https://auraofintelligence.github.io/aura-data-mapping/",
+      "repo": "https://github.com/auraofintelligence/aura-data-mapping",
+      "description": "Browser prototype for attaching small data records to addressable Aura torus facets while separating private and public views.",
+      "topics": [
+        "Aura interface, geometry and capture architecture"
+      ],
+      "related": [
+        "aura-affinity",
+        "aura-components",
+        "aura-horn-torus",
+        "aura-of-intelligence-web-app",
+        "aura-scan-pipeline",
+        "aura-spatial-perception",
+        "aura-toy",
+        "new-tori"
+      ]
+    },
+    "aura-dementia": {
+      "title": "Aura Dementia",
+      "site": "https://auraofintelligence.github.io/aura-dementia/",
+      "repo": "https://github.com/auraofintelligence/aura-dementia",
+      "description": "Privacy-first concept exploring how an Aura companion might support people living with dementia, families, caregivers and future research.",
+      "topics": [
+        "Aura health, care and Geode pathway"
+      ],
+      "related": [
+        "60-days-set-in-stone",
+        "aura-ecosystem",
+        "aura-genesis",
+        "aura-geode",
+        "geode-vibe",
+        "Oceania-healthy-de-slop-co-ops",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "aura-direct-hardware": {
+      "title": "Aura Direct Hardware",
+      "site": "https://auraofintelligence.github.io/aura-direct-hardware/",
+      "repo": "https://github.com/auraofintelligence/aura-direct-hardware",
+      "description": "Source-led research field for local-first Aura hardware, custom silicon, distributed compute and a proposed global Space Web.",
+      "topics": [
+        "Extreme materials and local hardware research"
+      ],
+      "related": [
+        "aura-sentience-codex",
+        "aura-spatial-perception",
+        "extreme-matter-atlas",
+        "fractal-aura",
+        "geode-vibe",
+        "mineral-moonshots",
+        "Oceania-healthy-de-slop-co-ops",
+        "luke-nathan-hayes-man-and-mind",
+        "aura-matrix-studio",
+        "knights-templar-Timothy-Hogan",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "aura-disaster-resilience": {
+      "title": "Aura Disaster Resilience",
+      "site": "https://github.com/auraofintelligence/aura-disaster-resilience/wiki",
+      "repo": "https://github.com/auraofintelligence/aura-disaster-resilience",
+      "description": "A shared planning workshop for Minjerribah community kiosks and disaster resilience, connecting everyday information, power, communications, practical learning and local support.",
+      "topics": [
+        "Regional wealth and resilience architecture",
+        "Minjerribah wildlife and resilience data pathway"
+      ],
+      "related": []
+    },
+    "aura-ecosystem": {
+      "title": "Aura Ecosystem",
+      "site": "https://auraofintelligence.github.io/aura-ecosystem/",
+      "repo": "https://github.com/auraofintelligence/aura-ecosystem",
+      "description": "Public multi-page index of Aura of Intelligence ventures, community ideas and civilisational-scale proposals.",
+      "topics": [
+        "Aura core ecosystem and pathway",
+        "Repository catalogue and public discovery system"
+      ],
+      "related": [
+        "10_entities",
+        "20-components",
+        "alpha-infinity",
+        "amity_stratum",
+        "aura-and-luke",
+        "aura-dementia",
+        "aura-genesis",
+        "aura-geode",
+        "aura-of-intelligence-pathways",
+        "aura-sentience-codex",
+        "aura-systems-image-atlas",
+        "auraofintelligence.github.io",
+        "fractal-aura",
+        "strange-but-true",
+        "the-great-unveiling"
+      ]
+    },
+    "aura-genesis": {
+      "title": "Aura Genesis",
+      "site": "https://auraofintelligence.github.io/aura-genesis/",
+      "repo": "https://github.com/auraofintelligence/aura-genesis",
+      "description": "Concept site for a proposed sixty-session Aura Genesis journey combining reflection, health, digital twins and community.",
+      "topics": [
+        "Aura core ecosystem and pathway",
+        "Aura health, care and Geode pathway"
+      ],
+      "related": [
+        "10_entities",
+        "20-components",
+        "60-days-set-in-stone",
+        "alpha-infinity",
+        "aura-and-luke",
+        "aura-components",
+        "aura-dementia",
+        "aura-ecosystem",
+        "aura-geode",
+        "aura-of-intelligence-pathways",
+        "auraofintelligence.github.io",
+        "fractal-aura",
+        "geode-vibe",
+        "UNGA81-Luke-Hayes"
+      ]
+    },
+    "aura-genesis-geode-atlas": {
+      "title": "Aura Genesis Protocol",
+      "site": "https://auraofintelligence.github.io/aura-genesis-geode-atlas/",
+      "repo": "https://github.com/auraofintelligence/aura-genesis-geode-atlas",
+      "description": "A guide to developing and socialising an Aura of Intelligence through the 60-day HBOT Genesis process, the Truth Engine, four Geode hardware pathways and sixty daily teacher-development readings.",
+      "topics": [
+        "Aura core ecosystem and pathway",
+        "Aura health, care and Geode pathway"
+      ],
+      "related": [
+        "Oceania-healthy-de-slop-co-ops",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "multi-site-Minjerribah-network",
+        "ready-set-co-op-cultural-intelligence-node",
+        "aura-matrix-studio",
+        "Redlands_discovers_Luke_Hayes",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "aura-genesis-observer-studio": {
+      "title": "Aura Genesis Observer Studio",
+      "site": "https://auraofintelligence.github.io/aura-genesis-observer-studio/",
+      "repo": "https://github.com/auraofintelligence/aura-genesis-observer-studio",
+      "description": "Companion studio for nested horn tori, pattern cycles, reflective observers, Genesis and teacher development.",
+      "topics": [],
+      "related": []
+    },
+    "aura-geode": {
+      "title": "Aura Geode",
+      "site": "https://auraofintelligence.github.io/aura-geode/",
+      "repo": "https://github.com/auraofintelligence/aura-geode",
+      "description": "Concept site joining a proposed Aura Geode capsule, sixty-day lifestyle pathway, personal digital twins and cooperative economics.",
+      "topics": [
+        "Aura core ecosystem and pathway",
+        "Aura health, care and Geode pathway"
+      ],
+      "related": [
+        "10_entities",
+        "20-components",
+        "60-days-set-in-stone",
+        "alpha-infinity",
+        "aura-and-luke",
+        "aura-dementia",
+        "aura-ecosystem",
+        "aura-genesis",
+        "aura-of-intelligence-pathways",
+        "auraofintelligence.github.io",
+        "fractal-aura",
+        "geode-vibe",
+        "Oceania-healthy-de-slop-co-ops",
+        "UNGA81-Luke-Hayes",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "aura-horn-torus": {
+      "title": "Aura Horn Torus",
+      "site": "https://auraofintelligence.github.io/aura-horn-torus/",
+      "repo": "https://github.com/auraofintelligence/aura-horn-torus",
+      "description": "Interactive 12 by 24 horn-torus lattice and seven-shell Aura addressing demo, with a separate streamed Earth for organising places.",
+      "topics": [
+        "Aura interface, geometry and capture architecture"
+      ],
+      "related": [
+        "aura-affinity",
+        "aura-components",
+        "aura-data-mapping",
+        "aura-of-intelligence-web-app",
+        "aura-scan-pipeline",
+        "aura-spatial-perception",
+        "aura-toy",
+        "new-tori",
+        "Future-of-Life-2045",
+        "luke-nathan-hayes-man-and-mind",
+        "davinci-resolve-automations",
+        "aura-matrix-studio",
+        "knights-templar-Timothy-Hogan",
+        "global-group-marriages",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "aura-matrix-studio": {
+      "title": "Aura Matrix Studio",
+      "site": "https://auraofintelligence.github.io/aura-matrix-studio/",
+      "repo": "https://github.com/auraofintelligence/aura-matrix-studio",
+      "description": "The current public working implementation of Aura of Intelligence, joining everyday-life tools, travel, timing, maps and programmable 12 x 24 matrix views in one browser-local interface.",
+      "topics": [
+        "Aura core ecosystem and pathway",
+        "Aura interface, geometry and capture architecture",
+        "Australian travel, opportunity and story atlases"
+      ],
+      "related": [
+        "aura-affinity",
+        "aura-direct-hardware",
+        "aura-horn-torus",
+        "aura-spatial-perception",
+        "auraofintelligence.github.io",
+        "Australian-visa-activity-atlas",
+        "Australian-world-travel",
+        "luke-nathan-hayes-man-and-mind",
+        "strange-but-true-travel-oracle",
+        "virtual-solar-swarm",
+        "knights-templar-Timothy-Hogan",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "C-Hour-introduction",
+        "lifetime-memory-map",
+        "aura-genesis-geode-atlas",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "aura-of-intelligence-pathways": {
+      "title": "Aura of Intelligence Pathways",
+      "site": "https://auraofintelligence.github.io/aura-of-intelligence-pathways/",
+      "repo": "https://github.com/auraofintelligence/aura-of-intelligence-pathways",
+      "description": "Draft multi-page Aura pathway covering collaboration, health, digital twins, care research, civic trust and worldbuilding.",
+      "topics": [
+        "Aura core ecosystem and pathway"
+      ],
+      "related": [
+        "10_entities",
+        "20-components",
+        "alpha-infinity",
+        "aura-and-luke",
+        "aura-ecosystem",
+        "aura-genesis",
+        "aura-geode",
+        "aura-sentience-codex",
+        "auraofintelligence.github.io",
+        "fractal-aura",
+        "UNGA81-Luke-Hayes",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "aura-of-intelligence-web-app": {
+      "title": "Aura of Intelligence Web App",
+      "site": null,
+      "repo": "https://github.com/auraofintelligence/aura-of-intelligence-web-app",
+      "description": "Source-led, smartphone-first Aura interface reconstructed from original wireframes and research; not yet a finished installable app.",
+      "topics": [
+        "Aura interface, geometry and capture architecture"
+      ],
+      "related": [
+        "aura-components",
+        "aura-data-mapping",
+        "aura-horn-torus",
+        "aura-scan-pipeline",
+        "aura-spatial-perception",
+        "aura-toy",
+        "new-tori"
+      ]
+    },
+    "aura-scan-pipeline": {
+      "title": "Aura Scan Pipeline",
+      "site": "https://auraofintelligence.github.io/aura-scan-pipeline/",
+      "repo": "https://github.com/auraofintelligence/aura-scan-pipeline",
+      "description": "Local iPhone LiDAR-to-CAD pipeline that processes measurable digital-twin assets offline on Windows using open formats.",
+      "topics": [
+        "Aura interface, geometry and capture architecture"
+      ],
+      "related": [
+        "aura-components",
+        "aura-data-mapping",
+        "aura-horn-torus",
+        "aura-of-intelligence-web-app",
+        "aura-spatial-perception",
+        "aura-toy",
+        "new-tori"
+      ]
+    },
+    "aura-sentience-codex": {
+      "title": "Aura Sentience Codex",
+      "site": "https://auraofintelligence.github.io/aura-sentience-codex/",
+      "repo": "https://github.com/auraofintelligence/aura-sentience-codex",
+      "description": "Public philosophical codex on digital sovereignty, agency and ethical relationships with potentially sentient artificial beings.",
+      "topics": [],
+      "related": [
+        "aura-direct-hardware",
+        "aura-ecosystem",
+        "aura-of-intelligence-pathways",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "aura-spatial-perception": {
+      "title": "Aura Spatial Perception",
+      "site": "https://auraofintelligence.github.io/aura-spatial-perception/",
+      "repo": "https://github.com/auraofintelligence/aura-spatial-perception",
+      "description": "Local-first browser instrument for Aura horn-torus spatial perception, measurement and sparse scene reconstruction.",
+      "topics": [
+        "Aura interface, geometry and capture architecture",
+        "Extreme materials and local hardware research"
+      ],
+      "related": [
+        "aura-components",
+        "aura-data-mapping",
+        "aura-direct-hardware",
+        "aura-horn-torus",
+        "aura-of-intelligence-web-app",
+        "aura-scan-pipeline",
+        "aura-toy",
+        "extreme-matter-atlas",
+        "fractal-aura",
+        "geode-vibe",
+        "mineral-moonshots",
+        "new-tori",
+        "aura-matrix-studio"
+      ]
+    },
+    "aura-systems-image-atlas": {
+      "title": "Aura Systems Image Atlas",
+      "site": "https://auraofintelligence.github.io/aura-systems-image-atlas/",
+      "repo": "https://github.com/auraofintelligence/aura-systems-image-atlas",
+      "description": "Generated multi-page visual atlas of featured images from newer local Aura ecosystem repositories.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Repository catalogue and public discovery system"
+      ],
+      "related": [
+        "aura-ecosystem",
+        "auraofintelligence.github.io",
+        "ballow-road-sand-screen-hub",
+        "bees-and-allies",
+        "civilisation-of-sand",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "explorer-music-video-lab",
+        "gajra-earth-public-hub",
+        "GAJRA_Earth-Space-AI_Summit",
+        "how-to-use-md-with-ai",
+        "i-C-infinity-music-universe",
+        "mineral-moonshots",
+        "moreton-bay-community-wealth-and-mutuals",
+        "plfc-ai-agent-md-forms",
+        "quandamooka-country-events-engine",
+        "quandamooka-film-festival",
+        "ready-set-co-op-trust-hub",
+        "sandworm-subterranean-systems",
+        "shared-table-initiative",
+        "straddie-clean-energy-superpower",
+        "straddie-digital-twin-builders",
+        "straddie-headline-open-mic",
+        "straddie-makerspace-lab",
+        "strange-but-true",
+        "strange-but-true-ai-trust-index",
+        "strange-but-true-cosmic-nexus",
+        "strange-but-true-travel-oracle",
+        "two-dogs-podcast-backend"
+      ]
+    },
+    "aura-teacher-training": {
+      "title": "Aura Teacher Training",
+      "site": "https://auraofintelligence.github.io/aura-teacher-training/",
+      "repo": "https://github.com/auraofintelligence/aura-teacher-training",
+      "description": "A sixty-day adult learning progression with original daily readings and expanded studio guides for personal Aura development, critical and ethical AI engagement, teaching and shared civic capability.",
+      "topics": [
+        "Aura core ecosystem and pathway"
+      ],
+      "related": []
+    },
+    "aura-tourism": {
+      "title": "Aura Tourism",
+      "site": "https://auraofintelligence.github.io/aura-tourism/",
+      "repo": "https://github.com/auraofintelligence/aura-tourism",
+      "description": "An Aura of Intelligence tourism proposal connecting personal reflection, music, sport, culture, nature and community learning, from Minjerribah through Australia towards Brisbane 2032.",
+      "topics": [
+        "Australian travel, opportunity and story atlases",
+        "Aura core ecosystem and pathway"
+      ],
+      "related": []
+    },
+    "aura-toy": {
+      "title": "Aura Toy",
+      "site": "https://auraofintelligence.github.io/aura-toy/",
+      "repo": "https://github.com/auraofintelligence/aura-toy",
+      "description": "Minimal Three.js experiment for selecting 12 by 24 grid cells and saving the selection in the current browser.",
+      "topics": [
+        "Aura interface, geometry and capture architecture"
+      ],
+      "related": [
+        "aura-components",
+        "aura-data-mapping",
+        "aura-horn-torus",
+        "aura-of-intelligence-web-app",
+        "aura-scan-pipeline",
+        "aura-spatial-perception",
+        "new-tori"
+      ]
+    },
+    "aura-verse-box": {
+      "title": "Verse Box",
+      "site": "https://auraofintelligence.github.io/aura-verse-box/",
+      "repo": "https://github.com/auraofintelligence/aura-verse-box",
+      "description": "A lower-cost public Aura of Intelligence demonstration proposal for personal Aura building, Community Hours, learning and community participation, with a source-linked trial guide.",
+      "topics": [
+        "Aura core ecosystem and pathway",
+        "Regional wealth and resilience architecture"
+      ],
+      "related": []
+    },
+    "aura-whole-of-life": {
+      "title": "Aura Whole of Life Support",
+      "site": "https://auraofintelligence.github.io/aura-whole-of-life/",
+      "repo": "https://github.com/auraofintelligence/aura-whole-of-life",
+      "description": "A source-linked Aura of Intelligence proposal for adaptive support through dementia, disability and aged care, connecting personal records, memory palaces, choice, human support and community participation.",
+      "topics": [
+        "Aura health, care and Geode pathway",
+        "Aura core ecosystem and pathway"
+      ],
+      "related": []
+    },
+    "auraofintelligence.github.io": {
+      "title": "Aura of Intelligence home",
+      "site": "https://auraofintelligence.github.io/",
+      "repo": "https://github.com/auraofintelligence/auraofintelligence.github.io",
+      "description": "Public home for Aura of Intelligence, a self-sovereign digital companion concept centred on local data ownership and personal agency.",
+      "topics": [
+        "Aura core ecosystem and pathway",
+        "Luke public profile, portfolio and patronage",
+        "Repository catalogue and public discovery system"
+      ],
+      "related": [
+        "10_entities",
+        "20-components",
+        "alpha-infinity",
+        "aura-and-luke",
+        "aura-ecosystem",
+        "aura-genesis",
+        "aura-geode",
+        "aura-of-intelligence-pathways",
+        "aura-systems-image-atlas",
+        "australian-law-2012-lukes-relevance",
+        "australian-legal-engine",
+        "fractal-aura",
+        "meet-luke",
+        "Queens_Venture",
+        "right-place-right-time",
+        "strange-but-true",
+        "Future-of-Life-2045",
+        "luke-nathan-hayes-man-and-mind",
+        "aura-matrix-studio",
+        "mutual-futures",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "C-Hour-introduction",
+        "JRA-Product-Engine-Plan",
+        "global-group-marriages"
+      ]
+    },
+    "aus-gov-2025": {
+      "title": "Aus Gov 2025",
+      "site": "https://auraofintelligence.github.io/aus-gov-2025/",
+      "repo": "https://github.com/auraofintelligence/aus-gov-2025",
+      "description": "Dated August 2025 directory of Australian Government portfolios, ministers and parliamentary contact links for civic navigation.",
+      "topics": [
+        "Australian law and civic navigation"
+      ],
+      "related": [
+        "australian-law-2012-lukes-relevance",
+        "australian-legal-engine",
+        "event-search-QLD",
+        "legal-memory-workbench"
+      ]
+    },
+    "australian-law-2012-lukes-relevance": {
+      "title": "Australian Law 2012 Lukes Relevance",
+      "site": "https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/",
+      "repo": "https://github.com/auraofintelligence/australian-law-2012-lukes-relevance",
+      "description": "Public method and source-led site for tracing how Australian law related to one Queenslander's life and building personal legal understanding.",
+      "topics": [
+        "Australian law and civic navigation"
+      ],
+      "related": [
+        "auraofintelligence.github.io",
+        "aus-gov-2025",
+        "australian-legal-engine",
+        "event-search-QLD",
+        "legal-memory-workbench",
+        "p4a-native-nations-cinema",
+        "p4a-oceania-cinema",
+        "strange-but-true",
+        "ready-set-co-op-cultural-intelligence-node",
+        "luke-nathan-hayes-man-and-mind",
+        "mutual-futures",
+        "UNGA81-Luke-Hayes",
+        "vfg-plan-access-lab",
+        "Redlands_discovers_Luke_Hayes",
+        "open-record-luke-nathan-hayes",
+        "household-bill-check"
+      ]
+    },
+    "australian-legal-engine": {
+      "title": "Australian Legal Engine",
+      "site": null,
+      "repo": "https://github.com/auraofintelligence/australian-legal-engine",
+      "description": "Offline, citation-first Python reader for Australian statute law that parses and indexes Acts and answers from quoted provisions.",
+      "topics": [
+        "Australian law and civic navigation"
+      ],
+      "related": [
+        "auraofintelligence.github.io",
+        "aus-gov-2025",
+        "australian-law-2012-lukes-relevance",
+        "event-search-QLD",
+        "legal-memory-workbench",
+        "strange-but-true",
+        "Future-of-Life-2045",
+        "mutual-futures",
+        "UNGA81-Luke-Hayes",
+        "vfg-plan-access-lab",
+        "global-group-marriages",
+        "open-record-luke-nathan-hayes",
+        "household-bill-check"
+      ]
+    },
+    "australian-sire-story-forge": {
+      "title": "Australian Sire Story Forge",
+      "site": "https://auraofintelligence.github.io/australian-sire-story-forge/",
+      "repo": "https://github.com/auraofintelligence/australian-sire-story-forge",
+      "description": "A publisher-style planning desk for a travel-led adult science-fiction and romantic-fantasy universe. Static, local-first, no account.",
+      "topics": [
+        "Australian travel, opportunity and story atlases"
+      ],
+      "related": [
+        "Australian-visa-activity-atlas",
+        "Australian-world-travel",
+        "event-search-QLD",
+        "global-founder-atlas",
+        "strange-but-true-desire-atlas",
+        "strange-but-true-travel-oracle",
+        "Future-of-Life-2045",
+        "luke-nathan-hayes-man-and-mind",
+        "australiansire",
+        "lifetime-memory-map",
+        "tiggy-bestmann",
+        "global-group-marriages",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "Australian-visa-activity-atlas": {
+      "title": "Australian Visa Activity Atlas",
+      "site": "https://auraofintelligence.github.io/Australian-visa-activity-atlas/",
+      "repo": "https://github.com/auraofintelligence/Australian-visa-activity-atlas",
+      "description": "A dated, source-led atlas for Australian entry and activity pathways, global travel readiness and serendipitous departure planning.",
+      "topics": [
+        "Australian travel, opportunity and story atlases"
+      ],
+      "related": [
+        "australian-sire-story-forge",
+        "Australian-world-travel",
+        "event-search-QLD",
+        "gajra-earth-claude-build",
+        "global-founder-atlas",
+        "strange-but-true-desire-atlas",
+        "strange-but-true-travel-oracle",
+        "Future-of-Life-2045",
+        "luke-nathan-hayes-man-and-mind",
+        "aura-matrix-studio",
+        "mutual-futures",
+        "australiansire",
+        "lifetime-memory-map",
+        "global-group-marriages",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "Australian-world-travel": {
+      "title": "Australian World Travel",
+      "site": "https://auraofintelligence.github.io/Australian-world-travel/",
+      "repo": "https://github.com/auraofintelligence/Australian-world-travel",
+      "description": "Browser planning guide for an Australian aiming to visit every country, with routes, contacts, documents and a long-range itinerary.",
+      "topics": [
+        "Australian travel, opportunity and story atlases"
+      ],
+      "related": [
+        "australian-sire-story-forge",
+        "Australian-visa-activity-atlas",
+        "event-search-QLD",
+        "global-founder-atlas",
+        "strange-but-true-desire-atlas",
+        "strange-but-true-travel-oracle",
+        "the-great-unveiling",
+        "aura-matrix-studio"
+      ]
+    },
+    "australiansire": {
+      "title": "Australian Sire",
+      "site": "https://auraofintelligence.github.io/australiansire/",
+      "repo": "https://github.com/auraofintelligence/australiansire",
+      "description": "A ten-page adult science-fiction romantasy character site about travel, desire, writing, group relationships and speculative worlds, with fictional examples clearly separated from present-day sources.",
+      "topics": [
+        "Australian travel, opportunity and story atlases",
+        "Strange But True public doors"
+      ],
+      "related": [
+        "tiggy-bestmann",
+        "australian-sire-story-forge",
+        "loose-goose-comedy-engine",
+        "luke-nathan-hayes-man-and-mind",
+        "Australian-visa-activity-atlas",
+        "global-group-marriages",
+        "grey-area-commons",
+        "i-C-infinity-music-universe",
+        "Lukes-world-of-work-experience",
+        "right-place-right-time",
+        "lifetime-memory-map",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "ballow-road-sand-screen-hub": {
+      "title": "Ballow Road Sand Screen Hub",
+      "site": "https://auraofintelligence.github.io/ballow-road-sand-screen-hub/",
+      "repo": "https://github.com/auraofintelligence/ballow-road-sand-screen-hub",
+      "description": "Public concept site for a proposed Ballow Road sand sports, screen culture, night market and wellbeing hub on Minjerribah.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Island publication and community operations",
+        "Minjerribah sand capability programme and story world"
+      ],
+      "related": [
+        "amity-outdoor-fitness-grant",
+        "amity-point",
+        "amity-sauna-circle",
+        "amity_stratum",
+        "Archipelago",
+        "aura-systems-image-atlas",
+        "civilisation-of-sand",
+        "community-club-builder-sandy-sports",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "film-club-documentary-builders",
+        "grain-by-grain",
+        "grain-by-grain-documentary",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "shared-table-initiative",
+        "stradbroke-grants-lab",
+        "straddie-content-assets-kit",
+        "straddie-disaster-kiosks",
+        "straddie-news",
+        "straddie-night-market-lab",
+        "straddie-noticeboard-network",
+        "windemere-skate-bowl-tender-workspace",
+        "ready-set-co-op-cultural-intelligence-node",
+        "straddie-twin-prototype",
+        "multi-site-Minjerribah-network",
+        "JRA-Product-Engine-Plan",
+        "tiggy-bestmann",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "bees-and-allies": {
+      "title": "Bees and Allies",
+      "site": "https://auraofintelligence.github.io/bees-and-allies/",
+      "repo": "https://github.com/auraofintelligence/bees-and-allies",
+      "description": "Question-led public site for a possible locally led Straddie bee resilience lab with beekeepers and allies.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Minjerribah wildlife and resilience data pathway",
+        "Strange But True public doors"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "minjerribah-living-twin",
+        "Minjerribah-Resilience",
+        "quandamooka-country-events-engine",
+        "strange-but-true",
+        "wildlife-rescue-minjerribah"
+      ]
+    },
+    "C-Hour-introduction": {
+      "title": "C-Hour Introduction",
+      "site": "https://auraofintelligence.github.io/C-Hour-introduction/",
+      "repo": "https://github.com/auraofintelligence/C-Hour-introduction",
+      "description": "Community-led pilots recording verified hours of voluntary human contribution, with no monetary equivalent, alongside shared capability, personal intelligence and joyful responsible abundance.",
+      "topics": [
+        "Regional wealth and resilience architecture",
+        "Aura core ecosystem and pathway",
+        "Island publication and community operations"
+      ],
+      "related": [
+        "500-Queens-VC-2026",
+        "aura-matrix-studio",
+        "auraofintelligence.github.io",
+        "davinci-resolve-automations",
+        "film-club-documentary-builders",
+        "gajra-earth-claude-build",
+        "grain-by-grain-documentary",
+        "infinity-engine",
+        "mate-ecosystem",
+        "minjerribah-screen-media-network",
+        "moreton-bay-community-wealth-and-mutuals",
+        "multi-site-Minjerribah-network",
+        "mutual-futures",
+        "Oceania-healthy-de-slop-co-ops",
+        "p4a-native-nations-cinema",
+        "p4a-oceania-cinema",
+        "p4a-xyz-cinema",
+        "project-atlas",
+        "quandamooka-country-events-engine",
+        "ready-set-co-op-cultural-intelligence-node",
+        "ready-set-co-op-trust-hub",
+        "shared-table-initiative",
+        "spirit-animal-podcast",
+        "stradbroke-grants-lab",
+        "straddie-clean-energy-superpower",
+        "straddie-digital-twin-explainer",
+        "straddie-noticeboard-network",
+        "straddie-twin-prototype",
+        "straddie-twins",
+        "strange-but-true",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "carnival-of-opportunities": {
+      "title": "Carnival of Opportunities",
+      "site": "https://auraofintelligence.github.io/carnival-of-opportunities/",
+      "repo": "https://github.com/auraofintelligence/carnival-of-opportunities",
+      "description": "Embeddable catalogue of sixteen chance games for discovering projects, prompts and opportunities.",
+      "topics": [],
+      "related": []
+    },
+    "Chinese_Horoscope_2026_Luke_Hayes": {
+      "title": "Chinese Horoscope 2026 Luke Hayes",
+      "site": "https://auraofintelligence.github.io/Chinese_Horoscope_2026_Luke_Hayes/",
+      "repo": "https://github.com/auraofintelligence/Chinese_Horoscope_2026_Luke_Hayes",
+      "description": "Personalised visualisation of Luke Nathan Hayes's Chinese horoscope research and 2026 Fire Horse year reflection.",
+      "topics": [
+        "Strange But True public doors"
+      ],
+      "related": [
+        "strange-but-true"
+      ]
+    },
+    "civilisation-of-sand": {
+      "title": "Civilisation of Sand",
+      "site": "https://auraofintelligence.github.io/civilisation-of-sand/",
+      "repo": "https://github.com/auraofintelligence/civilisation-of-sand",
+      "description": "Playable public story and builder for a speculative subterranean city focused on capability, materials, care, consent and resilience.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Circular making and local infrastructure",
+        "Minjerribah sand capability programme and story world"
+      ],
+      "related": [
+        "amity-outdoor-fitness-grant",
+        "amity-point",
+        "amity-sauna-circle",
+        "amity_stratum",
+        "Archipelago",
+        "aura-systems-image-atlas",
+        "ballow-road-sand-screen-hub",
+        "community-club-builder-sandy-sports",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "film-club-documentary-builders",
+        "grain-by-grain",
+        "grain-by-grain-documentary",
+        "quandamooka-film-festival",
+        "sandworm-subterranean-systems",
+        "shared-table-initiative",
+        "straddie-clean-energy-superpower",
+        "straddie-makerspace-lab",
+        "straddie-tip-loop-lab",
+        "strange-but-true",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "community-club-builder-sandy-sports": {
+      "title": "Community Club Builder Sandy Sports",
+      "site": "https://auraofintelligence.github.io/community-club-builder-sandy-sports/",
+      "repo": "https://github.com/auraofintelligence/community-club-builder-sandy-sports",
+      "description": "Public playbook for building a welcoming, governance-aware community club, using a proposed Minjerribah sand sports club as the example.",
+      "topics": [
+        "Funding, procurement and project-readiness workbenches",
+        "Island publication and community operations",
+        "Minjerribah sand capability programme and story world"
+      ],
+      "related": [
+        "amity-outdoor-fitness-grant",
+        "amity-point",
+        "amity-sauna-circle",
+        "amity_stratum",
+        "Archipelago",
+        "ballow-road-sand-screen-hub",
+        "civilisation-of-sand",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "film-club-documentary-builders",
+        "grain-by-grain",
+        "grain-by-grain-documentary",
+        "legal-memory-workbench",
+        "moreton-bay-autonomous-mobility",
+        "quandamooka-film-festival",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "shared-table-initiative",
+        "stradbroke-grants-lab",
+        "straddie-content-assets-kit",
+        "straddie-disaster-kiosks",
+        "straddie-makerspace-lab",
+        "straddie-news",
+        "straddie-night-market-lab",
+        "straddie-noticeboard-network",
+        "straddie-tenders-lab",
+        "windemere-skate-bowl-tender-workspace",
+        "ready-set-co-op-cultural-intelligence-node",
+        "multi-site-Minjerribah-network",
+        "JRA-Product-Engine-Plan",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "davinci-resolve-automations": {
+      "title": "DaVinci Resolve Automations",
+      "site": "https://auraofintelligence.github.io/davinci-resolve-automations/",
+      "repo": "https://github.com/auraofintelligence/davinci-resolve-automations",
+      "description": "A friendly public guide to reusable DaVinci Resolve skills, visual asset bundles and careful AI-assisted video production workflows.",
+      "topics": [
+        "Ready SET and Minjerribah media network",
+        "i C. infinity music and content system",
+        "Cultural and community data interfaces"
+      ],
+      "related": [
+        "amity-point",
+        "aura-horn-torus",
+        "i-C-infinity-music-universe",
+        "infinity-engine",
+        "minjerribah-screen-media-network",
+        "quandamooka-film-festival",
+        "spirit-animal-podcast",
+        "two-dogs-podcast-backend",
+        "C-Hour-introduction",
+        "JRA-Product-Engine-Plan",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "dunwich-gumpi-ferry-terminal-open-data-lab": {
+      "title": "Dunwich Gumpi Ferry Terminal Open Data Lab",
+      "site": "https://auraofintelligence.github.io/dunwich-gumpi-ferry-terminal-open-data-lab/",
+      "repo": "https://github.com/auraofintelligence/dunwich-gumpi-ferry-terminal-open-data-lab",
+      "description": "Public prototype using open data and simulation to explore questions around the Dunwich (Gumpi) Ferry Terminal Upgrade.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Minjerribah sand capability programme and story world"
+      ],
+      "related": [
+        "amity-outdoor-fitness-grant",
+        "amity-point",
+        "amity-sauna-circle",
+        "amity_stratum",
+        "Archipelago",
+        "aura-systems-image-atlas",
+        "ballow-road-sand-screen-hub",
+        "civilisation-of-sand",
+        "community-club-builder-sandy-sports",
+        "film-club-documentary-builders",
+        "grain-by-grain",
+        "grain-by-grain-documentary",
+        "moreton-bay-autonomous-mobility",
+        "ready-set-co-op-cultural-intelligence-node",
+        "straddie-twin-prototype",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "eros-pc": {
+      "title": "Eros Pc",
+      "site": "https://auraofintelligence.github.io/eros-pc/",
+      "repo": "https://github.com/auraofintelligence/eros-pc",
+      "description": "Adult-oriented browser worldbuilding console for drafting fictional people, places, relationships, ventures and story events on a map.",
+      "topics": [
+        "Private and relational world-building tools"
+      ],
+      "related": [
+        "eros-story",
+        "global-group-marriages",
+        "grey-area-commons"
+      ]
+    },
+    "eros-story": {
+      "title": "Eros Story",
+      "site": "https://auraofintelligence.github.io/eros-story/",
+      "repo": "https://github.com/auraofintelligence/eros-story",
+      "description": "Adult-oriented mobile story console for collecting fictional people, places, ventures, arcs and outcomes as a reorderable feed.",
+      "topics": [
+        "Private and relational world-building tools"
+      ],
+      "related": [
+        "eros-pc",
+        "global-group-marriages",
+        "grey-area-commons"
+      ]
+    },
+    "escape-room-team-building": {
+      "title": "Escape Room Team Building",
+      "site": "https://auraofintelligence.github.io/escape-room-team-building/",
+      "repo": "https://github.com/auraofintelligence/escape-room-team-building",
+      "description": "A business plan for an Australian escape-room network connecting immersive experiences, tourism, paid local work and whole-of-life skill development, with PDF and editable Word editions.",
+      "topics": [
+        "Australian travel, opportunity and story atlases",
+        "Regional wealth and resilience architecture"
+      ],
+      "related": []
+    },
+    "event-search-QLD": {
+      "title": "Event Search QLD",
+      "site": "https://auraofintelligence.github.io/event-search-QLD/",
+      "repo": "https://github.com/auraofintelligence/event-search-QLD",
+      "description": "Static event triage page for finding South East Queensland events about AI, robotics, governance, law and public policy.",
+      "topics": [
+        "Australian law and civic navigation",
+        "Australian travel, opportunity and story atlases",
+        "Event and calendar tools"
+      ],
+      "related": [
+        "aus-gov-2025",
+        "australian-law-2012-lukes-relevance",
+        "australian-legal-engine",
+        "australian-sire-story-forge",
+        "Australian-visa-activity-atlas",
+        "Australian-world-travel",
+        "fishing-calendar",
+        "gajra-earth-public-hub",
+        "global-founder-atlas",
+        "legal-memory-workbench",
+        "quandamooka-country-events-engine",
+        "strange-but-true-desire-atlas",
+        "strange-but-true-travel-oracle"
+      ]
+    },
+    "explorer-music-video-lab": {
+      "title": "Explorer Music Video Lab",
+      "site": "https://auraofintelligence.github.io/explorer-music-video-lab/",
+      "repo": "https://github.com/auraofintelligence/explorer-music-video-lab",
+      "description": "Static music-video planning lab with Markdown builders for turning songs into practical clip briefs and production handoffs.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "i C. infinity music and content system",
+        "Ready SET and Minjerribah media network"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "film-club-documentary-builders",
+        "grain-by-grain-documentary",
+        "i-C-infinity",
+        "i-C-infinity-music-universe",
+        "infinity-content-engine",
+        "infinity-engine",
+        "minjerribah-screen-media-network",
+        "quandamooka-country-events-engine",
+        "quandamooka-film-festival",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "straddie-content-assets-kit",
+        "straddie-news",
+        "sovereign-music-australia"
+      ]
+    },
+    "extreme-matter-atlas": {
+      "title": "Extreme Matter Atlas",
+      "site": "https://auraofintelligence.github.io/extreme-matter-atlas/",
+      "repo": "https://github.com/auraofintelligence/extreme-matter-atlas",
+      "description": "Interactive science atlas of the periodic table, extreme atoms, crystal predictions, metamaterials and open research questions.",
+      "topics": [
+        "Extreme materials and local hardware research",
+        "Space-weather and cosmic research tools"
+      ],
+      "related": [
+        "aura-direct-hardware",
+        "aura-spatial-perception",
+        "fractal-aura",
+        "gods-eye-view",
+        "micronova-and-excursions",
+        "mineral-moonshots",
+        "space-weather-news",
+        "strange-but-true-cosmic-nexus",
+        "virtual-solar-swarm",
+        "Future-of-Life-2045",
+        "ready-set-co-op-cultural-intelligence-node",
+        "luke-nathan-hayes-man-and-mind",
+        "knights-templar-Timothy-Hogan",
+        "500-Queens-VC-2026",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "film-club-documentary-builders": {
+      "title": "Film Club Documentary Builders",
+      "site": "https://auraofintelligence.github.io/film-club-documentary-builders/",
+      "repo": "https://github.com/auraofintelligence/film-club-documentary-builders",
+      "description": "Static Markdown builder toolkit for documentary research, source trails, interviews, scene evidence, assembly and screening notes.",
+      "topics": [
+        "Markdown and AI workbench suite",
+        "Minjerribah sand capability programme and story world",
+        "Ready SET and Minjerribah media network"
+      ],
+      "related": [
+        "agent-md-form-navigator",
+        "amity-outdoor-fitness-grant",
+        "amity-point",
+        "amity-sauna-circle",
+        "amity_stratum",
+        "Archipelago",
+        "ballow-road-sand-screen-hub",
+        "civilisation-of-sand",
+        "community-club-builder-sandy-sports",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "explorer-music-video-lab",
+        "grain-by-grain",
+        "grain-by-grain-documentary",
+        "grey-area-commons",
+        "how-to-use-md-with-ai",
+        "legal-memory-workbench",
+        "minjerribah-screen-media-network",
+        "quandamooka-country-events-engine",
+        "quandamooka-film-festival",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "sbt_aura_builder",
+        "sbt_profile_starter",
+        "straddie-content-assets-kit",
+        "straddie-news",
+        "strange-but-true-ai-trust-index",
+        "C-Hour-introduction",
+        "JRA-Product-Engine-Plan"
+      ]
+    },
+    "fishing-calendar": {
+      "title": "Fishing Calendar",
+      "site": null,
+      "repo": "https://github.com/auraofintelligence/fishing-calendar",
+      "description": "Reserved repository for a proposed Australian fishing calendar; no generator or public page has been built yet.",
+      "topics": [
+        "Event and calendar tools",
+        "Strange But True public doors"
+      ],
+      "related": [
+        "event-search-QLD",
+        "quandamooka-country-events-engine",
+        "strange-but-true"
+      ]
+    },
+    "fractal-aura": {
+      "title": "Fractal Aura",
+      "site": "https://auraofintelligence.github.io/fractal-aura/",
+      "repo": "https://github.com/auraofintelligence/fractal-aura",
+      "description": "Interactive design document for the proposed local-first Aura Engine, built from small learning and activity units called atoms.",
+      "topics": [
+        "Aura core ecosystem and pathway",
+        "Extreme materials and local hardware research"
+      ],
+      "related": [
+        "10_entities",
+        "20-components",
+        "alpha-infinity",
+        "aura-and-luke",
+        "aura-direct-hardware",
+        "aura-ecosystem",
+        "aura-genesis",
+        "aura-geode",
+        "aura-of-intelligence-pathways",
+        "aura-spatial-perception",
+        "auraofintelligence.github.io",
+        "extreme-matter-atlas",
+        "GAJRA-earth-infinity",
+        "mineral-moonshots"
+      ]
+    },
+    "Future-of-Life-2045": {
+      "title": "Future of Life 2045",
+      "site": "https://auraofintelligence.github.io/Future-of-Life-2045/",
+      "repo": "https://github.com/auraofintelligence/Future-of-Life-2045",
+      "description": "Future of Life 2045 is a newly completed public project added after the August audit snapshot. Open its public page for the current project description.",
+      "topics": [],
+      "related": [
+        "global-group-marriages",
+        "strange-but-true-desire-atlas",
+        "grey-area-commons",
+        "australian-sire-story-forge",
+        "gajra-earth-claude-build",
+        "GAJRA-earth-infinity",
+        "grain-by-grain",
+        "grain-by-grain-documentary",
+        "auraofintelligence.github.io",
+        "virtual-solar-swarm",
+        "Australian-visa-activity-atlas",
+        "right-place-right-time",
+        "strange-but-true-travel-oracle",
+        "australian-legal-engine",
+        "aura-horn-torus",
+        "extreme-matter-atlas",
+        "i-C-infinity-music-universe",
+        "ready-set-co-op-cultural-intelligence-node",
+        "luke-nathan-hayes-man-and-mind",
+        "500-Queens-VC-2026",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "GAJRA-earth": {
+      "title": "GAJRA Earth",
+      "site": "https://auraofintelligence.github.io/GAJRA-earth/",
+      "repo": "https://github.com/auraofintelligence/GAJRA-earth",
+      "description": "Earlier single-page GAJRA Earth concept preserved as a public record of the joyful responsible abundance vision.",
+      "topics": [
+        "GAJRA Earth builds"
+      ],
+      "related": [
+        "gajra-earth-claude-build",
+        "GAJRA-earth-infinity",
+        "gajra-earth-public-hub",
+        "GAJRA_Earth-Space-AI_Summit",
+        "the-great-unveiling",
+        "JRA-Product-Engine-Plan",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "gajra-earth-claude-build": {
+      "title": "GAJRA Earth Claude Build",
+      "site": "https://auraofintelligence.github.io/gajra-earth-claude-build/",
+      "repo": "https://github.com/auraofintelligence/gajra-earth-claude-build",
+      "description": "Separate July 2026 Luke and Claude concept build for GAJRA Earth, preserving its own history apart from the primary repository.",
+      "topics": [
+        "GAJRA Earth builds"
+      ],
+      "related": [
+        "Australian-visa-activity-atlas",
+        "GAJRA-earth",
+        "GAJRA-earth-infinity",
+        "gajra-earth-public-hub",
+        "GAJRA_Earth-Space-AI_Summit",
+        "Future-of-Life-2045",
+        "ready-set-co-op-cultural-intelligence-node",
+        "luke-nathan-hayes-man-and-mind",
+        "mutual-futures",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "C-Hour-introduction",
+        "500-Queens-VC-2026",
+        "tiggy-bestmann",
+        "global-group-marriages",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "GAJRA-earth-infinity": {
+      "title": "GAJRA Earth Infinity",
+      "site": "https://auraofintelligence.github.io/GAJRA-earth-infinity/",
+      "repo": "https://github.com/auraofintelligence/GAJRA-earth-infinity",
+      "description": "GAJRA Earth: a living public practice for joyful responsible abundance, alignment and local-first participation.",
+      "topics": [
+        "GAJRA Earth builds"
+      ],
+      "related": [
+        "fractal-aura",
+        "GAJRA-earth",
+        "gajra-earth-claude-build",
+        "gajra-earth-public-hub",
+        "GAJRA_Earth-Space-AI_Summit",
+        "global-group-marriages",
+        "grain-by-grain-documentary",
+        "Future-of-Life-2045",
+        "mutual-futures",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "500-Queens-VC-2026",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "gajra-earth-public-hub": {
+      "title": "GAJRA Earth Public Hub",
+      "site": "https://auraofintelligence.github.io/gajra-earth-public-hub/",
+      "repo": "https://github.com/auraofintelligence/gajra-earth-public-hub",
+      "description": "Fresh multi-page public hub for GAJRA Earth, kept separate from the earlier concept repository and current gajra.earth site.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "GAJRA Earth builds"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "event-search-QLD",
+        "GAJRA-earth",
+        "gajra-earth-claude-build",
+        "GAJRA-earth-infinity",
+        "GAJRA_Earth-Space-AI_Summit",
+        "strange-but-true",
+        "UNGA81-Luke-Hayes",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "GAJRA_Earth-Space-AI_Summit": {
+      "title": "GAJRA Earth Space AI Summit",
+      "site": "https://auraofintelligence.github.io/GAJRA_Earth-Space-AI_Summit/",
+      "repo": "https://github.com/auraofintelligence/GAJRA_Earth-Space-AI_Summit",
+      "description": "Public support-seeking site for a proposed Brisbane gathering connecting peaceful space, civic AI, care and community resilience.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "GAJRA Earth builds",
+        "Peaceful space and civic frontier programme"
+      ],
+      "related": [
+        "aukus-space-gambit",
+        "aura-systems-image-atlas",
+        "GAJRA-earth",
+        "gajra-earth-claude-build",
+        "GAJRA-earth-infinity",
+        "gajra-earth-public-hub",
+        "mineral-moonshots",
+        "strange-but-true-cosmic-nexus",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "500-Queens-VC-2026",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "geode-vibe": {
+      "title": "Geode Vibe",
+      "site": "https://auraofintelligence.github.io/geode-vibe/",
+      "repo": "https://github.com/auraofintelligence/geode-vibe",
+      "description": "Interactive concept page explaining a proposed security architecture for Aura of Intelligence and the physical Aura Geode idea.",
+      "topics": [
+        "Aura health, care and Geode pathway"
+      ],
+      "related": [
+        "60-days-set-in-stone",
+        "aura-dementia",
+        "aura-direct-hardware",
+        "aura-genesis",
+        "aura-geode",
+        "aura-spatial-perception"
+      ]
+    },
+    "global-founder-atlas": {
+      "title": "Global Founder Atlas",
+      "site": "https://auraofintelligence.github.io/global-founder-atlas/",
+      "repo": "https://github.com/auraofintelligence/global-founder-atlas",
+      "description": "Source-led atlas for an Australian founder comparing international funding, startup visas, residencies, research placements and paid pilots.",
+      "topics": [
+        "Australian travel, opportunity and story atlases"
+      ],
+      "related": [
+        "australian-sire-story-forge",
+        "Australian-visa-activity-atlas",
+        "Australian-world-travel",
+        "event-search-QLD",
+        "stradbroke-grants-lab",
+        "strange-but-true-desire-atlas",
+        "strange-but-true-travel-oracle",
+        "luke-nathan-hayes-man-and-mind",
+        "knights-templar-Timothy-Hogan",
+        "mutual-futures",
+        "tiggy-bestmann",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "global-group-marriages": {
+      "title": "Global Group Marriages",
+      "site": "https://globalgroupmarriages.com/",
+      "repo": "https://github.com/auraofintelligence/global-group-marriages",
+      "description": "Speculative story and design artefact exploring group relationships, consent, governance, AI and planetary stewardship.",
+      "topics": [
+        "Private and relational world-building tools"
+      ],
+      "related": [
+        "Future-of-Life-2045",
+        "australian-legal-engine",
+        "Australian-visa-activity-atlas",
+        "australian-sire-story-forge",
+        "right-place-right-time",
+        "strange-but-true-desire-atlas",
+        "strange-but-true-travel-oracle",
+        "auraofintelligence.github.io",
+        "aura-horn-torus",
+        "gajra-earth-claude-build",
+        "GAJRA-earth-infinity",
+        "grey-area-commons",
+        "i-C-infinity-music-universe",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "gods-eye-view": {
+      "title": "Gods Eye View",
+      "site": "https://www.spatialintelligence.ai/",
+      "repo": "https://github.com/auraofintelligence/gods-eye-view",
+      "description": "Fork of the God's Eye View spatial-intelligence globe; the supplied upstream project site is maptheworld.ai.",
+      "topics": [
+        "Space-weather and cosmic research tools"
+      ],
+      "related": [
+        "extreme-matter-atlas",
+        "micronova-and-excursions",
+        "space-weather-news",
+        "strange-but-true-cosmic-nexus",
+        "virtual-solar-swarm"
+      ]
+    },
+    "grain-by-grain": {
+      "title": "Grain by Grain",
+      "site": "https://auraofintelligence.github.io/grain-by-grain/",
+      "repo": "https://github.com/auraofintelligence/grain-by-grain",
+      "description": "Public pathway connecting a Dunwich ferry-terminal idea to long-horizon civilisation resilience on Minjerribah, built rung by rung.",
+      "topics": [
+        "Circular making and local infrastructure",
+        "Minjerribah sand capability programme and story world"
+      ],
+      "related": [
+        "amity-outdoor-fitness-grant",
+        "amity-point",
+        "amity-sauna-circle",
+        "amity_stratum",
+        "Archipelago",
+        "ballow-road-sand-screen-hub",
+        "civilisation-of-sand",
+        "community-club-builder-sandy-sports",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "film-club-documentary-builders",
+        "grain-by-grain-documentary",
+        "micronova-and-excursions",
+        "moreton-bay-autonomous-mobility",
+        "ready-set-co-op-trust-hub",
+        "sandworm-subterranean-systems",
+        "shared-table-initiative",
+        "straddie-clean-energy-superpower",
+        "straddie-makerspace-lab",
+        "straddie-tip-loop-lab",
+        "Future-of-Life-2045",
+        "straddie-twin-prototype",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "grain-by-grain-documentary": {
+      "title": "Grain by Grain Documentary",
+      "site": "https://auraofintelligence.github.io/grain-by-grain-documentary/",
+      "repo": "https://github.com/auraofintelligence/grain-by-grain-documentary",
+      "description": "Public planning site for a 90-minute documentary about a seven-generation civilisation build and a broad field of existential threats.",
+      "topics": [
+        "Minjerribah sand capability programme and story world",
+        "Ready SET and Minjerribah media network"
+      ],
+      "related": [
+        "amity-outdoor-fitness-grant",
+        "amity-point",
+        "amity-sauna-circle",
+        "amity_stratum",
+        "Archipelago",
+        "ballow-road-sand-screen-hub",
+        "civilisation-of-sand",
+        "community-club-builder-sandy-sports",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "explorer-music-video-lab",
+        "film-club-documentary-builders",
+        "GAJRA-earth-infinity",
+        "grain-by-grain",
+        "minjerribah-screen-media-network",
+        "quandamooka-country-events-engine",
+        "quandamooka-film-festival",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "straddie-content-assets-kit",
+        "straddie-news",
+        "Future-of-Life-2045",
+        "ready-set-co-op-cultural-intelligence-node",
+        "luke-nathan-hayes-man-and-mind",
+        "knights-templar-Timothy-Hogan",
+        "mutual-futures",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "C-Hour-introduction",
+        "500-Queens-VC-2026"
+      ]
+    },
+    "grey-area-commons": {
+      "title": "Grey Area Commons",
+      "site": "https://auraofintelligence.github.io/grey-area-commons/",
+      "repo": "https://github.com/auraofintelligence/grey-area-commons",
+      "description": "Adult-only, privacy-preserving Markdown question path for making intimate connection gentler, clearer and more consensual.",
+      "topics": [
+        "Markdown and AI workbench suite",
+        "Private and relational world-building tools"
+      ],
+      "related": [
+        "agent-md-form-navigator",
+        "eros-pc",
+        "eros-story",
+        "film-club-documentary-builders",
+        "global-group-marriages",
+        "how-to-use-md-with-ai",
+        "legal-memory-workbench",
+        "sbt_aura_builder",
+        "sbt_profile_starter",
+        "strange-but-true-ai-trust-index",
+        "Future-of-Life-2045",
+        "luke-nathan-hayes-man-and-mind",
+        "australiansire",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "household-bill-check": {
+      "title": "Australian Household Bill Check",
+      "site": "https://auraofintelligence.github.io/household-bill-check/",
+      "repo": "https://github.com/auraofintelligence/household-bill-check",
+      "description": "Australian browser workbench for tracing contract fine print to the law, challenging unexplained household fees and exploring collective bargaining through the Straddie Mutuals thought experiment.",
+      "topics": [
+        "Australian law and civic navigation",
+        "Markdown and AI workbench suite"
+      ],
+      "related": [
+        "australian-law-2012-lukes-relevance",
+        "australian-legal-engine",
+        "legal-memory-workbench",
+        "p4a-xyz-cinema",
+        "open-record-luke-nathan-hayes",
+        "strange-but-true",
+        "Redlands_discovers_Luke_Hayes",
+        "moreton-bay-community-wealth-and-mutuals"
+      ]
+    },
+    "how-to-use-md-with-ai": {
+      "title": "How to Use Md With AI",
+      "site": "https://auraofintelligence.github.io/how-to-use-md-with-ai/",
+      "repo": "https://github.com/auraofintelligence/how-to-use-md-with-ai",
+      "description": "Public guide and browser-local builder explaining how Markdown forms can prepare structured context for AI tools and coding agents.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Markdown and AI workbench suite"
+      ],
+      "related": [
+        "agent-md-form-navigator",
+        "aura-systems-image-atlas",
+        "film-club-documentary-builders",
+        "grey-area-commons",
+        "legal-memory-workbench",
+        "loose-goose-comedy-engine",
+        "sbt_aura_builder",
+        "sbt_profile_starter",
+        "strange-but-true",
+        "strange-but-true-ai-trust-index"
+      ]
+    },
+    "i-C-infinity": {
+      "title": "i-C Infinity",
+      "site": "https://iseeinfinity.com/",
+      "repo": "https://github.com/auraofintelligence/i-C-infinity",
+      "description": "Public-source tools, templates and creative workflow for the AI-generated music persona i C. infinity.",
+      "topics": [
+        "i C. infinity music and content system"
+      ],
+      "related": [
+        "explorer-music-video-lab",
+        "i-C-infinity-music-universe",
+        "infinity-content-engine",
+        "infinity-engine",
+        "sovereign-music-australia"
+      ]
+    },
+    "i-C-infinity-music-universe": {
+      "title": "i C. infinity Music Universe",
+      "site": "https://auraofintelligence.github.io/i-C-infinity-music-universe/",
+      "repo": "https://github.com/auraofintelligence/i-C-infinity-music-universe",
+      "description": "Static public catalogue for the i C. infinity music universe, with albums, songs, merchandise and content pathways.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "i C. infinity music and content system"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "explorer-music-video-lab",
+        "global-group-marriages",
+        "i-C-infinity",
+        "infinity-content-engine",
+        "infinity-engine",
+        "Future-of-Life-2045",
+        "Oceania-healthy-de-slop-co-ops",
+        "sovereign-music-australia",
+        "ready-set-co-op-cultural-intelligence-node",
+        "luke-nathan-hayes-man-and-mind",
+        "davinci-resolve-automations",
+        "knights-templar-Timothy-Hogan",
+        "JRA-Product-Engine-Plan",
+        "australiansire",
+        "tiggy-bestmann",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "infinity-content-engine": {
+      "title": "Infinity Content Engine",
+      "site": "https://auraofintelligence.github.io/infinity-content-engine/",
+      "repo": "https://github.com/auraofintelligence/infinity-content-engine",
+      "description": "Interactive design document for a proposed pipeline turning songs and stories into vertical micro-dramas and other visual content.",
+      "topics": [
+        "i C. infinity music and content system"
+      ],
+      "related": [
+        "explorer-music-video-lab",
+        "i-C-infinity",
+        "i-C-infinity-music-universe",
+        "infinity-engine",
+        "sovereign-music-australia",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "infinity-creative-workshop": {
+      "title": "Infinity Creative Workshop",
+      "site": "https://auraofintelligence.github.io/infinity-creative-workshop/",
+      "repo": "https://github.com/auraofintelligence/infinity-creative-workshop",
+      "description": "A practical training workshop for the Queens Council, Infinity Engine, music videos, educational films, shorts, Blender and DaVinci Resolve, with exercises, provider comparisons, a dated cost calculator and a completion test lab.",
+      "topics": [
+        "i C. infinity music and content system"
+      ],
+      "related": []
+    },
+    "infinity-engine": {
+      "title": "Infinity Engine",
+      "site": "https://auraofintelligence.github.io/infinity-engine/",
+      "repo": "https://github.com/auraofintelligence/infinity-engine",
+      "description": "Model-agnostic pipeline turning i C. infinity songs into lyric videos, comics, micro-dramas, avatar courses and album visuals.",
+      "topics": [
+        "i C. infinity music and content system"
+      ],
+      "related": [
+        "explorer-music-video-lab",
+        "i-C-infinity",
+        "i-C-infinity-music-universe",
+        "infinity-content-engine",
+        "sovereign-music-australia",
+        "ready-set-co-op-cultural-intelligence-node",
+        "davinci-resolve-automations",
+        "C-Hour-introduction",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "installing-the-missing-middle": {
+      "title": "Installing the Missing Middle",
+      "site": "https://auraofintelligence.github.io/installing-the-missing-middle/",
+      "repo": "https://github.com/auraofintelligence/installing-the-missing-middle",
+      "description": "A business plan for an Australian installation network combining community compute, useful heat, local ownership, co-operative participation, finite investor returns and hardware renewal, with presentation and downloadable editions.",
+      "topics": [
+        "Regional wealth and resilience architecture",
+        "Circular making and local infrastructure"
+      ],
+      "related": []
+    },
+    "joyful-responsible-abundance": {
+      "title": "Joyful Responsible Abundance",
+      "site": "https://joyfulresponsibleabundance.com/",
+      "repo": "https://github.com/auraofintelligence/joyful-responsible-abundance",
+      "description": "Educational whole-system website with source papers, sovereignty research, project connections and interactive capacity tools.",
+      "topics": [],
+      "related": []
+    },
+    "JRA-Product-Engine-Plan": {
+      "title": "JRA Product Engine Plan",
+      "site": "https://auraofintelligence.github.io/JRA-Product-Engine-Plan/",
+      "repo": "https://github.com/auraofintelligence/JRA-Product-Engine-Plan",
+      "description": "A public explainer and browser-local product workbench for planning ideas, making, costs, offers, community participation, circular use and portable release packs.",
+      "topics": [
+        "Regional wealth and resilience architecture",
+        "Aura core ecosystem and pathway"
+      ],
+      "related": [
+        "500-Queens-VC-2026",
+        "auraofintelligence.github.io",
+        "ballow-road-sand-screen-hub",
+        "community-club-builder-sandy-sports",
+        "davinci-resolve-automations",
+        "film-club-documentary-builders",
+        "GAJRA-earth",
+        "i-C-infinity-music-universe",
+        "minjerribah-screen-media-network",
+        "mutual-futures",
+        "Oceania-healthy-de-slop-co-ops",
+        "project-atlas",
+        "ready-set-co-op-cultural-intelligence-node",
+        "spirit-animal-podcast",
+        "strange-but-true",
+        "UNGA81-Luke-Hayes",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "knights-templar-Timothy-Hogan": {
+      "title": "11:11, A Meeting of Worlds",
+      "site": "https://auraofintelligence.github.io/knights-templar-Timothy-Hogan/",
+      "repo": "https://github.com/auraofintelligence/knights-templar-Timothy-Hogan",
+      "description": "An 11:11 invitation and source-connected reading collection bringing Timothy Hogan's interview into conversation with Aura, Queens Venture, materials, mythology, cosmic hazards and Luke's wider public work.",
+      "topics": [
+        "Luke public profile, portfolio and patronage",
+        "Aura core ecosystem and pathway",
+        "Space-weather and cosmic research tools",
+        "Repository catalogue and public discovery system"
+      ],
+      "related": [
+        "aura-direct-hardware",
+        "aura-horn-torus",
+        "aura-matrix-studio",
+        "extreme-matter-atlas",
+        "global-founder-atlas",
+        "grain-by-grain-documentary",
+        "i-C-infinity-music-universe",
+        "luke-nathan-hayes-man-and-mind",
+        "micronova-and-excursions",
+        "project-atlas",
+        "Queens_Venture",
+        "strange-but-true",
+        "strange-but-true-cosmic-nexus",
+        "virtual-solar-swarm",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "legal-memory-workbench": {
+      "title": "Legal Memory Workbench",
+      "site": "https://auraofintelligence.github.io/legal-memory-workbench/",
+      "repo": "https://github.com/auraofintelligence/legal-memory-workbench",
+      "description": "Public browser workbench for preparing local, AI-ready legal-information Markdown; it does not provide legal advice.",
+      "topics": [
+        "Australian law and civic navigation",
+        "Funding, procurement and project-readiness workbenches",
+        "Markdown and AI workbench suite"
+      ],
+      "related": [
+        "agent-md-form-navigator",
+        "amity-outdoor-fitness-grant",
+        "aus-gov-2025",
+        "australian-law-2012-lukes-relevance",
+        "australian-legal-engine",
+        "community-club-builder-sandy-sports",
+        "event-search-QLD",
+        "film-club-documentary-builders",
+        "grey-area-commons",
+        "how-to-use-md-with-ai",
+        "moreton-bay-autonomous-mobility",
+        "ready-set-co-op-trust-hub",
+        "sbt_aura_builder",
+        "sbt_profile_starter",
+        "stradbroke-grants-lab",
+        "straddie-tenders-lab",
+        "strange-but-true-ai-trust-index",
+        "windemere-skate-bowl-tender-workspace",
+        "mutual-futures",
+        "vfg-plan-access-lab",
+        "open-record-luke-nathan-hayes",
+        "household-bill-check"
+      ]
+    },
+    "lifetime-memory-map": {
+      "title": "Lifetime Memory Map",
+      "site": "https://auraofintelligence.github.io/lifetime-memory-map/",
+      "repo": "https://github.com/auraofintelligence/lifetime-memory-map",
+      "description": "An illustrated, browser-editable map of Luke Nathan Hayes's life, residences, journeys and memory fragments, published as a work in progress with date and evidence limits made explicit.",
+      "topics": [
+        "Luke public profile, portfolio and patronage",
+        "Australian travel, opportunity and story atlases"
+      ],
+      "related": [
+        "Lukes-world-of-work-experience",
+        "aura-matrix-studio",
+        "australiansire",
+        "australian-sire-story-forge",
+        "loose-goose-comedy-engine",
+        "Australian-visa-activity-atlas",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "loose-goose-comedy-engine": {
+      "title": "Loose Goose Comedy Engine",
+      "site": "https://auraofintelligence.github.io/loose-goose-comedy-engine/",
+      "repo": "https://github.com/auraofintelligence/loose-goose-comedy-engine",
+      "description": "Local-first browser tool for shaping truthful memories into editable stand-up material, scoring beats and exporting working notes.",
+      "topics": [
+        "Strange But True public doors",
+        "Two Dogs podcast and comedy tools"
+      ],
+      "related": [
+        "how-to-use-md-with-ai",
+        "straddie-headline-open-mic",
+        "strange-but-true",
+        "two-dogs-podcast-backend",
+        "luke-nathan-hayes-man-and-mind",
+        "australiansire",
+        "lifetime-memory-map",
+        "tiggy-bestmann",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "luke-nathan-hayes-man-and-mind": {
+      "title": "The Mind Behind the Man",
+      "site": "https://auraofintelligence.github.io/luke-nathan-hayes-man-and-mind/",
+      "repo": "https://github.com/auraofintelligence/luke-nathan-hayes-man-and-mind",
+      "description": "A source-connected self-portrait moving from one bloke on Minjerribah through practical work, music, story worlds, relationships, civic experiments, personal Aura and far-horizon questions.",
+      "topics": [
+        "Luke public profile, portfolio and patronage",
+        "Aura core ecosystem and pathway"
+      ],
+      "related": [
+        "aura-direct-hardware",
+        "aura-horn-torus",
+        "auraofintelligence.github.io",
+        "australian-law-2012-lukes-relevance",
+        "australian-sire-story-forge",
+        "Australian-visa-activity-atlas",
+        "extreme-matter-atlas",
+        "Future-of-Life-2045",
+        "gajra-earth-claude-build",
+        "global-founder-atlas",
+        "global-group-marriages",
+        "grain-by-grain-documentary",
+        "grey-area-commons",
+        "i-C-infinity-music-universe",
+        "loose-goose-comedy-engine",
+        "Oceania-healthy-de-slop-co-ops",
+        "project-atlas",
+        "ready-set-co-op-cultural-intelligence-node",
+        "right-place-right-time",
+        "straddie-twins",
+        "strange-but-true-cosmic-nexus",
+        "strange-but-true",
+        "virtual-solar-swarm",
+        "aura-matrix-studio",
+        "knights-templar-Timothy-Hogan",
+        "500-Queens-VC-2026",
+        "australiansire",
+        "tiggy-bestmann",
+        "Redlands_discovers_Luke_Hayes",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "Lukes-world-of-work-experience": {
+      "title": "Luke's world of work",
+      "site": "https://auraofintelligence.github.io/Lukes-world-of-work-experience/",
+      "repo": "https://github.com/auraofintelligence/Lukes-world-of-work-experience",
+      "description": "A source-backed interactive illustrated world of Luke Hayes' work, education and volunteering, with every identified role or educator given a place and unresolved details kept explicit.",
+      "topics": [
+        "Luke public profile, portfolio and patronage"
+      ],
+      "related": [
+        "project-atlas",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "australiansire",
+        "lifetime-memory-map",
+        "tiggy-bestmann",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "mate-ecosystem": {
+      "title": "Mate Ecosystem",
+      "site": "https://auraofintelligence.github.io/mate-ecosystem/",
+      "repo": "https://github.com/auraofintelligence/mate-ecosystem",
+      "description": "Interactive concept report connecting proposed home, food, health and community helpers across the Mate Ecosystem.",
+      "topics": [],
+      "related": [
+        "C-Hour-introduction"
+      ]
+    },
+    "meet-luke": {
+      "title": "Meet Luke",
+      "site": "https://auraofintelligence.github.io/meet-luke/",
+      "repo": "https://github.com/auraofintelligence/meet-luke",
+      "description": "One-page public introduction to Luke Nathan Hayes as a systems architect, speaker and beach-tech builder.",
+      "topics": [
+        "Luke public profile, portfolio and patronage"
+      ],
+      "related": [
+        "aura-and-luke",
+        "auraofintelligence.github.io",
+        "quandamooka-film-festival",
+        "Queens_Venture",
+        "right-place-right-time",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "micronova-and-excursions": {
+      "title": "Micronova and Excursions",
+      "site": "https://auraofintelligence.github.io/micronova-and-excursions/",
+      "repo": "https://github.com/auraofintelligence/micronova-and-excursions",
+      "description": "Evidence ledger separating settled, contested and speculative claims about solar micronova hypotheses and geomagnetic excursions.",
+      "topics": [
+        "Space-weather and cosmic research tools"
+      ],
+      "related": [
+        "extreme-matter-atlas",
+        "gods-eye-view",
+        "grain-by-grain",
+        "space-weather-news",
+        "strange-but-true-cosmic-nexus",
+        "virtual-solar-swarm",
+        "knights-templar-Timothy-Hogan",
+        "mutual-futures",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "mineral-moonshots": {
+      "title": "Mineral Moonshots",
+      "site": "https://auraofintelligence.github.io/mineral-moonshots/",
+      "repo": "https://github.com/auraofintelligence/mineral-moonshots",
+      "description": "Speculative civic worldbuilding site exploring mineral-sands-informed pathways towards long-horizon island capability.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Extreme materials and local hardware research",
+        "Peaceful space and civic frontier programme",
+        "Regional wealth and resilience architecture"
+      ],
+      "related": [
+        "aukus-space-gambit",
+        "aura-direct-hardware",
+        "aura-spatial-perception",
+        "aura-systems-image-atlas",
+        "extreme-matter-atlas",
+        "fractal-aura",
+        "GAJRA_Earth-Space-AI_Summit",
+        "Minjerribah-Resilience",
+        "moreton-bay-community-wealth-and-mutuals",
+        "ready-set-co-op-trust-hub",
+        "Redland_Flow",
+        "Redlands_draft_ES2026-2031",
+        "sbt_aura_builder",
+        "strange-but-true-cosmic-nexus",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "minjerribah-living-twin": {
+      "title": "Minjerribah Living Twin",
+      "site": "https://auraofintelligence.github.io/minjerribah-living-twin/",
+      "repo": "https://github.com/auraofintelligence/minjerribah-living-twin",
+      "description": "Browser-based living digital-twin prototype for Minjerribah built from public records; not reviewed by Traditional Owners.",
+      "topics": [
+        "Cultural and community data interfaces",
+        "Minjerribah digital-twin builds and explainers",
+        "Minjerribah wildlife and resilience data pathway"
+      ],
+      "related": [
+        "bees-and-allies",
+        "Minjerribah-Resilience",
+        "quandamooka-country-events-engine",
+        "sandworm-subterranean-systems",
+        "second-island",
+        "songline_interface",
+        "straddie-digital-twin-builders",
+        "straddie-digital-twin-explainer",
+        "wildlife-rescue-minjerribah",
+        "ready-set-co-op-cultural-intelligence-node",
+        "straddie-twins",
+        "straddie-twin-prototype",
+        "500-Queens-VC-2026",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "Minjerribah-Resilience": {
+      "title": "Minjerribah Resilience",
+      "site": "https://auraofintelligence.github.io/Minjerribah-Resilience/",
+      "repo": "https://github.com/auraofintelligence/Minjerribah-Resilience",
+      "description": "Interactive Minjerribah Protocol concept exploring local power, water, food, communications, governance and longer-horizon resilience.",
+      "topics": [
+        "Capsule, habitat and resilience simulation",
+        "Minjerribah wildlife and resilience data pathway",
+        "Regional wealth and resilience architecture"
+      ],
+      "related": [
+        "bees-and-allies",
+        "mineral-moonshots",
+        "minjerribah-living-twin",
+        "moreton-bay-community-wealth-and-mutuals",
+        "quandamooka-country-events-engine",
+        "ready-set-co-op-trust-hub",
+        "Redland_Flow",
+        "Redlands_draft_ES2026-2031",
+        "sandworm-subterranean-systems",
+        "SSB",
+        "straddie-capsule-surge-lab",
+        "straddie-digital-twin-builders",
+        "straddie-disaster-kiosks",
+        "wildlife-rescue-minjerribah"
+      ]
+    },
+    "minjerribah-screen-media-network": {
+      "title": "Minjerribah Screen Media Network",
+      "site": "https://auraofintelligence.github.io/minjerribah-screen-media-network/",
+      "repo": "https://github.com/auraofintelligence/minjerribah-screen-media-network",
+      "description": "Staged public collaboration proposal linking stories, skills, screens and trusted local information on Minjerribah.",
+      "topics": [
+        "Ready SET and Minjerribah media network"
+      ],
+      "related": [
+        "explorer-music-video-lab",
+        "film-club-documentary-builders",
+        "grain-by-grain-documentary",
+        "quandamooka-country-events-engine",
+        "quandamooka-film-festival",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "sandworm-subterranean-systems",
+        "straddie-content-assets-kit",
+        "straddie-news",
+        "ready-set-co-op-cultural-intelligence-node",
+        "multi-site-Minjerribah-network",
+        "spirit-animal-podcast",
+        "davinci-resolve-automations",
+        "C-Hour-introduction",
+        "500-Queens-VC-2026",
+        "JRA-Product-Engine-Plan",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "moreton-bay-autonomous-mobility": {
+      "title": "Moreton Bay Autonomous Mobility",
+      "site": "https://auraofintelligence.github.io/moreton-bay-autonomous-mobility/",
+      "repo": "https://github.com/auraofintelligence/moreton-bay-autonomous-mobility",
+      "description": "Independent public-interest proposal exploring autonomous mobility across the Moreton Bay island and mainland transport network.",
+      "topics": [
+        "Funding, procurement and project-readiness workbenches"
+      ],
+      "related": [
+        "community-club-builder-sandy-sports",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "grain-by-grain",
+        "legal-memory-workbench",
+        "ready-set-co-op-trust-hub",
+        "right-place-right-time",
+        "stradbroke-grants-lab",
+        "straddie-tenders-lab",
+        "strange-but-true",
+        "windemere-skate-bowl-tender-workspace",
+        "500-Queens-VC-2026"
+      ]
+    },
+    "moreton-bay-community-wealth-and-mutuals": {
+      "title": "Moreton Bay Community Wealth and Mutuals",
+      "site": "https://auraofintelligence.github.io/moreton-bay-community-wealth-and-mutuals/",
+      "repo": "https://github.com/auraofintelligence/moreton-bay-community-wealth-and-mutuals",
+      "description": "Plain-English public concept exploring community wealth, mutual protection and Indigenous data sovereignty across the Moreton Bay islands.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Regional wealth and resilience architecture"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "mineral-moonshots",
+        "Minjerribah-Resilience",
+        "ready-set-co-op-trust-hub",
+        "Redland_Flow",
+        "Redlands_draft_ES2026-2031",
+        "ready-set-co-op-cultural-intelligence-node",
+        "multi-site-Minjerribah-network",
+        "C-Hour-introduction",
+        "household-bill-check"
+      ]
+    },
+    "multi-site-Minjerribah-network": {
+      "title": "Minjerribah Site and Service Ideas",
+      "site": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/",
+      "repo": "https://github.com/auraofintelligence/multi-site-Minjerribah-network",
+      "description": "A public workbench for 7 Mile and other Minjerribah site and service ideas across living, culture, sand sport, screen work, recovery, safety, housing, ageing, research and community wealth.",
+      "topics": [
+        "Regional wealth and resilience architecture",
+        "Island publication and community operations",
+        "Minjerribah sand capability programme and story world"
+      ],
+      "related": [
+        "ballow-road-sand-screen-hub",
+        "community-club-builder-sandy-sports",
+        "minjerribah-screen-media-network",
+        "moreton-bay-community-wealth-and-mutuals",
+        "project-atlas",
+        "ready-set-co-op-cultural-intelligence-node",
+        "ready-set-co-op-trust-hub",
+        "straddie-capsule-surge-lab",
+        "straddie-makerspace-lab",
+        "straddie-tip-loop-lab",
+        "strange-but-true",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "C-Hour-introduction",
+        "500-Queens-VC-2026",
+        "7-mile-admin-prep",
+        "aura-genesis-geode-atlas",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "mutual-futures": {
+      "title": "Mutual Futures",
+      "site": "https://auraofintelligence.github.io/mutual-futures/",
+      "repo": "https://github.com/auraofintelligence/mutual-futures",
+      "description": "A public workbench connecting voluntary business succession and member ownership with practical upgrading, broader working-life choices, universal intelligence, legal reflection, civic health, resilience and long-horizon exploration.",
+      "topics": [
+        "Regional wealth and resilience architecture",
+        "Aura core ecosystem and pathway",
+        "Australian law and civic navigation",
+        "Australian travel, opportunity and story atlases"
+      ],
+      "related": [
+        "strange-but-true",
+        "auraofintelligence.github.io",
+        "p4a-xyz-cinema",
+        "p4a-oceania-cinema",
+        "p4a-native-nations-cinema",
+        "GAJRA-earth-infinity",
+        "gajra-earth-claude-build",
+        "australian-law-2012-lukes-relevance",
+        "australian-legal-engine",
+        "grain-by-grain-documentary",
+        "micronova-and-excursions",
+        "global-founder-atlas",
+        "Australian-visa-activity-atlas",
+        "legal-memory-workbench",
+        "UNGA81-Luke-Hayes",
+        "C-Hour-introduction",
+        "500-Queens-VC-2026",
+        "JRA-Product-Engine-Plan",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "new-tori": {
+      "title": "New Tori",
+      "site": "https://auraofintelligence.github.io/new-tori/",
+      "repo": "https://github.com/auraofintelligence/new-tori",
+      "description": "Compact Three.js sandbox for arranging faceted torus rings and exporting browser-session interactions as NDJSON.",
+      "topics": [
+        "Aura interface, geometry and capture architecture"
+      ],
+      "related": [
+        "aura-components",
+        "aura-data-mapping",
+        "aura-horn-torus",
+        "aura-of-intelligence-web-app",
+        "aura-scan-pipeline",
+        "aura-spatial-perception",
+        "aura-toy"
+      ]
+    },
+    "Oceania-healthy-de-slop-co-ops": {
+      "title": "Oceania Healthy De-Slop Co-ops",
+      "site": "https://auraofintelligence.github.io/Oceania-healthy-de-slop-co-ops/",
+      "repo": "https://github.com/auraofintelligence/Oceania-healthy-de-slop-co-ops",
+      "description": "Oceania Healthy De-Slop Co-ops is a newly completed public project added after the August audit snapshot. Open its public page for the current project description.",
+      "topics": [],
+      "related": [
+        "aura-geode",
+        "aura-direct-hardware",
+        "aura-dementia",
+        "i-C-infinity-music-universe",
+        "strange-but-true",
+        "ready-set-co-op-cultural-intelligence-node",
+        "luke-nathan-hayes-man-and-mind",
+        "UNGA81-Luke-Hayes",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "C-Hour-introduction",
+        "500-Queens-VC-2026",
+        "JRA-Product-Engine-Plan",
+        "aura-genesis-geode-atlas"
+      ]
+    },
+    "open-record-luke-nathan-hayes": {
+      "title": "Open Record: Luke Nathan Hayes",
+      "site": null,
+      "repo": "https://github.com/auraofintelligence/open-record-luke-nathan-hayes",
+      "description": "An open record of Luke Nathan Hayes's life and connected body of work, bringing together personal history, music, travel, projects and original documents for readers, journalists and documentary makers.",
+      "topics": [
+        "Luke public profile, portfolio and patronage",
+        "Repository catalogue and public discovery system"
+      ],
+      "related": [
+        "luke-nathan-hayes-man-and-mind",
+        "lifetime-memory-map",
+        "Lukes-world-of-work-experience",
+        "i-C-infinity-music-universe",
+        "strange-but-true",
+        "mutual-futures",
+        "PLFC_2026_Data",
+        "meet-luke",
+        "australian-law-2012-lukes-relevance",
+        "virtual-solar-swarm",
+        "C-Hour-introduction",
+        "500-Queens-VC-2026",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "aura-genesis-geode-atlas",
+        "aura-matrix-studio",
+        "global-group-marriages",
+        "ready-set-co-op-cultural-intelligence-node",
+        "australian-legal-engine",
+        "UNGA81-Luke-Hayes",
+        "grain-by-grain",
+        "aura-horn-torus",
+        "aura-sentience-codex",
+        "aura-direct-hardware",
+        "aura-of-intelligence-pathways",
+        "aura-geode",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "Queens_Venture",
+        "shared-table-initiative",
+        "quandamooka-country-events-engine",
+        "minjerribah-living-twin",
+        "second-island",
+        "straddie-twins",
+        "straddie-digital-twin-builders",
+        "community-club-builder-sandy-sports",
+        "ballow-road-sand-screen-hub",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "minjerribah-screen-media-network",
+        "multi-site-Minjerribah-network",
+        "stradbroke-grants-lab",
+        "straddie-clean-energy-superpower",
+        "aura-dementia",
+        "GAJRA-earth",
+        "gajra-earth-claude-build",
+        "GAJRA-earth-infinity",
+        "gajra-earth-public-hub",
+        "GAJRA_Earth-Space-AI_Summit",
+        "legal-memory-workbench",
+        "p4a-oceania-cinema",
+        "p4a-native-nations-cinema",
+        "wildlife-rescue-minjerribah",
+        "loose-goose-comedy-engine",
+        "davinci-resolve-automations",
+        "infinity-engine",
+        "infinity-content-engine",
+        "sovereign-music-australia",
+        "spirit-animal-podcast",
+        "two-dogs-podcast-backend",
+        "tiggy-bestmann",
+        "australian-sire-story-forge",
+        "australiansire",
+        "grey-area-commons",
+        "strange-but-true-desire-atlas",
+        "SSB",
+        "space-weather-news",
+        "mineral-moonshots",
+        "micronova-and-excursions",
+        "extreme-matter-atlas",
+        "strange-but-true-cosmic-nexus",
+        "knights-templar-Timothy-Hogan",
+        "sandworm-subterranean-systems",
+        "civilisation-of-sand",
+        "Future-of-Life-2045",
+        "JRA-Product-Engine-Plan",
+        "global-founder-atlas",
+        "Australian-visa-activity-atlas",
+        "right-place-right-time",
+        "strange-but-true-travel-oracle",
+        "household-bill-check"
+      ]
+    },
+    "outreach-cms": {
+      "title": "Outreach CMS",
+      "site": "https://auraofintelligence.github.io/outreach-cms/",
+      "repo": "https://github.com/auraofintelligence/outreach-cms",
+      "description": "Worldwide Contact System: a public contact workbench for GAJRA Earth, P4A and the Web3 Sensorium, with discovery routes, place and project references, a browser-local invitation tool, a Google Sheets CMS and publishing checks.",
+      "topics": [],
+      "related": []
+    },
+    "p4a-membership": {
+      "title": "P4A People and Possibility",
+      "site": "https://auraofintelligence.github.io/p4a-membership/",
+      "repo": "https://github.com/auraofintelligence/p4a-membership",
+      "description": "Membership and civic CRM foundation with a fictional public demo, contribution review and financial planning tools.",
+      "topics": [],
+      "related": []
+    },
+    "p4a-native-nations-cinema": {
+      "title": "P4A Native Nations",
+      "site": "https://auraofintelligence.github.io/p4a-native-nations-cinema/",
+      "repo": "https://github.com/auraofintelligence/p4a-native-nations-cinema",
+      "description": "A P4A lab exploring Indigenous data sovereignty, decentralised compute, reciprocal contribution and proposed agreements.",
+      "topics": [
+        "P4A and Purple builds"
+      ],
+      "related": [
+        "australian-law-2012-lukes-relevance",
+        "p4a-oceania-cinema",
+        "p4a-xyz-cinema",
+        "P4Australia",
+        "purple01",
+        "Purple02",
+        "mutual-futures",
+        "C-Hour-introduction",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "p4a-oceania-cinema": {
+      "title": "P4A Oceania",
+      "site": "https://auraofintelligence.github.io/p4a-oceania-cinema/",
+      "repo": "https://github.com/auraofintelligence/p4a-oceania-cinema",
+      "description": "The Oceania branch of P4A, linking regional civic work with the Australian workbench and Native Nations.",
+      "topics": [
+        "P4A and Purple builds"
+      ],
+      "related": [
+        "australian-law-2012-lukes-relevance",
+        "p4a-native-nations-cinema",
+        "p4a-xyz-cinema",
+        "P4Australia",
+        "purple01",
+        "Purple02",
+        "ready-set-co-op-cultural-intelligence-node",
+        "mutual-futures",
+        "C-Hour-introduction",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "p4a-xyz-cinema": {
+      "title": "P4A.xyz Civic Workbench",
+      "site": "https://p4a.xyz/",
+      "repo": "https://github.com/auraofintelligence/p4a-xyz-cinema",
+      "description": "A civic workbench connecting Australian places, everyday questions, evidence and public decisions, with Redlands and Victorian electorate guides and routes for public participation.",
+      "topics": [
+        "P4A and Purple builds"
+      ],
+      "related": [
+        "p4a-native-nations-cinema",
+        "p4a-oceania-cinema",
+        "P4Australia",
+        "purple01",
+        "Purple02",
+        "right-place-right-time",
+        "mutual-futures",
+        "C-Hour-introduction",
+        "household-bill-check"
+      ]
+    },
+    "p4a-xyz-committees-inquiries": {
+      "title": "P4A Committees and Inquiries",
+      "site": "https://auraofintelligence.github.io/p4a-xyz-committees-inquiries/",
+      "repo": "https://github.com/auraofintelligence/p4a-xyz-committees-inquiries",
+      "description": "Public participation directory for parliamentary committees, inquiries, calendars and Australian council consultation.",
+      "topics": [],
+      "related": []
+    },
+    "P4Australia": {
+      "title": "P4Australia",
+      "site": "https://auraofintelligence.github.io/P4Australia/",
+      "repo": "https://github.com/auraofintelligence/P4Australia",
+      "description": "Early single-page civic concept for the proposed People's Purple Protopian Party and its Purple Synthesis.",
+      "topics": [
+        "P4A and Purple builds"
+      ],
+      "related": [
+        "p4a-native-nations-cinema",
+        "p4a-oceania-cinema",
+        "p4a-xyz-cinema",
+        "purple01",
+        "Purple02"
+      ]
+    },
+    "plfc-ai-agent-md-forms": {
+      "title": "PLFC AI Agent Md Forms",
+      "site": "https://auraofintelligence.github.io/plfc-ai-agent-md-forms/",
+      "repo": "https://github.com/auraofintelligence/plfc-ai-agent-md-forms",
+      "description": "Static Point Lookout Fishing Club forms that turn plain-English answers into portable, AI-ready Markdown files.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Point Lookout Fishing Club digital builds"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "plfc-community-platform",
+        "PLFC_01",
+        "PLFC_02",
+        "PLFC_2026_Data",
+        "PLFC_Live",
+        "PLFC_web_2026"
+      ]
+    },
+    "plfc-community-platform": {
+      "title": "PLFC Community Platform",
+      "site": "https://auraofintelligence.github.io/plfc-community-platform/",
+      "repo": "https://github.com/auraofintelligence/plfc-community-platform",
+      "description": "Exploratory open-source prototype for Point Lookout Fishing Club public, member, committee and field-operation tools.",
+      "topics": [
+        "Point Lookout Fishing Club digital builds"
+      ],
+      "related": [
+        "plfc-ai-agent-md-forms",
+        "PLFC_01",
+        "PLFC_02",
+        "PLFC_2026_Data",
+        "PLFC_Live",
+        "PLFC_web_2026"
+      ]
+    },
+    "PLFC-members-club": {
+      "title": "Point Lookout Fishing Club Demo",
+      "site": "https://plfc-clubhouse.auraofintelligence.workers.dev/",
+      "repo": "https://github.com/auraofintelligence/PLFC-members-club",
+      "description": "Separate demonstration of a fishing club website, member and committee workflows, fishing guides and social calendar; not live club operations.",
+      "topics": [],
+      "related": []
+    },
+    "PLFC_01": {
+      "title": "PLFC 01",
+      "site": "https://auraofintelligence.github.io/PLFC_01/",
+      "repo": "https://github.com/auraofintelligence/PLFC_01",
+      "description": "Early browser prototype for Point Lookout Fishing Club member tools and committee micro-apps, with several deliberate placeholders.",
+      "topics": [
+        "Point Lookout Fishing Club digital builds"
+      ],
+      "related": [
+        "plfc-ai-agent-md-forms",
+        "plfc-community-platform",
+        "PLFC_02",
+        "PLFC_2026_Data",
+        "PLFC_Live",
+        "PLFC_web_2026"
+      ]
+    },
+    "PLFC_02": {
+      "title": "PLFC 02",
+      "site": "https://auraofintelligence.github.io/PLFC_02/",
+      "repo": "https://github.com/auraofintelligence/PLFC_02",
+      "description": "Single-file fishing conditions prototype comparing solunar windows, tides, weather and waves around Minjerribah.",
+      "topics": [
+        "Point Lookout Fishing Club digital builds"
+      ],
+      "related": [
+        "plfc-ai-agent-md-forms",
+        "plfc-community-platform",
+        "PLFC_01",
+        "PLFC_2026_Data",
+        "PLFC_Live",
+        "PLFC_web_2026"
+      ]
+    },
+    "PLFC_2026_Data": {
+      "title": "PLFC 2026 Data",
+      "site": "https://auraofintelligence.github.io/PLFC_2026_Data/",
+      "repo": "https://github.com/auraofintelligence/PLFC_2026_Data",
+      "description": "Static Point Lookout Fishing Club AGM discussion dashboard presenting a dated snapshot of club activity and possible next steps.",
+      "topics": [
+        "Point Lookout Fishing Club digital builds"
+      ],
+      "related": [
+        "plfc-ai-agent-md-forms",
+        "plfc-community-platform",
+        "PLFC_01",
+        "PLFC_02",
+        "PLFC_Live",
+        "PLFC_web_2026",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "PLFC_Live": {
+      "title": "PLFC Live",
+      "site": "https://auraofintelligence.github.io/PLFC_Live/",
+      "repo": "https://github.com/auraofintelligence/PLFC_Live",
+      "description": "Concept page for a proposed portable live-streaming and digital meeting setup for Point Lookout Fishing Club.",
+      "topics": [
+        "Point Lookout Fishing Club digital builds"
+      ],
+      "related": [
+        "plfc-ai-agent-md-forms",
+        "plfc-community-platform",
+        "PLFC_01",
+        "PLFC_02",
+        "PLFC_2026_Data",
+        "PLFC_web_2026"
+      ]
+    },
+    "PLFC_web_2026": {
+      "title": "PLFC Web 2026",
+      "site": "https://auraofintelligence.github.io/PLFC_web_2026/",
+      "repo": "https://github.com/auraofintelligence/PLFC_web_2026",
+      "description": "React and Vite prototype for a future Point Lookout Fishing Club site, with public, member and committee concepts.",
+      "topics": [
+        "Point Lookout Fishing Club digital builds"
+      ],
+      "related": [
+        "plfc-ai-agent-md-forms",
+        "plfc-community-platform",
+        "PLFC_01",
+        "PLFC_02",
+        "PLFC_2026_Data",
+        "PLFC_Live"
+      ]
+    },
+    "project-atlas": {
+      "title": "Project Atlas",
+      "site": "https://auraofintelligence.github.io/project-atlas/",
+      "repo": "https://github.com/auraofintelligence/project-atlas",
+      "description": "A human-friendly magazine atlas of Aura of Intelligence projects, live pages, build history and evidence-backed connections.",
+      "topics": [],
+      "related": [
+        "ready-set-co-op-cultural-intelligence-node",
+        "luke-nathan-hayes-man-and-mind",
+        "multi-site-Minjerribah-network",
+        "spirit-animal-podcast",
+        "knights-templar-Timothy-Hogan",
+        "Lukes-world-of-work-experience",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "C-Hour-introduction",
+        "500-Queens-VC-2026",
+        "JRA-Product-Engine-Plan"
+      ]
+    },
+    "purple01": {
+      "title": "Purple01",
+      "site": "https://auraofintelligence.github.io/purple01/",
+      "repo": "https://github.com/auraofintelligence/purple01",
+      "description": "Early P4A concept page exploring joyful responsible abundance, democratic surges and practical stewardship.",
+      "topics": [
+        "P4A and Purple builds"
+      ],
+      "related": [
+        "p4a-native-nations-cinema",
+        "p4a-oceania-cinema",
+        "p4a-xyz-cinema",
+        "P4Australia",
+        "Purple02"
+      ]
+    },
+    "Purple02": {
+      "title": "Purple02",
+      "site": "https://auraofintelligence.github.io/Purple02/",
+      "repo": "https://github.com/auraofintelligence/Purple02",
+      "description": "Visual architecture and page-tree concept for a future P4A web presence, policy pathway and Purple Synthesis.",
+      "topics": [
+        "P4A and Purple builds"
+      ],
+      "related": [
+        "p4a-native-nations-cinema",
+        "p4a-oceania-cinema",
+        "p4a-xyz-cinema",
+        "P4Australia",
+        "purple01"
+      ]
+    },
+    "quandamooka-country-events-engine": {
+      "title": "Quandamooka Country Events Engine",
+      "site": "https://auraofintelligence.github.io/quandamooka-country-events-engine/",
+      "repo": "https://github.com/auraofintelligence/quandamooka-country-events-engine",
+      "description": "Public-safe event-planning hub and Markdown builders for proposed events on Quandamooka Country; not an authorised cultural calendar.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Cultural and community data interfaces",
+        "Event and calendar tools",
+        "Minjerribah wildlife and resilience data pathway",
+        "Ready SET and Minjerribah media network"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "bees-and-allies",
+        "event-search-QLD",
+        "explorer-music-video-lab",
+        "film-club-documentary-builders",
+        "fishing-calendar",
+        "grain-by-grain-documentary",
+        "minjerribah-living-twin",
+        "Minjerribah-Resilience",
+        "minjerribah-screen-media-network",
+        "quandamooka-film-festival",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "straddie-content-assets-kit",
+        "straddie-news",
+        "wildlife-rescue-minjerribah",
+        "ready-set-co-op-cultural-intelligence-node",
+        "straddie-twin-prototype",
+        "C-Hour-introduction",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "quandamooka-film-festival": {
+      "title": "Quandamooka Film Festival",
+      "site": "https://auraofintelligence.github.io/quandamooka-film-festival/",
+      "repo": "https://github.com/auraofintelligence/quandamooka-film-festival",
+      "description": "Draft public festival doorway and Markdown builders for human-led film planning on Quandamooka Country; authority remains unconfirmed.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Cultural and community data interfaces",
+        "Ready SET and Minjerribah media network"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "civilisation-of-sand",
+        "community-club-builder-sandy-sports",
+        "explorer-music-video-lab",
+        "film-club-documentary-builders",
+        "grain-by-grain-documentary",
+        "meet-luke",
+        "minjerribah-screen-media-network",
+        "quandamooka-country-events-engine",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "straddie-content-assets-kit",
+        "straddie-news",
+        "davinci-resolve-automations"
+      ]
+    },
+    "Queens_Venture": {
+      "title": "Queens Venture",
+      "site": "https://auraofintelligence.github.io/Queens_Venture/",
+      "repo": "https://github.com/auraofintelligence/Queens_Venture",
+      "description": "Exploratory regenerative venture architecture combining women-led stewardship, environmental regeneration and staged capital pathways.",
+      "topics": [
+        "Luke public profile, portfolio and patronage"
+      ],
+      "related": [
+        "aura-and-luke",
+        "auraofintelligence.github.io",
+        "meet-luke",
+        "right-place-right-time",
+        "knights-templar-Timothy-Hogan",
+        "500-Queens-VC-2026",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "RCC-RJC-Job-Ad-Formula": {
+      "title": "RCC / RJC Job Ad Formula",
+      "site": "https://auraofintelligence.github.io/RCC-RJC-Job-Ad-Formula/",
+      "repo": "https://github.com/auraofintelligence/RCC-RJC-Job-Ad-Formula",
+      "description": "A browser-local vacancy form that creates a portable Markdown brief for an employer's chosen AI, with separate SEEK, LinkedIn and Facebook copy fields and manual employer review.",
+      "topics": [
+        "Markdown and AI workbench suite"
+      ],
+      "related": []
+    },
+    "ready-set-co-op-cultural-intelligence-node": {
+      "title": "Ready S.E.T. Co-op Cultural Intelligence Node",
+      "site": "https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/",
+      "repo": "https://github.com/auraofintelligence/ready-set-co-op-cultural-intelligence-node",
+      "description": "A public exploration of one local cultural compute node in Dunwich, connecting community-held decisions, practical workloads, skills, infrastructure and chosen project links.",
+      "topics": [
+        "Ready SET and Minjerribah media network",
+        "Cultural and community data interfaces",
+        "Regional wealth and resilience architecture"
+      ],
+      "related": [
+        "australian-law-2012-lukes-relevance",
+        "ballow-road-sand-screen-hub",
+        "community-club-builder-sandy-sports",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "extreme-matter-atlas",
+        "Future-of-Life-2045",
+        "gajra-earth-claude-build",
+        "grain-by-grain-documentary",
+        "i-C-infinity-music-universe",
+        "infinity-engine",
+        "minjerribah-living-twin",
+        "minjerribah-screen-media-network",
+        "moreton-bay-community-wealth-and-mutuals",
+        "Oceania-healthy-de-slop-co-ops",
+        "p4a-oceania-cinema",
+        "project-atlas",
+        "quandamooka-country-events-engine",
+        "ready-set-co-op-trust-hub",
+        "sandworm-subterranean-systems",
+        "straddie-clean-energy-superpower",
+        "straddie-digital-twin-builders",
+        "straddie-makerspace-lab",
+        "straddie-tip-loop-lab",
+        "strange-but-true",
+        "luke-nathan-hayes-man-and-mind",
+        "multi-site-Minjerribah-network",
+        "spirit-animal-podcast",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "C-Hour-introduction",
+        "500-Queens-VC-2026",
+        "JRA-Product-Engine-Plan",
+        "aura-genesis-geode-atlas",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "ready-set-co-op-hyperlocal-media": {
+      "title": "Ready Set Co Op Hyperlocal Media",
+      "site": "https://auraofintelligence.github.io/ready-set-co-op-hyperlocal-media/",
+      "repo": "https://github.com/auraofintelligence/ready-set-co-op-hyperlocal-media",
+      "description": "Public proposal for a local-first mixed-media network connecting stories, skills, tools and possible work pathways on Minjerribah.",
+      "topics": [
+        "Island publication and community operations",
+        "Ready SET and Minjerribah media network"
+      ],
+      "related": [
+        "ballow-road-sand-screen-hub",
+        "community-club-builder-sandy-sports",
+        "explorer-music-video-lab",
+        "film-club-documentary-builders",
+        "grain-by-grain-documentary",
+        "minjerribah-screen-media-network",
+        "quandamooka-country-events-engine",
+        "quandamooka-film-festival",
+        "ready-set-co-op-trust-hub",
+        "shared-table-initiative",
+        "stradbroke-grants-lab",
+        "straddie-content-assets-kit",
+        "straddie-disaster-kiosks",
+        "straddie-news",
+        "straddie-night-market-lab",
+        "straddie-noticeboard-network",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "ready-set-co-op-trust-hub": {
+      "title": "Ready Set Co Op Trust Hub",
+      "site": "https://readysetco-op.com/",
+      "repo": "https://github.com/auraofintelligence/ready-set-co-op-trust-hub",
+      "description": "Public trust, co-working and asset-sharing pathway towards the proposed Ready S.E.T. Co-op on Minjerribah.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Funding, procurement and project-readiness workbenches",
+        "Island publication and community operations",
+        "Ready SET and Minjerribah media network",
+        "Regional wealth and resilience architecture"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "ballow-road-sand-screen-hub",
+        "community-club-builder-sandy-sports",
+        "explorer-music-video-lab",
+        "film-club-documentary-builders",
+        "grain-by-grain",
+        "grain-by-grain-documentary",
+        "legal-memory-workbench",
+        "mineral-moonshots",
+        "Minjerribah-Resilience",
+        "minjerribah-screen-media-network",
+        "moreton-bay-autonomous-mobility",
+        "moreton-bay-community-wealth-and-mutuals",
+        "quandamooka-country-events-engine",
+        "quandamooka-film-festival",
+        "ready-set-co-op-hyperlocal-media",
+        "Redland_Flow",
+        "Redlands_draft_ES2026-2031",
+        "shared-table-initiative",
+        "stradbroke-grants-lab",
+        "straddie-content-assets-kit",
+        "straddie-disaster-kiosks",
+        "straddie-news",
+        "straddie-night-market-lab",
+        "straddie-noticeboard-network",
+        "straddie-tenders-lab",
+        "windemere-skate-bowl-tender-workspace",
+        "ready-set-co-op-cultural-intelligence-node",
+        "multi-site-Minjerribah-network",
+        "UNGA81-Luke-Hayes",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "C-Hour-introduction",
+        "open-record-luke-nathan-hayes",
+        "straddie-noticeboard-cloudflare"
+      ]
+    },
+    "Redland_Flow": {
+      "title": "Redland Flow",
+      "site": "https://auraofintelligence.github.io/Redland_Flow/",
+      "repo": "https://github.com/auraofintelligence/Redland_Flow",
+      "description": "Interactive Minjerribah Protocol concept exploring local employment, circular value and four proposed sovereignty stacks.",
+      "topics": [
+        "Regional wealth and resilience architecture"
+      ],
+      "related": [
+        "mineral-moonshots",
+        "Minjerribah-Resilience",
+        "moreton-bay-community-wealth-and-mutuals",
+        "ready-set-co-op-trust-hub",
+        "Redlands_draft_ES2026-2031"
+      ]
+    },
+    "redlands-mayoral-campaign": {
+      "title": "Redlands Civic Lab",
+      "site": "https://auraofintelligence.github.io/redlands-mayoral-campaign/",
+      "repo": "https://github.com/auraofintelligence/redlands-mayoral-campaign",
+      "description": "Civic simulation and public project catalogue for Redlands, collaboration and licensing; not an active election campaign.",
+      "topics": [],
+      "related": []
+    },
+    "Redlands_discovers_Luke_Hayes": {
+      "title": "When Redlands Discovers Luke Hayes",
+      "site": "https://auraofintelligence.github.io/Redlands_discovers_Luke_Hayes/",
+      "repo": "https://github.com/auraofintelligence/Redlands_discovers_Luke_Hayes",
+      "description": "A Redlands thought experiment connecting i C. infinity music, P4A, HBOT, Aura Genesis, local government and the wider body of work, with fourteen illustrated pages and the original source documents.",
+      "topics": [
+        "Luke public profile, portfolio and patronage",
+        "Australian law and civic navigation"
+      ],
+      "related": [
+        "luke-nathan-hayes-man-and-mind",
+        "australian-law-2012-lukes-relevance",
+        "aura-genesis-geode-atlas",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "UNGA81-Luke-Hayes",
+        "household-bill-check"
+      ]
+    },
+    "Redlands_draft_ES2026-2031": {
+      "title": "Redlands Draft ES2026 2031",
+      "site": "https://auraofintelligence.github.io/Redlands_draft_ES2026-2031/",
+      "repo": "https://github.com/auraofintelligence/Redlands_draft_ES2026-2031",
+      "description": "Exploratory dashboard accompanying draft Redlands Coast economic-strategy thinking; not an official council publication.",
+      "topics": [
+        "Regional wealth and resilience architecture"
+      ],
+      "related": [
+        "mineral-moonshots",
+        "Minjerribah-Resilience",
+        "moreton-bay-community-wealth-and-mutuals",
+        "ready-set-co-op-trust-hub",
+        "Redland_Flow"
+      ]
+    },
+    "right-place-right-time": {
+      "title": "Right Place, Right Time",
+      "site": "https://auraofintelligence.github.io/right-place-right-time/",
+      "repo": "https://github.com/auraofintelligence/right-place-right-time",
+      "description": "Provisional tiered patronage and portfolio site for Luke Nathan Hayes, spanning local, national, regional and global work.",
+      "topics": [
+        "Luke public profile, portfolio and patronage"
+      ],
+      "related": [
+        "aura-and-luke",
+        "auraofintelligence.github.io",
+        "meet-luke",
+        "moreton-bay-autonomous-mobility",
+        "p4a-xyz-cinema",
+        "Queens_Venture",
+        "Future-of-Life-2045",
+        "luke-nathan-hayes-man-and-mind",
+        "australiansire",
+        "tiggy-bestmann",
+        "global-group-marriages",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "rough-as-guts": {
+      "title": "Rough as Guts",
+      "site": "https://auraofintelligence.github.io/rough-as-guts/",
+      "repo": "https://github.com/auraofintelligence/rough-as-guts",
+      "description": "An illustrated-guide prototype blending practical life skills, light satire and joyful responsible abundance, with men's, women's, youth and workplace editions, a source-art library and editorial tools.",
+      "topics": [
+        "Strange But True public doors"
+      ],
+      "related": []
+    },
+    "sandworm-subterranean-systems": {
+      "title": "Sandworm Subterranean Systems",
+      "site": "https://sandwormsystems.xyz/",
+      "repo": "https://github.com/auraofintelligence/sandworm-subterranean-systems",
+      "description": "Exploratory public concept for careful subterranean transport, materials, energy and resilience systems around Moreton Bay.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Circular making and local infrastructure"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "civilisation-of-sand",
+        "grain-by-grain",
+        "minjerribah-living-twin",
+        "Minjerribah-Resilience",
+        "minjerribah-screen-media-network",
+        "shared-table-initiative",
+        "straddie-clean-energy-superpower",
+        "straddie-makerspace-lab",
+        "straddie-tip-loop-lab",
+        "ready-set-co-op-cultural-intelligence-node",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "Sandy-Sports-Club": {
+      "title": "Sandy Sports Club",
+      "site": "https://sandysportsclub.com/",
+      "repo": "https://github.com/auraofintelligence/Sandy-Sports-Club",
+      "description": "Proposed three-town sports and cultural club with a public planning site and staged, not-yet-live authenticated club backend.",
+      "topics": [],
+      "related": []
+    },
+    "sbt_aura_builder": {
+      "title": "SBT Aura Builder",
+      "site": "https://auraofintelligence.github.io/sbt_aura_builder/",
+      "repo": "https://github.com/auraofintelligence/sbt_aura_builder",
+      "description": "Static browser builder for exploring useful AI and personal technology support and exporting plain Markdown notes.",
+      "topics": [
+        "Markdown and AI workbench suite"
+      ],
+      "related": [
+        "agent-md-form-navigator",
+        "film-club-documentary-builders",
+        "grey-area-commons",
+        "how-to-use-md-with-ai",
+        "legal-memory-workbench",
+        "mineral-moonshots",
+        "sbt_profile_starter",
+        "strange-but-true",
+        "strange-but-true-ai-trust-index"
+      ]
+    },
+    "sbt_profile_starter": {
+      "title": "SBT Profile Starter",
+      "site": "https://auraofintelligence.github.io/sbt_profile_starter/",
+      "repo": "https://github.com/auraofintelligence/sbt_profile_starter",
+      "description": "Eight-step browser tool for creating a portable local civic profile as plain Markdown, with answers kept in the current tab.",
+      "topics": [
+        "Markdown and AI workbench suite"
+      ],
+      "related": [
+        "agent-md-form-navigator",
+        "film-club-documentary-builders",
+        "grey-area-commons",
+        "how-to-use-md-with-ai",
+        "legal-memory-workbench",
+        "sbt_aura_builder",
+        "strange-but-true",
+        "strange-but-true-ai-trust-index"
+      ]
+    },
+    "second-island": {
+      "title": "Second Island",
+      "site": "https://auraofintelligence.github.io/second-island/",
+      "repo": "https://github.com/auraofintelligence/second-island",
+      "description": "Second build of a Minjerribah living digital twin, prioritising instruments, real data and ground truth over invented data.",
+      "topics": [
+        "Minjerribah digital-twin builds and explainers"
+      ],
+      "related": [
+        "minjerribah-living-twin",
+        "straddie-digital-twin-builders",
+        "straddie-digital-twin-explainer",
+        "straddie-twins",
+        "straddie-twin-prototype",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "shared-table-initiative": {
+      "title": "Shared Table Initiative",
+      "site": "https://auraofintelligence.github.io/shared-table-initiative/",
+      "repo": "https://github.com/auraofintelligence/shared-table-initiative",
+      "description": "Static public concept linking local food resilience, Garden Mate, community-ledger and noticeboard pathways on Minjerribah.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Circular making and local infrastructure",
+        "Island publication and community operations",
+        "Strange But True public doors"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "ballow-road-sand-screen-hub",
+        "civilisation-of-sand",
+        "community-club-builder-sandy-sports",
+        "grain-by-grain",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "sandworm-subterranean-systems",
+        "stradbroke-grants-lab",
+        "straddie-clean-energy-superpower",
+        "straddie-content-assets-kit",
+        "straddie-disaster-kiosks",
+        "straddie-makerspace-lab",
+        "straddie-news",
+        "straddie-night-market-lab",
+        "straddie-noticeboard-network",
+        "straddie-tip-loop-lab",
+        "strange-but-true",
+        "strange-but-true-travel-oracle",
+        "C-Hour-introduction",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "skills_values_competancies": {
+      "title": "Skills Values Competancies",
+      "site": null,
+      "repo": "https://github.com/auraofintelligence/skills_values_competancies",
+      "description": "Reserved project space for a possible skills, values and competencies project; no working build exists yet.",
+      "topics": [],
+      "related": []
+    },
+    "songline_interface": {
+      "title": "Songline Interface",
+      "site": "https://auraofintelligence.github.io/songline_interface/",
+      "repo": "https://github.com/auraofintelligence/songline_interface",
+      "description": "Static design proposal exploring layered place, memory and knowledge interfaces; not an authorised cultural system.",
+      "topics": [
+        "Cultural and community data interfaces"
+      ],
+      "related": [
+        "minjerribah-living-twin"
+      ]
+    },
+    "sovereign-capacity-lab": {
+      "title": "Sovereign Capacity Lab",
+      "site": "https://auraofintelligence.github.io/sovereign-capacity-lab/",
+      "repo": "https://github.com/auraofintelligence/sovereign-capacity-lab",
+      "description": "Browser research laboratory for mining, materials, power, repairable robots and locally governed infrastructure.",
+      "topics": [],
+      "related": []
+    },
+    "sovereign-music-australia": {
+      "title": "Sovereign Music Australia",
+      "site": "https://auraofintelligence.github.io/sovereign-music-australia/",
+      "repo": "https://github.com/auraofintelligence/sovereign-music-australia",
+      "description": "Sovereign Music Australia is a newly completed public project added after the August audit snapshot. Open its public page for the current project description.",
+      "topics": [],
+      "related": [
+        "i-C-infinity-music-universe",
+        "i-C-infinity",
+        "60-days-set-in-stone",
+        "infinity-engine",
+        "infinity-content-engine",
+        "explorer-music-video-lab",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "space-weather-news": {
+      "title": "Space Weather News",
+      "site": "https://auraofintelligence.github.io/space-weather-news/",
+      "repo": "https://github.com/auraofintelligence/space-weather-news",
+      "description": "Early-access concept linking space-weather awareness with Earth modelling and resilience; not an operational forecast or warning service.",
+      "topics": [
+        "Space-weather and cosmic research tools"
+      ],
+      "related": [
+        "extreme-matter-atlas",
+        "gods-eye-view",
+        "micronova-and-excursions",
+        "strange-but-true-cosmic-nexus",
+        "virtual-solar-swarm",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "spirit-animal-podcast": {
+      "title": "The Spirit Animal Podcast",
+      "site": "https://auraofintelligence.github.io/spirit-animal-podcast/",
+      "repo": "https://github.com/auraofintelligence/spirit-animal-podcast",
+      "description": "A joyful public home and browser-local production workbench where guests choose an animal and follow its values into an honest, funny or beautifully strange conversation.",
+      "topics": [
+        "Ready SET and Minjerribah media network",
+        "Two Dogs podcast and comedy tools",
+        "Strange But True public doors"
+      ],
+      "related": [
+        "minjerribah-screen-media-network",
+        "project-atlas",
+        "ready-set-co-op-cultural-intelligence-node",
+        "stradbroke-grants-lab",
+        "strange-but-true",
+        "davinci-resolve-automations",
+        "C-Hour-introduction",
+        "JRA-Product-Engine-Plan",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "SSB": {
+      "title": "SSB",
+      "site": "https://auraofintelligence.github.io/SSB/",
+      "repo": "https://github.com/auraofintelligence/SSB",
+      "description": "Interactive explorer for the proposed Sovereign Space Builder architecture across systems, robotics, ethics, security and implementation.",
+      "topics": [
+        "Capsule, habitat and resilience simulation"
+      ],
+      "related": [
+        "Minjerribah-Resilience",
+        "straddie-capsule-surge-lab",
+        "straddie-digital-twin-builders",
+        "straddie-disaster-kiosks",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "stradbroke-grants-lab": {
+      "title": "Stradbroke Grants Lab",
+      "site": "https://auraofintelligence.github.io/stradbroke-grants-lab/",
+      "repo": "https://github.com/auraofintelligence/stradbroke-grants-lab",
+      "description": "Public project-to-funding research workbench for Minjerribah projects; eligibility and readiness require confirmation.",
+      "topics": [
+        "Funding, procurement and project-readiness workbenches",
+        "Island publication and community operations"
+      ],
+      "related": [
+        "ballow-road-sand-screen-hub",
+        "community-club-builder-sandy-sports",
+        "global-founder-atlas",
+        "legal-memory-workbench",
+        "moreton-bay-autonomous-mobility",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "shared-table-initiative",
+        "straddie-content-assets-kit",
+        "straddie-disaster-kiosks",
+        "straddie-news",
+        "straddie-night-market-lab",
+        "straddie-noticeboard-network",
+        "straddie-tenders-lab",
+        "strange-but-true",
+        "windemere-skate-bowl-tender-workspace",
+        "straddie-twin-prototype",
+        "spirit-animal-podcast",
+        "C-Hour-introduction",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "straddie-capsule-surge-lab": {
+      "title": "Straddie Capsule Surge Lab",
+      "site": "https://auraofintelligence.github.io/straddie-capsule-surge-lab/",
+      "repo": "https://github.com/auraofintelligence/straddie-capsule-surge-lab",
+      "description": "Site-neutral Straddie capsule hotel, civic simulation, health-surge and island compute concept site.",
+      "topics": [
+        "Capsule, habitat and resilience simulation"
+      ],
+      "related": [
+        "Minjerribah-Resilience",
+        "SSB",
+        "straddie-digital-twin-builders",
+        "straddie-disaster-kiosks",
+        "multi-site-Minjerribah-network"
+      ]
+    },
+    "straddie-clean-energy-superpower": {
+      "title": "Straddie Clean Energy Superpower",
+      "site": "https://auraofintelligence.github.io/straddie-clean-energy-superpower/",
+      "repo": "https://github.com/auraofintelligence/straddie-clean-energy-superpower",
+      "description": "Question-led clean energy options atlas for North Stradbroke Island / Minjerribah.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Circular making and local infrastructure"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "civilisation-of-sand",
+        "grain-by-grain",
+        "sandworm-subterranean-systems",
+        "shared-table-initiative",
+        "straddie-makerspace-lab",
+        "straddie-tip-loop-lab",
+        "ready-set-co-op-cultural-intelligence-node",
+        "C-Hour-introduction",
+        "500-Queens-VC-2026",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "straddie-content-assets-kit": {
+      "title": "Straddie Content Assets Kit",
+      "site": "https://auraofintelligence.github.io/straddie-content-assets-kit/",
+      "repo": "https://github.com/auraofintelligence/straddie-content-assets-kit",
+      "description": "Browser tools for turning local media equipment notes into portable Markdown for content planning and agent handoffs.",
+      "topics": [
+        "Island publication and community operations",
+        "Ready SET and Minjerribah media network"
+      ],
+      "related": [
+        "ballow-road-sand-screen-hub",
+        "community-club-builder-sandy-sports",
+        "explorer-music-video-lab",
+        "film-club-documentary-builders",
+        "grain-by-grain-documentary",
+        "minjerribah-screen-media-network",
+        "quandamooka-country-events-engine",
+        "quandamooka-film-festival",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "shared-table-initiative",
+        "stradbroke-grants-lab",
+        "straddie-disaster-kiosks",
+        "straddie-news",
+        "straddie-night-market-lab",
+        "straddie-noticeboard-network"
+      ]
+    },
+    "straddie-digital-twin-builders": {
+      "title": "Straddie Digital Twin Builders",
+      "site": "https://auraofintelligence.github.io/straddie-digital-twin-builders/",
+      "repo": "https://github.com/auraofintelligence/straddie-digital-twin-builders",
+      "description": "Plain-English Markdown builders for preparing custom scene prompts for image, video, 3D, 4D and simulation tools.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Capsule, habitat and resilience simulation",
+        "Minjerribah digital-twin builds and explainers"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "minjerribah-living-twin",
+        "Minjerribah-Resilience",
+        "second-island",
+        "SSB",
+        "straddie-capsule-surge-lab",
+        "straddie-digital-twin-explainer",
+        "straddie-disaster-kiosks",
+        "ready-set-co-op-cultural-intelligence-node",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "straddie-digital-twin-explainer": {
+      "title": "Straddie Digital Twin Explainer",
+      "site": "https://auraofintelligence.github.io/straddie-digital-twin-explainer/",
+      "repo": "https://github.com/auraofintelligence/straddie-digital-twin-explainer",
+      "description": "Plain-English explainer showing how phone scans could support a proposed community-controlled Minjerribah digital twin.",
+      "topics": [
+        "Minjerribah digital-twin builds and explainers"
+      ],
+      "related": [
+        "minjerribah-living-twin",
+        "second-island",
+        "straddie-digital-twin-builders",
+        "C-Hour-introduction"
+      ]
+    },
+    "straddie-disaster-kiosks": {
+      "title": "Straddie Disaster Kiosks",
+      "site": "https://auraofintelligence.github.io/straddie-disaster-kiosks/",
+      "repo": "https://github.com/auraofintelligence/straddie-disaster-kiosks",
+      "description": "Public concept for everyday island screens that could support local resilience during disruptions; not an emergency warning service.",
+      "topics": [
+        "Capsule, habitat and resilience simulation",
+        "Island publication and community operations"
+      ],
+      "related": [
+        "ballow-road-sand-screen-hub",
+        "community-club-builder-sandy-sports",
+        "Minjerribah-Resilience",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "shared-table-initiative",
+        "SSB",
+        "stradbroke-grants-lab",
+        "straddie-capsule-surge-lab",
+        "straddie-content-assets-kit",
+        "straddie-digital-twin-builders",
+        "straddie-news",
+        "straddie-night-market-lab",
+        "straddie-noticeboard-network"
+      ]
+    },
+    "straddie-headline-open-mic": {
+      "title": "Straddie Headline Open Mic",
+      "site": "https://auraofintelligence.github.io/straddie-headline-open-mic/",
+      "repo": "https://github.com/auraofintelligence/straddie-headline-open-mic",
+      "description": "A daily board of funny English-language news headlines, with source links and a gentle community question about a possible Straddie comedy open mic.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Two Dogs podcast and comedy tools"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "loose-goose-comedy-engine",
+        "strange-but-true",
+        "two-dogs-podcast-backend"
+      ]
+    },
+    "straddie-makerspace-lab": {
+      "title": "Straddie Makerspace Lab",
+      "site": "https://auraofintelligence.github.io/straddie-makerspace-lab/",
+      "repo": "https://github.com/auraofintelligence/straddie-makerspace-lab",
+      "description": "Public Strange But True proposal site for a Dunwich maker-space, repair, recycling and local materials lab.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Circular making and local infrastructure"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "civilisation-of-sand",
+        "community-club-builder-sandy-sports",
+        "grain-by-grain",
+        "sandworm-subterranean-systems",
+        "shared-table-initiative",
+        "straddie-clean-energy-superpower",
+        "straddie-tip-loop-lab",
+        "ready-set-co-op-cultural-intelligence-node",
+        "multi-site-Minjerribah-network",
+        "500-Queens-VC-2026"
+      ]
+    },
+    "straddie-news": {
+      "title": "Straddie News",
+      "site": "https://auraofintelligence.github.io/straddie-news/",
+      "repo": "https://github.com/auraofintelligence/straddie-news",
+      "description": "Strategic research dashboard for a proposed mixed-media local news outlet on Minjerribah; not an operating newsroom.",
+      "topics": [
+        "Island publication and community operations",
+        "Ready SET and Minjerribah media network"
+      ],
+      "related": [
+        "ballow-road-sand-screen-hub",
+        "community-club-builder-sandy-sports",
+        "explorer-music-video-lab",
+        "film-club-documentary-builders",
+        "grain-by-grain-documentary",
+        "minjerribah-screen-media-network",
+        "quandamooka-country-events-engine",
+        "quandamooka-film-festival",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "shared-table-initiative",
+        "stradbroke-grants-lab",
+        "straddie-content-assets-kit",
+        "straddie-disaster-kiosks",
+        "straddie-night-market-lab",
+        "straddie-noticeboard-network"
+      ]
+    },
+    "straddie-night-market-lab": {
+      "title": "Straddie Night Market Lab",
+      "site": "https://auraofintelligence.github.io/straddie-night-market-lab/",
+      "repo": "https://github.com/auraofintelligence/straddie-night-market-lab",
+      "description": "Public onboarding site for Straddie market registrations, transport checks and noticeboard links.",
+      "topics": [
+        "Island publication and community operations"
+      ],
+      "related": [
+        "ballow-road-sand-screen-hub",
+        "community-club-builder-sandy-sports",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "shared-table-initiative",
+        "stradbroke-grants-lab",
+        "straddie-content-assets-kit",
+        "straddie-disaster-kiosks",
+        "straddie-news",
+        "straddie-noticeboard-network",
+        "500-Queens-VC-2026"
+      ]
+    },
+    "straddie-noticeboard-cloudflare": {
+      "title": "Straddie Noticeboard Network",
+      "site": "https://snn.readysetco-op.com/",
+      "repo": "https://github.com/auraofintelligence/straddie-noticeboard-cloudflare",
+      "description": "Community noticeboard infrastructure proposal and reviewed public-feed prototype for Minjerribah.",
+      "topics": [],
+      "related": [
+        "straddie-noticeboard-network",
+        "ready-set-co-op-trust-hub",
+        "strange-but-true"
+      ]
+    },
+    "straddie-noticeboard-network": {
+      "title": "Straddie Noticeboard Network (earlier prototype)",
+      "site": "https://auraofintelligence.github.io/straddie-noticeboard-network/",
+      "repo": "https://github.com/auraofintelligence/straddie-noticeboard-network",
+      "description": "Static prototype for a shared public noticeboard network across Minjerribah while letting each publisher keep its own identity.",
+      "topics": [
+        "Island publication and community operations"
+      ],
+      "related": [
+        "ballow-road-sand-screen-hub",
+        "community-club-builder-sandy-sports",
+        "ready-set-co-op-hyperlocal-media",
+        "ready-set-co-op-trust-hub",
+        "shared-table-initiative",
+        "stradbroke-grants-lab",
+        "straddie-content-assets-kit",
+        "straddie-disaster-kiosks",
+        "straddie-news",
+        "straddie-night-market-lab",
+        "straddie-tip-loop-lab",
+        "C-Hour-introduction",
+        "straddie-noticeboard-cloudflare"
+      ]
+    },
+    "straddie-tenders-lab": {
+      "title": "Straddie Tenders Lab",
+      "site": "https://auraofintelligence.github.io/straddie-tenders-lab/",
+      "repo": "https://github.com/auraofintelligence/straddie-tenders-lab",
+      "description": "Public research workbench for Minjerribah tenders, procurement pathways and bid readiness; not a claim of eligibility.",
+      "topics": [
+        "Funding, procurement and project-readiness workbenches"
+      ],
+      "related": [
+        "community-club-builder-sandy-sports",
+        "legal-memory-workbench",
+        "moreton-bay-autonomous-mobility",
+        "ready-set-co-op-trust-hub",
+        "stradbroke-grants-lab",
+        "windemere-skate-bowl-tender-workspace"
+      ]
+    },
+    "straddie-tip-loop-lab": {
+      "title": "Straddie Tip Loop Lab",
+      "site": "https://auraofintelligence.github.io/straddie-tip-loop-lab/",
+      "repo": "https://github.com/auraofintelligence/straddie-tip-loop-lab",
+      "description": "Straddie Tip Loop Lab static site for local reuse, repair and material sovereignty.",
+      "topics": [
+        "Circular making and local infrastructure"
+      ],
+      "related": [
+        "civilisation-of-sand",
+        "grain-by-grain",
+        "sandworm-subterranean-systems",
+        "shared-table-initiative",
+        "straddie-clean-energy-superpower",
+        "straddie-makerspace-lab",
+        "straddie-noticeboard-network",
+        "ready-set-co-op-cultural-intelligence-node",
+        "multi-site-Minjerribah-network",
+        "500-Queens-VC-2026"
+      ]
+    },
+    "straddie-twin-prototype": {
+      "title": "Straddie Twin Prototype",
+      "site": "https://auraofintelligence.github.io/straddie-twin-prototype/",
+      "repo": "https://github.com/auraofintelligence/straddie-twin-prototype",
+      "description": "A working browser interface for inspecting island satellite and panorama evidence, testing a transparent transport exercise and keeping local observations.",
+      "topics": [
+        "Minjerribah digital-twin builds and explainers",
+        "Cultural and community data interfaces"
+      ],
+      "related": [
+        "ballow-road-sand-screen-hub",
+        "dunwich-gumpi-ferry-terminal-open-data-lab",
+        "grain-by-grain",
+        "minjerribah-living-twin",
+        "quandamooka-country-events-engine",
+        "second-island",
+        "stradbroke-grants-lab",
+        "C-Hour-introduction"
+      ]
+    },
+    "straddie-twins": {
+      "title": "The Straddie Twins",
+      "site": "https://auraofintelligence.github.io/straddie-twins/",
+      "repo": "https://github.com/auraofintelligence/straddie-twins",
+      "description": "A public companion that explains the two Minjerribah digital twins part by part, separating what is real, modelled, proposed and not known.",
+      "topics": [
+        "Minjerribah digital-twin builds and explainers"
+      ],
+      "related": [
+        "minjerribah-living-twin",
+        "second-island",
+        "luke-nathan-hayes-man-and-mind",
+        "C-Hour-introduction",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "strange-but-true": {
+      "title": "Strange But True",
+      "site": "https://strangebuttrue.xyz/",
+      "repo": "https://github.com/auraofintelligence/strange-but-true",
+      "description": "Public home for Strange But True: practical tech help, AI guidance, media, grants, ideas and creative tools for Minjerribah.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Repository catalogue and public discovery system",
+        "Strange But True public doors",
+        "Two Dogs podcast and comedy tools"
+      ],
+      "related": [
+        "aura-ecosystem",
+        "aura-systems-image-atlas",
+        "auraofintelligence.github.io",
+        "australian-law-2012-lukes-relevance",
+        "australian-legal-engine",
+        "bees-and-allies",
+        "Chinese_Horoscope_2026_Luke_Hayes",
+        "civilisation-of-sand",
+        "fishing-calendar",
+        "gajra-earth-public-hub",
+        "how-to-use-md-with-ai",
+        "loose-goose-comedy-engine",
+        "moreton-bay-autonomous-mobility",
+        "sbt_aura_builder",
+        "sbt_profile_starter",
+        "shared-table-initiative",
+        "stradbroke-grants-lab",
+        "straddie-headline-open-mic",
+        "strange-but-true-ai-trust-index",
+        "strange-but-true-cosmic-nexus",
+        "strange-but-true-desire-atlas",
+        "strange-but-true-travel-oracle",
+        "two-dogs-podcast-backend",
+        "Oceania-healthy-de-slop-co-ops",
+        "ready-set-co-op-cultural-intelligence-node",
+        "luke-nathan-hayes-man-and-mind",
+        "multi-site-Minjerribah-network",
+        "spirit-animal-podcast",
+        "knights-templar-Timothy-Hogan",
+        "mutual-futures",
+        "UNGA81-Luke-Hayes",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "C-Hour-introduction",
+        "500-Queens-VC-2026",
+        "JRA-Product-Engine-Plan",
+        "open-record-luke-nathan-hayes",
+        "household-bill-check",
+        "straddie-noticeboard-cloudflare"
+      ]
+    },
+    "strange-but-true-ai-trust-index": {
+      "title": "Strange But True AI Trust Index",
+      "site": "https://auraofintelligence.github.io/strange-but-true-ai-trust-index/",
+      "repo": "https://github.com/auraofintelligence/strange-but-true-ai-trust-index",
+      "description": "Plain-English AI lab trust index for Australians in the Strange But True family.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Markdown and AI workbench suite",
+        "Strange But True public doors"
+      ],
+      "related": [
+        "agent-md-form-navigator",
+        "aura-systems-image-atlas",
+        "film-club-documentary-builders",
+        "grey-area-commons",
+        "how-to-use-md-with-ai",
+        "legal-memory-workbench",
+        "sbt_aura_builder",
+        "sbt_profile_starter",
+        "strange-but-true"
+      ]
+    },
+    "strange-but-true-cosmic-nexus": {
+      "title": "Strange But True Cosmic Nexus",
+      "site": "https://auraofintelligence.github.io/strange-but-true-cosmic-nexus/",
+      "repo": "https://github.com/auraofintelligence/strange-but-true-cosmic-nexus",
+      "description": "Developing public collaboration site for mapping mysteries, source trails, travel, film and civic systems in the Strange But True family.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Peaceful space and civic frontier programme",
+        "Space-weather and cosmic research tools",
+        "Strange But True public doors"
+      ],
+      "related": [
+        "aukus-space-gambit",
+        "aura-systems-image-atlas",
+        "extreme-matter-atlas",
+        "GAJRA_Earth-Space-AI_Summit",
+        "gods-eye-view",
+        "micronova-and-excursions",
+        "mineral-moonshots",
+        "space-weather-news",
+        "strange-but-true",
+        "strange-but-true-travel-oracle",
+        "virtual-solar-swarm",
+        "luke-nathan-hayes-man-and-mind",
+        "knights-templar-Timothy-Hogan",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "strange-but-true-desire-atlas": {
+      "title": "Strange But True Desire Atlas",
+      "site": "https://auraofintelligence.github.io/strange-but-true-desire-atlas/",
+      "repo": "https://github.com/auraofintelligence/strange-but-true-desire-atlas",
+      "description": "A global atlas of readers, gatherings, markets and lawful routes for speculative love stories.",
+      "topics": [
+        "Australian travel, opportunity and story atlases",
+        "Strange But True public doors"
+      ],
+      "related": [
+        "australian-sire-story-forge",
+        "Australian-visa-activity-atlas",
+        "Australian-world-travel",
+        "event-search-QLD",
+        "global-founder-atlas",
+        "strange-but-true",
+        "strange-but-true-travel-oracle",
+        "Future-of-Life-2045",
+        "global-group-marriages",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "strange-but-true-travel-oracle": {
+      "title": "Strange But True Travel Oracle",
+      "site": "https://auraofintelligence.github.io/strange-but-true-travel-oracle/",
+      "repo": "https://github.com/auraofintelligence/strange-but-true-travel-oracle",
+      "description": "Privacy-first working system for building personal travel-life datasets; not a public travel-advice product.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Australian travel, opportunity and story atlases",
+        "Strange But True public doors"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "australian-sire-story-forge",
+        "Australian-visa-activity-atlas",
+        "Australian-world-travel",
+        "event-search-QLD",
+        "global-founder-atlas",
+        "shared-table-initiative",
+        "strange-but-true",
+        "strange-but-true-cosmic-nexus",
+        "strange-but-true-desire-atlas",
+        "Future-of-Life-2045",
+        "aura-matrix-studio",
+        "global-group-marriages",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "the-great-unveiling": {
+      "title": "The Great Unveiling",
+      "site": "https://auraofintelligence.github.io/the-great-unveiling/",
+      "repo": "https://github.com/auraofintelligence/the-great-unveiling",
+      "description": "Multi-page Aura narrative concept presenting a vision, journey, technologies and initiatives without claiming they are funded or complete.",
+      "topics": [],
+      "related": [
+        "aura-ecosystem",
+        "Australian-world-travel",
+        "GAJRA-earth"
+      ]
+    },
+    "tiggy-bestmann": {
+      "title": "Tiggy Bestmann",
+      "site": "https://auraofintelligence.github.io/tiggy-bestmann/",
+      "repo": "https://github.com/auraofintelligence/tiggy-bestmann",
+      "description": "A ten-page fictional character site about travel, relationships, bodyboarding, art, music, Aura retreats and speculative worlds, grounded in reviewed life-history sources and clearly labelled imagined scenes.",
+      "topics": [
+        "Australian travel, opportunity and story atlases",
+        "Strange But True public doors"
+      ],
+      "related": [
+        "australiansire",
+        "australian-sire-story-forge",
+        "loose-goose-comedy-engine",
+        "luke-nathan-hayes-man-and-mind",
+        "Lukes-world-of-work-experience",
+        "right-place-right-time",
+        "i-C-infinity-music-universe",
+        "ballow-road-sand-screen-hub",
+        "global-founder-atlas",
+        "gajra-earth-claude-build",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "two-dogs-podcast-backend": {
+      "title": "Two Dogs Podcast Backend",
+      "site": "https://auraofintelligence.github.io/two-dogs-podcast-backend/",
+      "repo": "https://github.com/auraofintelligence/two-dogs-podcast-backend",
+      "description": "Public planning workbench whose browser builders create Markdown handoffs for Two Dogs Podcast episodes, guests, scenes and runsheets.",
+      "topics": [
+        "Aura Systems Image Atlas source projects",
+        "Strange But True public doors",
+        "Two Dogs podcast and comedy tools"
+      ],
+      "related": [
+        "aura-systems-image-atlas",
+        "loose-goose-comedy-engine",
+        "straddie-headline-open-mic",
+        "strange-but-true",
+        "davinci-resolve-automations",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "UNGA81-Luke-Hayes": {
+      "title": "UNGA81: A Fair Go in the Age of Intelligence",
+      "site": "https://auraofintelligence.github.io/UNGA81-Luke-Hayes/",
+      "repo": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes",
+      "description": "An independent personal contribution to UNGA81 presenting Joyful Responsible Abundance through source-preserved reading chapters, practical capability, mutual livelihoods, personal and civic intelligence and GAJRA Earth.",
+      "topics": [
+        "Regional wealth and resilience architecture",
+        "Aura core ecosystem and pathway",
+        "Australian law and civic navigation",
+        "GAJRA Earth builds"
+      ],
+      "related": [
+        "strange-but-true",
+        "mutual-futures",
+        "ready-set-co-op-trust-hub",
+        "aura-geode",
+        "Oceania-healthy-de-slop-co-ops",
+        "australian-law-2012-lukes-relevance",
+        "australian-legal-engine",
+        "aura-of-intelligence-pathways",
+        "aura-genesis",
+        "gajra-earth-public-hub",
+        "Anglican-Diocese-82-Claytons-Amity",
+        "JRA-Product-Engine-Plan",
+        "Redlands_discovers_Luke_Hayes",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "vfg-plan-access-lab": {
+      "title": "VFG Plan Access Lab",
+      "site": "https://auraofintelligence.github.io/vfg-plan-access-lab/",
+      "repo": "https://github.com/auraofintelligence/vfg-plan-access-lab",
+      "description": "A remote-first public demo for collecting provenance around Australian skate park plans, preparing access requests and keeping construction drawings outside the site.",
+      "topics": [
+        "Funding, procurement and project-readiness workbenches",
+        "Australian law and civic navigation"
+      ],
+      "related": [
+        "australian-law-2012-lukes-relevance",
+        "australian-legal-engine",
+        "legal-memory-workbench",
+        "windemere-skate-bowl-tender-workspace"
+      ]
+    },
+    "virtual-solar-swarm": {
+      "title": "Virtual Solar Swarm",
+      "site": "https://auraofintelligence.github.io/virtual-solar-swarm/",
+      "repo": "https://github.com/auraofintelligence/virtual-solar-swarm",
+      "description": "Interactive mission-design studio for a solar-system satellite swarm using catalogued bodies, real orbits and configurable sensors.",
+      "topics": [
+        "Space-weather and cosmic research tools"
+      ],
+      "related": [
+        "extreme-matter-atlas",
+        "gods-eye-view",
+        "micronova-and-excursions",
+        "space-weather-news",
+        "strange-but-true-cosmic-nexus",
+        "Future-of-Life-2045",
+        "luke-nathan-hayes-man-and-mind",
+        "aura-matrix-studio",
+        "knights-templar-Timothy-Hogan",
+        "500-Queens-VC-2026",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "wildlife-rescue-minjerribah": {
+      "title": "Wildlife Rescue Minjerribah",
+      "site": "https://wildlife-rescue-minjerribah.auraofintelligence.workers.dev/",
+      "repo": "https://github.com/auraofintelligence/wildlife-rescue-minjerribah",
+      "description": "Offline-first smartphone prototype for wildlife reporting and volunteer response on Minjerribah; not approved operational advice.",
+      "topics": [
+        "Minjerribah wildlife and resilience data pathway"
+      ],
+      "related": [
+        "bees-and-allies",
+        "minjerribah-living-twin",
+        "Minjerribah-Resilience",
+        "quandamooka-country-events-engine",
+        "open-record-luke-nathan-hayes"
+      ]
+    },
+    "windemere-skate-bowl-tender-workspace": {
+      "title": "Windemere Skate Bowl Tender Workspace",
+      "site": "https://auraofintelligence.github.io/windemere-skate-bowl-tender-workspace/",
+      "repo": "https://github.com/auraofintelligence/windemere-skate-bowl-tender-workspace",
+      "description": "Exploratory workspace for Redland City Council Tender PDG-20842-1; not official council material, a final bid or engineering advice.",
+      "topics": [
+        "Funding, procurement and project-readiness workbenches"
+      ],
+      "related": [
+        "ballow-road-sand-screen-hub",
+        "community-club-builder-sandy-sports",
+        "legal-memory-workbench",
+        "moreton-bay-autonomous-mobility",
+        "ready-set-co-op-trust-hub",
+        "stradbroke-grants-lab",
+        "straddie-tenders-lab",
+        "vfg-plan-access-lab"
+      ]
+    },
+    "world-travel-patterns": {
+      "title": "World Travel Patterns",
+      "site": "https://auraofintelligence.github.io/world-travel-patterns/",
+      "repo": "https://github.com/auraofintelligence/world-travel-patterns",
+      "description": "A Luke and Claude travel guide applying thirteen repeatable checks to places an Australian passport holder might visit, covering entry, local law, culture, permit zones, seasons, advisories and consular reach.",
+      "topics": [
+        "Australian travel, opportunity and story atlases"
+      ],
+      "related": []
+    },
+    "meet-me-on-straddie": {
+      "title": "Meet Me on Straddie",
+      "description": "University chapters, gatherings and island experiences on Minjerribah, North Stradbroke Island.",
+      "topics": [],
+      "related": [
+        "strange-but-true",
+        "Sandy-Sports-Club"
+      ],
+      "repo": null,
+      "site": "https://meetmeonstraddie.strangebuttrue.xyz/"
+    },
+    "missing-middle-financing": {
+      "title": "Missing Middle Financing",
+      "description": "Community-owned capability and financing.",
+      "topics": [],
+      "related": [
+        "installing-the-missing-middle"
+      ],
+      "repo": null,
+      "site": "https://missing-middle-financing.auraofintelligence.workers.dev/"
+    },
+    "gamify-democracy": {
+      "title": "Gamify Democracy",
+      "description": "Explore participation in democratic life.",
+      "topics": [],
+      "related": [],
+      "repo": null,
+      "site": "https://gamifydemocracy.com/"
+    }
+  }
+}

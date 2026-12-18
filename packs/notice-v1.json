@@ -1,0 +1,181 @@
+{
+  "key": "notice",
+  "version": 1,
+  "collection": "Noticeboard illustrations",
+  "project": "straddie-noticeboard-cloudflare",
+  "source": "straddie-noticeboard-cloudflare",
+  "commit": "cc1085538f4de523bfdc83ce663679e250376f7e",
+  "webroot": "public/",
+  "evidence": "README.md",
+  "credit": "Based on straddie-noticeboard-network by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/straddie-noticeboard-network\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Navigation",
+    "Event cards"
+  ],
+  "tags": [
+    "island",
+    "community",
+    "Straddie"
+  ],
+  "style": "Keep dark ink outlines, mint and apricot highlights and clear silhouettes at 48 pixels.",
+  "items": [
+    {
+      "key": "community-notices",
+      "title": "Community notices",
+      "kind": "sheet",
+      "sourcePath": "public/assets/icons/noticeboard-sheet.webp",
+      "sha256": "3fcc2d05ce2daa80c3d3ab0f6c38661e0bacedad369d5cd38a7885d7fd371bf7",
+      "tags": [],
+      "grid": [
+        4,
+        3
+      ],
+      "cells": [
+        {
+          "key": "pinned-notice",
+          "title": "Pinned notice",
+          "tags": [
+            "notice"
+          ]
+        },
+        {
+          "key": "review-clipboard",
+          "title": "Review clipboard",
+          "tags": [
+            "review"
+          ]
+        },
+        {
+          "key": "mobile-phone",
+          "title": "Mobile phone",
+          "tags": [
+            "phone"
+          ]
+        },
+        {
+          "key": "tv-display",
+          "title": "TV display",
+          "tags": [
+            "television"
+          ]
+        },
+        {
+          "key": "street-kiosk",
+          "title": "Street kiosk",
+          "tags": [
+            "kiosk"
+          ]
+        },
+        {
+          "key": "backup-battery",
+          "title": "Backup battery",
+          "tags": [
+            "battery"
+          ]
+        },
+        {
+          "key": "video-recorder",
+          "title": "Video recorder",
+          "tags": [
+            "camera"
+          ]
+        },
+        {
+          "key": "island-map",
+          "title": "Island map",
+          "tags": [
+            "map"
+          ]
+        },
+        {
+          "key": "local-shop",
+          "title": "Local shop",
+          "tags": [
+            "venue"
+          ]
+        },
+        {
+          "key": "grants-ledger",
+          "title": "Grants ledger",
+          "tags": [
+            "grants"
+          ]
+        },
+        {
+          "key": "island-ferry",
+          "title": "Island ferry",
+          "tags": [
+            "ferry"
+          ]
+        },
+        {
+          "key": "radio-mast",
+          "title": "Radio mast",
+          "tags": [
+            "signal"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "beach-cricket",
+      "title": "Beach cricket",
+      "kind": "sprite",
+      "sourcePath": "public/assets/icons/cricket.webp",
+      "sha256": "302cfc1b44684c831b53ff8bfe7de4bffd6f6106ab273250b002ad02cb2f8a43",
+      "tags": [
+        "cricket"
+      ]
+    },
+    {
+      "key": "fishing-rod",
+      "title": "Fishing rod",
+      "kind": "sprite",
+      "sourcePath": "public/assets/icons/fishing.webp",
+      "sha256": "b633baff4ecd55c09ee177eecaab61590c9e6c5333a6ec13021466720c3baf1f",
+      "tags": [
+        "fishing"
+      ]
+    },
+    {
+      "key": "acoustic-guitar",
+      "title": "Acoustic guitar",
+      "kind": "sprite",
+      "sourcePath": "public/assets/icons/guitar.webp",
+      "sha256": "a2f0cb39a22257e0593fe92b2bcf15a125542445f4416d1571fb3199f49a5576",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "key": "lawn-bowls",
+      "title": "Lawn bowls",
+      "kind": "sprite",
+      "sourcePath": "public/assets/icons/lawn-bowls.webp",
+      "sha256": "809d1fd0c8381edbfd046e1449632e40a75cfb12e80a634dcba84ae657e590af",
+      "tags": [
+        "lawn-bowls"
+      ]
+    },
+    {
+      "key": "rugby-league",
+      "title": "Rugby league",
+      "kind": "sprite",
+      "sourcePath": "public/assets/icons/league.webp",
+      "sha256": "5c9ebcb481669fb0d5ce7a63f8cf0b897f4eadca86af24fa4af7f9a34f661adf",
+      "tags": [
+        "league"
+      ]
+    },
+    {
+      "key": "surf-club",
+      "title": "Surf club",
+      "kind": "sprite",
+      "sourcePath": "public/assets/icons/surf-club.webp",
+      "sha256": "10c9eae23ffc4bc57fbf3bb605d2feb77d711b07fb99fa48c8587ca21373d09f",
+      "tags": [
+        "surf-club"
+      ]
+    }
+  ]
+}

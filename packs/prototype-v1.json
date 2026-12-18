@@ -1,0 +1,2838 @@
+{
+  "key": "prototype",
+  "version": 1,
+  "collection": "Aura prototype icons",
+  "project": "aura-horn-torus",
+  "source": "aura-horn-torus",
+  "commit": "0cdc6278cb9688ed15b98592feaa0d2cb47322bb",
+  "webroot": "",
+  "evidence": "assets/icons.js",
+  "credit": "Based on aura-horn-torus by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/aura-horn-torus\nUsed under the Aura of Intelligence Public Source Licence.",
+  "uses": [
+    "Prototype",
+    "Reference"
+  ],
+  "tags": [
+    "MockPlus",
+    "interface",
+    "icon"
+  ],
+  "style": "Original screen cutouts. Review small sizes, baked-in backgrounds and prototype markers before use. Prompts describe possible redraws.",
+  "items": [
+    {
+      "key": "birthday-reminder-tile-ic224",
+      "title": "Birthday Reminder Tile · IC224",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic224.webp",
+      "sha256": "9bedead0b19452b07be306b959a1fd12d2d39f647957bd7eccba55b90fd73439",
+      "tags": [
+        "action",
+        "ic224"
+      ],
+      "alt": "A blue rounded square tile with a white outline alarm clock at the top, the words Birthday Reminder in white beneath it, and a row of red, yellow and orange balloons along the bottom edge, glossy and softly shaded.",
+      "redraw": "An alarm clock with two bells drawn in outline in the upper half of a rounded square tile, a row of balloons crowding the lower edge, and the words Birthday Reminder set between them, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Timelines"
+      ]
+    },
+    {
+      "key": "climb-the-books-ic183",
+      "title": "Climb The Books · IC183",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic183.webp",
+      "sha256": "02b1a52dda3075b4844858c65c4fed24a88a162354d9426b250046c912a3e064",
+      "tags": [
+        "action",
+        "ic183"
+      ],
+      "alt": "An orange stick figure climbs a staircase built from stacked light blue books towards a flag at the top, with a four point sparkle beside it, drawn in flat vector with thick blue outlines.",
+      "redraw": "A simple figure climbing a rising staircase made of stacked books towards a flag planted at the top, with a small four point sparkle in the upper area, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web"
+      ]
+    },
+    {
+      "key": "edit-diagram-ic199",
+      "title": "Edit Diagram · IC199",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic199.webp",
+      "sha256": "a60f1a90119badb757366588bafa5db7d723d7cb3a5a0d2c008e1912b29d1a94",
+      "tags": [
+        "action",
+        "ic199"
+      ],
+      "alt": "A white document showing three linked boxes joined by short lines, with a blue and orange pencil crossing its lower right corner, all set inside a flat teal circle.",
+      "redraw": "A page showing three boxes joined by connector lines, with a pencil crossing its lower right corner, set inside a filled circle, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Social Import - Import A Different Dataset"
+      ]
+    },
+    {
+      "key": "event-coordination-ic369",
+      "title": "Event Coordination · IC369",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic369.webp",
+      "sha256": "9e2c49eab3db109dfd9074f89c65861394460b75585ce71524b8384b9487a312",
+      "tags": [
+        "action",
+        "ic369"
+      ],
+      "alt": "A blue hand drawn sketch group with a lightbulb under the word CREATION, a checklist clipboard and a pen under the word SCHEDULING, a speech bubble reading COORDINATING, and the cropped word EMENT across the bottom.",
+      "redraw": "A lightbulb, a checklist clipboard with a pen and a small speech bubble grouped together as an event coordination sketch, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "The Aura Affinity - Marketplace - Aura Event Management"
+      ]
+    },
+    {
+      "key": "folder-upload-ic198",
+      "title": "Folder Upload · IC198",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic198.webp",
+      "sha256": "2377a1a839caf07c02c0f96af5236a74400102e9cc5e620e3acb2abd9bb66ce2",
+      "tags": [
+        "action",
+        "ic198"
+      ],
+      "alt": "A dark grey folder with a round badge cut into its lower right corner holding a thick upward arrow, drawn as one flat solid silhouette with no outline.",
+      "redraw": "A folder with a circular badge in its lower right corner containing a thick upward arrow, one solid silhouette, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Social Import - Import A Different Dataset"
+      ]
+    },
+    {
+      "key": "gesture-control-ic103",
+      "title": "Gesture Control · IC103",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic103.webp",
+      "sha256": "c6a3670dbab09f0f481ed9c75aa767c78cdadcd225d530c8a31e05104b9cb039",
+      "tags": [
+        "action",
+        "ic103"
+      ],
+      "alt": "A glossy black sphere button with a white open hand at its centre and three white curved motion arcs on each side, suggesting a wave gesture.",
+      "redraw": "An open hand with three curved motion arcs on each side, white on a glossy dark round button, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms"
+      ]
+    },
+    {
+      "key": "gesture-control-ic122",
+      "title": "Gesture Control · IC122",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic122.webp",
+      "sha256": "69474a88f996b3f0fea1a46366d0f5b41bb7b85947d61af89ea2a1305b9b139c",
+      "tags": [
+        "action",
+        "ic122"
+      ],
+      "alt": "A glossy black sphere button with a white open hand at its centre and three white curved motion arcs on each side; the same button as ic103 cut from another screen.",
+      "redraw": "An open hand with three curved motion arcs on each side, white on a glossy dark round button, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Hand Tracking"
+      ]
+    },
+    {
+      "key": "go-button-ic052",
+      "title": "Go Button · IC052",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic052.webp",
+      "sha256": "32131119c6953f7c274c93b7dcb0b1c9e6782030392f0d4225359abef9155a51",
+      "tags": [
+        "action",
+        "ic052"
+      ],
+      "alt": "A round glossy button with a bright green face, a bevelled silver ring around the outside and the word Go! in bold white letters across the centre, drawn in the shiny web button style of the 2000s.",
+      "redraw": "A round glossy green button with a bevelled metallic ring and the word Go in bold white letters across the centre, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Avatar - Body to Aura Ratios - Height with Arms Up",
+        "Avatar - Body to Aura Ratios - Shoulder Height"
+      ]
+    },
+    {
+      "key": "go-button-ic297",
+      "title": "Go Button · IC297",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic297.webp",
+      "sha256": "dfb206753e0341a091400f6ecee6241c87f6ea37b2edbb59e7fb64c041cb8611",
+      "tags": [
+        "action",
+        "ic297"
+      ],
+      "alt": "A round glossy green button with a highlight across the top, a brushed chrome grey rim and the word Go! in white with a drop shadow.",
+      "redraw": "A round glossy green push button with a chrome grey rim and the word Go! in white, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Avatar - Body to Aura Ratios - Eyes and Distance"
+      ]
+    },
+    {
+      "key": "marketing-security-ic375",
+      "title": "Marketing Security · IC375",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic375.webp",
+      "sha256": "2016b135d26edc424bdb94c63fe206745a3adbe87496106e444bbd502350a928",
+      "tags": [
+        "action",
+        "ic375"
+      ],
+      "alt": "Two blue sketch elements side by side: a megaphone under the word MARKETING, and a broad shouldered guard figure with SECURITY lettered beneath.",
+      "redraw": "A megaphone beside a broad shouldered guard figure, two elements side by side, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "The Aura Affinity - Marketplace - Aura Event Management"
+      ]
+    },
+    {
+      "key": "pencil-edit-ic048",
+      "title": "Pencil Edit · IC048",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic048.webp",
+      "sha256": "03e49494550e7ab692ef313474b462e18b33f160dbf7e191d70de8d7cab28baa",
+      "tags": [
+        "action",
+        "ic048"
+      ],
+      "alt": "A pencil or crayon drawn on the diagonal with the tip at the lower left, in thin grey outline only with no fill, carrying a small oval mark on the barrel.",
+      "redraw": "A pencil drawn on the diagonal with its sharpened tip at the lower left, thin outline only with no fill, a small oval mark on the barrel, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Timelines - Schedules"
+      ]
+    },
+    {
+      "key": "plus-ic234",
+      "title": "Plus · IC234",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic234.webp",
+      "sha256": "07d03dc09e4aac23aae891fa7b131167042fa87ffcd92faa8efafb6c368290c9",
+      "tags": [
+        "action",
+        "ic234"
+      ],
+      "alt": "A plain plus sign made of two thin grey strokes of equal length crossing at the centre, with nothing else in the frame.",
+      "redraw": "A plus sign made of two thin strokes of equal length crossing at the centre, nothing else in the frame, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Timelines - Schedules"
+      ]
+    },
+    {
+      "key": "quick-start-ic004",
+      "title": "Quick Start · IC004",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic004.webp",
+      "sha256": "f2bcc289922b3dd203d3a1f36c1eb9b28a785517a31e852f804183f0d492e8ce",
+      "tags": [
+        "action",
+        "ic004"
+      ],
+      "alt": "A small tile showing a lime green card with a thin dark outlined clock face on it, tucked into a blue tray band lettered QUICK START in white capitals, drawn as a flat pictogram with light shading.",
+      "redraw": "A green card carrying a simple outlined clock face, tucked into a blue tray band lettered QUICK START in white capitals, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences",
+        "Avatar",
+        "Avatar - Body to Aura Ratios",
+        "Avatar - Body to Aura Ratios - Avatar Questionnaire"
+      ]
+    },
+    {
+      "key": "quick-start-ic026",
+      "title": "Quick Start · IC026",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic026.webp",
+      "sha256": "8a8a280ca8b6f745fe7242b540212cb0cff93100394c67c16d8542a9fec09907",
+      "tags": [
+        "action",
+        "ic026"
+      ],
+      "alt": "The same quick start tile as ic004 at a slightly smaller size: a lime green card with a thin outlined clock face, sitting in a blue tray band lettered QUICK START in white capitals.",
+      "redraw": "A green card carrying a simple outlined clock face, tucked into a blue tray band lettered QUICK START in white capitals, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras",
+        "Chakras - Crown",
+        "The Aura Affinity"
+      ]
+    },
+    {
+      "key": "quick-start-clock-ic222",
+      "title": "Quick Start Clock · IC222",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic222.webp",
+      "sha256": "19649b25c9baf582472c0b2f4be490b06f6608a39e8359ba2ecc01b892174330",
+      "tags": [
+        "action",
+        "ic222"
+      ],
+      "alt": "A small tile with a green square carrying a dark green outline clock face, overlapped along the bottom by a dark blue banner reading QUICK START with a short pink ribbon tail, in a slightly glossy older desktop style.",
+      "redraw": "A clock face drawn in outline on a filled square, with a banner across the lower third carrying the words QUICK START and a short ribbon tail at one end, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Timelines"
+      ]
+    },
+    {
+      "key": "radio-controller-ic170",
+      "title": "Radio Controller · IC170",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic170.webp",
+      "sha256": "7b2477ec73e38f9586607754e5e08174b32eb369336a8416bd9849230f0e4c66",
+      "tags": [
+        "action",
+        "ic170"
+      ],
+      "alt": "A dark navy handheld radio control transmitter with two orange thumbsticks, a small dark screen panel and a thin aerial rising from the top, drawn as flat vector shapes.",
+      "redraw": "A handheld radio control transmitter with two thumbsticks, a small screen panel and a thin aerial rising from the top edge, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Network Devices - Service Drones"
+      ]
+    },
+    {
+      "key": "tap-a-node-ic173",
+      "title": "Tap A Node · IC173",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic173.webp",
+      "sha256": "77d6e2b9e98d91b7b1815570c1169acaedbce68fc1a01c285c97e4c83c29bcc4",
+      "tags": [
+        "action",
+        "ic173"
+      ],
+      "alt": "A teal pointing hand reaches up to touch a round blue node, with thin blue lines, small orange dots and a pale triangle spreading out to the left, drawn as flat vector shapes.",
+      "redraw": "A pointing hand touching a round node, with thin connector lines and small dots spreading out from the node across the frame, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Network Devices - Service Drones"
+      ]
+    },
+    {
+      "key": "tape-measure-ic160",
+      "title": "Tape Measure · IC160",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic160.webp",
+      "sha256": "bbd3a729d9a840196696099055235fb6d894401268be81ae1bb08e3e8de59846",
+      "tags": [
+        "action",
+        "ic160"
+      ],
+      "alt": "A retractable tape measure sits at an angle with its numbered tape pulled out and curling to the left, drawn as bold black line art with white fill.",
+      "redraw": "A retractable tape measure tilted on the diagonal with its marked tape pulled out and curling round to one side, bold line work, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Measuring Tool"
+      ]
+    },
+    {
+      "key": "target-flag-ic371",
+      "title": "Target Flag · IC371",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic371.webp",
+      "sha256": "6f3240306493ca412fcc503647d039ceb5c59c4d6f83f89e6b7385e38e33e87e",
+      "tags": [
+        "action",
+        "ic371"
+      ],
+      "alt": "A blue sketchy figure with an arm stretched out towards a flag on a tall pole, with TARGET hand lettered above.",
+      "redraw": "A person reaching out towards a flag on a tall pole, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "The Aura Affinity - Marketplace - Aura Event Management"
+      ]
+    },
+    {
+      "key": "zoom-in-ic072",
+      "title": "Zoom In · IC072",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic072.webp",
+      "sha256": "f7e88ed2bd3d3632a351302ff7bdc8deaf7dc48fc9874cde2bf1046951ae9eaa",
+      "tags": [
+        "action",
+        "ic072"
+      ],
+      "alt": "A grey magnifying glass with a thick round rim, a plus sign inside the lens and a short handle at the lower right, with a small pink corner tag left over from the cut-out.",
+      "redraw": "A magnifying glass with a thick round rim, a plus sign inside the lens and a short handle at the lower right, flat single colour, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "QuickStart Aura - SiteMap"
+      ]
+    },
+    {
+      "key": "zoom-out-ic071",
+      "title": "Zoom Out · IC071",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic071.webp",
+      "sha256": "bdfbb3758ef5e3ff3ac6b967d46271778bc72abeb6628be3281f7356741b2289",
+      "tags": [
+        "action",
+        "ic071"
+      ],
+      "alt": "A grey magnifying glass with a thick round rim, a horizontal minus bar inside the lens and a short handle at the lower right, with a small pink corner tag left over from the cut-out.",
+      "redraw": "A magnifying glass with a thick round rim, a minus bar inside the lens and a short handle at the lower right, flat single colour, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "QuickStart Aura - SiteMap"
+      ]
+    },
+    {
+      "key": "aura-bands-figure-ic298",
+      "title": "Aura Bands Figure · IC298",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic298.webp",
+      "sha256": "f40ecd8022d5cd6373ffdd48248934de08e8883afa14c5906dbd0b2a94fe8969",
+      "tags": [
+        "chakra",
+        "ic298"
+      ],
+      "alt": "A pale standing human figure on a soft blue square, with seven curved bands in red, orange, yellow, green, blue and violet arcing around the body at chakra heights, over a faint flower of life pattern, soft airbrushed style.",
+      "redraw": "A standing human figure with seven coloured arcs curving around the body at chakra heights, over a faint geometric flower pattern, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Avatar - Body to Aura Ratios - Height with Arms Up"
+      ]
+    },
+    {
+      "key": "aura-body-field-ic049",
+      "title": "Aura Body Field · IC049",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic049.webp",
+      "sha256": "0207d3f884d4f6f287773b6ddc4f0ecb2981219820e7f1ad7d7fa8b35236443a",
+      "tags": [
+        "chakra",
+        "ic049"
+      ],
+      "alt": "A pale standing human figure seen front on with red, orange, yellow, green, blue and violet arcs sweeping across the body at the chakra heights, set on a bright blue glow with faint lotus petal shapes behind, drawn in a soft airbrushed style.",
+      "redraw": "A standing human figure seen front on, with seven coloured arcs of light sweeping across the body at the chakra points and a soft radiant glow with faint lotus petals behind, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Avatar - Body to Aura Ratios - Avatar Questionnaire"
+      ]
+    },
+    {
+      "key": "chakra-body-ic027",
+      "title": "Chakra Body · IC027",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic027.webp",
+      "sha256": "258e8ea6cf3944d3498e52c8ae0340f5dbb9c85f7eb6051564326d388f7a6ace",
+      "tags": [
+        "chakra",
+        "ic027"
+      ],
+      "alt": "A pale standing human figure seen from the front with seven curved bands crossing the body from head to feet in red, orange, yellow, green, light blue, dark blue and violet, set on a light blue square with a faint geometric lotus pattern behind.",
+      "redraw": "A standing human figure seen from the front with seven curved coloured bands crossing the body from head to feet in red, orange, yellow, green, light blue, dark blue and violet, on a soft blue square background with a faint lotus geometry behind, centred, square frame, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Avatar - Body to Aura Ratios",
+        "Avatar - Body to Aura Ratios - Eyes and Distance",
+        "Avatar - Body to Aura Ratios - Shoulder Height"
+      ]
+    },
+    {
+      "key": "chakra-figure-plain-ic073",
+      "title": "Chakra Figure Plain · IC073",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic073.webp",
+      "sha256": "2cae4c520ae0d56b5f4fb603f34dd47e801016f92049d7baa605fc800ce04e47",
+      "tags": [
+        "chakra",
+        "ic073"
+      ],
+      "alt": "The seated meditator with arms raised again, graded from red at the base to violet at the crown, this time with no sunburst behind it and soft blurred edges.",
+      "redraw": "A stylised person seated cross legged with arms raised overhead, the body graded from red at the base to violet at the crown, nothing behind it, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "QuickStart Aura - SiteMap"
+      ]
+    },
+    {
+      "key": "chakra-meditation-figure-ic333",
+      "title": "Chakra Meditation Figure · IC333",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic333.webp",
+      "sha256": "2df8ba0453ccc1a7971b77d249f35c2346c1f3d4a1167c80cd1bbbadf0ab7163",
+      "tags": [
+        "chakra",
+        "ic333"
+      ],
+      "alt": "A seated figure in lotus pose with arms raised and palms together above the head, the body filled with a red to violet rainbow gradient, seven round chakra dots down the centre line and a gold sunburst behind.",
+      "redraw": "A seated figure in lotus pose with arms raised and palms together overhead, a rainbow gradient body, seven chakra dots down the centre line and a sunburst behind, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "GAJRA.Earth - Kickstarter"
+      ]
+    },
+    {
+      "key": "chakra-meditator-ic062",
+      "title": "Chakra Meditator · IC062",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic062.webp",
+      "sha256": "638a393e0172357630b167bf8302dfe7b7c1bd7cfec79cac979ced3866946a6c",
+      "tags": [
+        "chakra",
+        "ic062"
+      ],
+      "alt": "A stylised person seated cross legged with arms raised overhead, the body graded through the seven chakra colours from red at the base to violet at the crown, with a gold sunburst and a gold ledge behind.",
+      "redraw": "A stylised person seated cross legged with arms raised overhead, the body graded through the seven chakra colours from red at the base to violet at the crown, a radiating sunburst behind, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "QuickStart Aura"
+      ]
+    },
+    {
+      "key": "crown-chakra-badge-ic271",
+      "title": "Crown Chakra Badge · IC271",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic271.webp",
+      "sha256": "4db5ca495518c824af421805e52dd242b34b5405109c5b9ebd9aebaea32d8c51",
+      "tags": [
+        "chakra",
+        "ic271"
+      ],
+      "alt": "A small black and white circular mandala with dense rings of pointed petals around a clear centre holding a bold Om symbol, heavily pixelated from being scaled up, with a small pink curved arrow marker left in the bottom right corner.",
+      "redraw": "A circular mandala built from dense concentric rings of pointed petals around a clear centre that holds a bold Om symbol, black line work on white, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras"
+      ]
+    },
+    {
+      "key": "crown-chakra-mandala-ic279",
+      "title": "Crown Chakra Mandala · IC279",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic279.webp",
+      "sha256": "54d37f7531f0fb0cd5af588f640805ba4ad81c9ed0cdd1e951e4802a02a15b2b",
+      "tags": [
+        "chakra",
+        "ic279"
+      ],
+      "alt": "A clean black outline mandala on white: concentric rings of pointed petals growing finer toward the rim, with a plain central disc holding a large Om symbol and a small crescent and dot above it, matching the crown chakra.",
+      "redraw": "A circular mandala drawn in black outline on white, built from concentric rings of pointed petals that grow finer toward the rim, with a plain central disc holding a large Om symbol topped by a crescent and dot, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras - Crown"
+      ]
+    },
+    {
+      "key": "heart-chakra-ic275",
+      "title": "Heart Chakra · IC275",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic275.webp",
+      "sha256": "9dceb132c527bca386d9e94b76c568a7ab3e622f3be90a825c89c5906180ebe9",
+      "tags": [
+        "chakra",
+        "ic275"
+      ],
+      "alt": "A square tile with a mottled dark green border and a bright green round flower of many petals filling the middle, the centre showing a faint six pointed star of two crossed triangles, matching the heart chakra, with a small pink curved arrow marker left in the bottom right corner.",
+      "redraw": "A square tile with a mottled dark green border holding a bright green round flower of many petals, its centre showing a six pointed star made of two crossed triangles, centred, square framing, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras"
+      ]
+    },
+    {
+      "key": "heart-chakra-meditator-ic066",
+      "title": "Heart Chakra Meditator · IC066",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic066.webp",
+      "sha256": "5adee4fcfa722f226c5e132b46ffbcf589cddfa5fe4dee5e62a62f0d3d7e2f7e",
+      "tags": [
+        "chakra",
+        "ic066"
+      ],
+      "alt": "A stylised meditator seated cross legged with arms raised, the body graded through the chakra colours over a gold sunburst, with a pink and pale blue double heart outline holding a small gold mandala floating above the head.",
+      "redraw": "A stylised meditator seated cross legged with arms raised, the body graded through the chakra colours with a sunburst behind, and a double heart outline holding a small round mandala floating above the head, centred in a tall frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "QuickStart Aura - Quick Navigation"
+      ]
+    },
+    {
+      "key": "heart-chakra-panel-ic291",
+      "title": "Heart Chakra Panel · IC291",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic291.webp",
+      "sha256": "3485e1adafa75259727a34416e9fdcfccb11fb659f3401f48d1fc319e82bd8e8",
+      "tags": [
+        "chakra",
+        "ic291"
+      ],
+      "alt": "A green chakra yantra with twelve petals and an interlocking six pointed star holding a Sanskrit seed syllable, set on a bright green panel with small Timer and Time clock buttons in the lower corners.",
+      "redraw": "A green circular chakra yantra with twelve petals and two interlocking triangles forming a six pointed star at its centre, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras - Green"
+      ]
+    },
+    {
+      "key": "magenta-chakra-disc-ic272",
+      "title": "Magenta Chakra Disc · IC272",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic272.webp",
+      "sha256": "7b82b50e4787b4f444a08a897b8ad7050b5b6b6da5a096813f9b3ea62a694979",
+      "tags": [
+        "chakra",
+        "ic272"
+      ],
+      "alt": "A flat magenta circle carrying a white lacework flower of many fine petals with a solid magenta disc in the middle and a long shadow falling to the lower right; no seed letter is visible so I cannot say which chakra it stands for, with a small pink curved arrow marker left in the bottom right corner.",
+      "redraw": "A round magenta tile carrying a white lacework flower of many fine petals with a solid magenta disc at its centre and a long flat shadow falling to the lower right, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras"
+      ]
+    },
+    {
+      "key": "root-chakra-ic278",
+      "title": "Root Chakra · IC278",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic278.webp",
+      "sha256": "4ca0ab864fbcef59ccabbfc68ef605575d1c2dab3d85e8a2253b9c8932fdd22f",
+      "tags": [
+        "chakra",
+        "ic278"
+      ],
+      "alt": "A square tile with a dark red patterned border and a bright red sparkling ground, holding a four petalled flower around a downward pointing triangle at the centre, matching the root chakra, with a small pink curved arrow marker left in the bottom right corner.",
+      "redraw": "A square tile with a dark patterned border and a bright red ground, holding a four petalled flower around a downward pointing triangle at its centre, centred, square framing, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras"
+      ]
+    },
+    {
+      "key": "root-chakra-panel-ic294",
+      "title": "Root Chakra Panel · IC294",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic294.webp",
+      "sha256": "5d1f22318f38f83a4602aa8a5e8c00f714c9d76642c711f0be827eb6dc2d3d27",
+      "tags": [
+        "chakra",
+        "ic294"
+      ],
+      "alt": "A red four petal chakra yantra with a downward pointing triangle and a Sanskrit seed syllable, drawn in fine ornate detail on a red panel with small Timer and Time clock buttons in the lower corners.",
+      "redraw": "A red circular chakra yantra with four lotus petals and a downward pointing triangle at its centre, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras - Red"
+      ]
+    },
+    {
+      "key": "sacral-chakra-ic277",
+      "title": "Sacral Chakra · IC277",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic277.webp",
+      "sha256": "aeafc51b4617ac2bbe77f07d3b7426f5bec30762efd04187b64686a1ac3a2e50",
+      "tags": [
+        "chakra",
+        "ic277"
+      ],
+      "alt": "An orange square tile with a thin white frame, holding a six petalled flower around a circle with a dark script seed letter at the centre, matching the sacral chakra, with a small pink curved arrow marker left in the bottom right corner.",
+      "redraw": "A square tile in orange with a thin white frame, holding a six petalled flower around a circle with a single dark script seed letter at its centre, centred, square framing, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras"
+      ]
+    },
+    {
+      "key": "sacral-chakra-panel-ic293",
+      "title": "Sacral Chakra Panel · IC293",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic293.webp",
+      "sha256": "3c4692606f00bf3960d811c38b67d1e7c5c8becb32524533e3d2000199c54f22",
+      "tags": [
+        "chakra",
+        "ic293"
+      ],
+      "alt": "An orange six petal lotus chakra yantra with a crescent and a Sanskrit seed syllable in the middle, on an orange panel with small Timer and Time clock buttons in the lower corners.",
+      "redraw": "An orange circular chakra yantra with six lotus petals and a crescent holding a seed syllable at its centre, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras - Orange"
+      ]
+    },
+    {
+      "key": "solar-plexus-chakra-ic276",
+      "title": "Solar Plexus Chakra · IC276",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic276.webp",
+      "sha256": "7f7ad122e7e6f4091b314f42ef0f5f4842edae4d3677b36fae2456f19a253325",
+      "tags": [
+        "chakra",
+        "ic276"
+      ],
+      "alt": "A gold and yellow square tile with a bright yellow disc, a downward pointing triangle drawn in fine dark lines and a script seed letter at the centre, matching the solar plexus chakra, with a small pink curved arrow marker left in the bottom right corner.",
+      "redraw": "A square tile in gold and yellow holding a bright disc with a downward pointing triangle in fine dark line work and a single script seed letter at its centre, centred, square framing, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras"
+      ]
+    },
+    {
+      "key": "solar-plexus-chakra-panel-ic292",
+      "title": "Solar Plexus Chakra Panel · IC292",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic292.webp",
+      "sha256": "93694592057118a8c775f589f8b95fc5aa0045ac8492d262b20a283608e7e6c9",
+      "tags": [
+        "chakra",
+        "ic292"
+      ],
+      "alt": "A gold and yellow chakra yantra with ten petals and a downward pointing triangle around a Sanskrit seed syllable, on a yellow panel with small Timer and Time clock buttons in the lower corners.",
+      "redraw": "A yellow and gold circular chakra yantra with ten petals and a downward pointing triangle at its centre, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras - Yellow"
+      ]
+    },
+    {
+      "key": "third-eye-chakra-ic273",
+      "title": "Third Eye Chakra · IC273",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic273.webp",
+      "sha256": "89851cf75acf88703d17fbc0bc06ece5825bda5204ee6839a66481f2c12a885b",
+      "tags": [
+        "chakra",
+        "ic273"
+      ],
+      "alt": "A purple square tile with a mottled violet ground, a ring of small petals around a downward pointing triangle and an Om symbol at the centre, matching the third eye chakra, with a small pink curved arrow marker left in the bottom right corner.",
+      "redraw": "A square tile in deep violet holding a ring of small petals around a downward pointing triangle with an Om symbol inside it, centred, square framing, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras"
+      ]
+    },
+    {
+      "key": "throat-chakra-ic274",
+      "title": "Throat Chakra · IC274",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic274.webp",
+      "sha256": "f7f1e4e85d6b2cf45f72e9759b1cf2405c346de53a124df2d07078fec868946d",
+      "tags": [
+        "chakra",
+        "ic274"
+      ],
+      "alt": "A bright blue square tile with rounded corner brackets, holding a white and blue ring of petals around a circle with a downward pointing triangle and a seed letter inside, matching the throat chakra, with a small pink curved arrow marker left in the bottom right corner.",
+      "redraw": "A square tile in bright blue with corner brackets, holding a ring of white petals around a circle with a downward pointing triangle and a single script seed letter inside, centred, square framing, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras"
+      ]
+    },
+    {
+      "key": "throat-chakra-panel-ic289",
+      "title": "Throat Chakra Panel · IC289",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic289.webp",
+      "sha256": "811219ced73e337b663703f764bc28de757a6bebb73bc4f3a8a5644b2bc07213",
+      "tags": [
+        "chakra",
+        "ic289"
+      ],
+      "alt": "A blue sixteen petal chakra yantra with a Sanskrit seed syllable in the middle, sitting on a bright cyan panel with two small clock buttons labelled Timer and Time in the lower corners, detailed traditional artwork.",
+      "redraw": "A blue circular chakra yantra with sixteen petals and a Sanskrit seed syllable at its centre, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras - Blue"
+      ]
+    },
+    {
+      "key": "algorithm-cycle-ic091",
+      "title": "Algorithm Cycle · IC091",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic091.webp",
+      "sha256": "d7c0f046d0086f6bf05fa3949811adc1635d2b508aafa9e29fef8e3384f67505",
+      "tags": [
+        "data",
+        "ic091"
+      ],
+      "alt": "Four curved arrows in red, green, orange and blue forming a closed ring, labelled Design, Experiment, Implement and Analyze, with the word Algorithms in black at the centre.",
+      "redraw": "Four curved arrows in different colours forming a closed ring, each arrow carrying a stage label, with a single word at the centre of the ring, centred in a square frame, transparent background, readable at small size. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences"
+      ]
+    },
+    {
+      "key": "anomaly-in-network-ic106",
+      "title": "Anomaly In Network · IC106",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic106.webp",
+      "sha256": "41ef6e920a6250565dd34bc3b5ab09c40bf19a33f75827850aca1b37aba299f1",
+      "tags": [
+        "data",
+        "ic106"
+      ],
+      "alt": "A green thin line circle containing four connected circular nodes, with the largest node carrying an exclamation mark, suggesting one flagged point in a network.",
+      "redraw": "Four connected circular nodes forming a small network, the largest node carrying an exclamation mark, all enclosed in a thin ring, single green line weight, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms"
+      ]
+    },
+    {
+      "key": "anomaly-in-network-ic136",
+      "title": "Anomaly In Network · IC136",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic136.webp",
+      "sha256": "d67c800d0dbe3237e5d4ebe71a49a7559ea2a6fe3f2c263b917da1e5a82567e8",
+      "tags": [
+        "data",
+        "ic136"
+      ],
+      "alt": "A green thin line circle around four connected nodes with an exclamation mark in the largest node; the same drawing as ic106 cut from another screen.",
+      "redraw": "Four connected circular nodes forming a small network, the largest node carrying an exclamation mark, all enclosed in a thin ring, single green line weight, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Anomoly Detection"
+      ]
+    },
+    {
+      "key": "bar-chart-ic164",
+      "title": "Bar Chart · IC164",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic164.webp",
+      "sha256": "c5f8d89150141ae56e7725384b9dfa201359dc928a0417e8e920926ceb122b15",
+      "tags": [
+        "data",
+        "ic164"
+      ],
+      "alt": "Four flat vertical bars of differing heights in orange, teal, pink and yellow stand on a thin grey axis line with a thin left axis, no labels or gridlines.",
+      "redraw": "A simple column chart of four bars at differing heights in four colours, resting on a thin baseline with a thin left axis and no labels, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Memory"
+      ]
+    },
+    {
+      "key": "bucket-list-pail-ic211",
+      "title": "Bucket List Pail · IC211",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic211.webp",
+      "sha256": "dc1e10b11eb3ae664c23501dd371f1cbdd4b3a2e3b92a0538a8f77c3cdd1a941",
+      "tags": [
+        "data",
+        "ic211"
+      ],
+      "alt": "A black galvanised bucket with a wire handle, shaded to look like a photograph of a real metal pail, with the words My Bucket List hand lettered in white across the front.",
+      "redraw": "A metal bucket with a wire handle seen straight on, the words My Bucket List hand lettered across the front, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Bucket List"
+      ]
+    },
+    {
+      "key": "budget-wallet-ic370",
+      "title": "Budget Wallet · IC370",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic370.webp",
+      "sha256": "5e90a735b4e1a0af55cb6e801346c975cb59e78fac4deb8165abc21dc72df2f1",
+      "tags": [
+        "data",
+        "ic370"
+      ],
+      "alt": "A blue sketchy wallet with a banknote and a coin sliding out of the top, with BUDGETING hand lettered underneath.",
+      "redraw": "A wallet with a banknote and a coin sliding out of the top, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "The Aura Affinity - Marketplace - Aura Event Management"
+      ]
+    },
+    {
+      "key": "cloud-files-ic043",
+      "title": "Cloud Files · IC043",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic043.webp",
+      "sha256": "f9f1bb18b8fa48660ba66f7650e85a7619b1c05a4cbe3f6b03319a1d17002b2c",
+      "tags": [
+        "data",
+        "ic043"
+      ],
+      "alt": "A glossy blue cloud shape with a filing drawer pulled open out of its front, holding a row of colourful file tabs, drawn in a shiny three dimensional style with a soft drop shadow.",
+      "redraw": "A cloud shape with a filing cabinet drawer pulled open from its front, the drawer holding a row of colourful file tabs, glossy three dimensional blue treatment with a soft shadow, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Memory",
+        "Aura Menu - Aura Menu CK - System Preferences - Network Devices"
+      ]
+    },
+    {
+      "key": "distributed-ledger-ic378",
+      "title": "Distributed Ledger · IC378",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic378.webp",
+      "sha256": "361440614323c5997239dae90eabeaf786414eeb50ab1b838bdebdfb13f9863f",
+      "tags": [
+        "data",
+        "ic378"
+      ],
+      "alt": "A flat blue and orange diagram of a wireframe globe with a ticked box at its centre, ringed by eight small person avatars each holding a ledger page, with an avatar labelled ALICE at the left and an orange arrow running across; the small heading text above is too blurred to read.",
+      "redraw": "A wireframe globe with a ticked checkbox at its centre, ringed by eight small person avatars each holding a ledger page and joined by connecting lines, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "The Aura Affinity - BlockChain"
+      ]
+    },
+    {
+      "key": "favourites-folder-ic179",
+      "title": "Favourites Folder · IC179",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic179.webp",
+      "sha256": "bc749ca7f20f82460001d5737f58347e215e1b3c61bb9b588079328032a8407a",
+      "tags": [
+        "data",
+        "ic179"
+      ],
+      "alt": "A glossy gold folder holds white and blue papers and carries a raised red heart on the cover, with a black elastic band wrapped around it, rendered as a soft three dimensional illustration.",
+      "redraw": "A closed folder holding a few sheets of paper, with a heart sitting on the cover and an elastic band wrapped around the folder, seen at a slight angle, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web"
+      ]
+    },
+    {
+      "key": "hierarchy-cards-ic029",
+      "title": "Hierarchy Cards · IC029",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic029.webp",
+      "sha256": "5b5b9efff5737e537913c51007c99c5e5460da50398e62fcfd59ac19425630c3",
+      "tags": [
+        "data",
+        "ic029"
+      ],
+      "alt": "A dark rounded card with three white bars inside it sits above three smaller cards of the same kind, joined by a blue bracket connector, drawn flat; a small pink prototype marker overlaps the bottom right card.",
+      "redraw": "One large dark rounded card holding three white bars, connected by a bracket line down to three smaller cards of the same kind in a row, flat two colour treatment, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "QuickStart Aura",
+        "QuickStart Aura - Quick Navigation"
+      ]
+    },
+    {
+      "key": "immersive-data-room-ic150",
+      "title": "Immersive Data Room · IC150",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic150.webp",
+      "sha256": "bbeec95be9bfc6a06e73e28998d0359a1bd1a7faa72a03fe768bc76e2096994d",
+      "tags": [
+        "data",
+        "ic150"
+      ],
+      "alt": "A person in a red jumper and dark trousers wears a headset and stands hands on hips inside a curved wall of blue and green panels carrying bar charts, a rising arrow and list rows, drawn flat with navy outlines.",
+      "redraw": "A person standing hands on hips at the centre of a curved wraparound screen showing bar charts, a rising arrow and list rows, seen from behind, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Cosmic Nexus Hub"
+      ]
+    },
+    {
+      "key": "internet-of-things-hub-ic093",
+      "title": "Internet of Things Hub · IC093",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic093.webp",
+      "sha256": "b776e46c93310aaed371c221cde29cad7c9835b5795d855a0882dc4f8b3f80cb",
+      "tags": [
+        "data",
+        "ic093"
+      ],
+      "alt": "A blue cloud with a person silhouette on it labelled Internet of Things, with black arrows radiating out to small blue icons for a house, microphone, music note, clapperboard, camera, phone, envelope, chat bubbles, alarm clock, calendar, truck, tools, clipboard, chart, stethoscope and heart.",
+      "redraw": "A cloud at the centre of a square frame with a person silhouette on it, arrows radiating outward in all directions to a ring of small icons for home, phone, camera, mail, transport, health and media, centred, transparent background, readable at small size. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences"
+      ]
+    },
+    {
+      "key": "line-chart-ic044",
+      "title": "Line Chart · IC044",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic044.webp",
+      "sha256": "1a46532ee4b3fa0c5b64c02c23f586d3e51f9db7fbad980f8eada70f358d5e71",
+      "tags": [
+        "data",
+        "ic044"
+      ],
+      "alt": "A simple line chart with three lines in yellow, mint green and pink rising left to right, drawn on thin grey left and bottom axes with no labels, grid or data points.",
+      "redraw": "A simple line chart with three coloured lines rising left to right at different rates, thin grey left and bottom axes, no labels, no grid, no data points, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Network Devices",
+        "Aura Menu - Aura Menu CK - System Preferences - Network Devices - Service Drones"
+      ]
+    },
+    {
+      "key": "memory-stages-loop-ic095",
+      "title": "Memory Stages Loop · IC095",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic095.webp",
+      "sha256": "cd0d4c9acf520ac229698eb06509809a3b7052a57039b6ab9dcf6f30fd7c633b",
+      "tags": [
+        "data",
+        "ic095"
+      ],
+      "alt": "Three circular arrow loops linked in a vertical chain, labelled Sensory Memory in green, Short Term Memory in teal and Long Term Memory in purple.",
+      "redraw": "Three circular arrow loops linked in a vertical chain, each loop carrying a short stage label, drawn in three different colours, centred in a tall frame, transparent background, readable at small size. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences"
+      ]
+    },
+    {
+      "key": "milestone-track-ic225",
+      "title": "Milestone Track · IC225",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic225.webp",
+      "sha256": "da7ad24dd00d26fb49ef2a8b6e422aa7af9e2d6c2fead161b7ede5b73cfafb4a",
+      "tags": [
+        "data",
+        "ic225"
+      ],
+      "alt": "A grey panel showing a yellow track that loops up and down like a board game path, with small white and orange marker posts along it, the word MILESTONE in white italics at the top, and a dotted orange bar running underneath.",
+      "redraw": "A thick track looping up and down in a wave across the frame with small marker posts standing at each turn and a dotted bar running below it, flat colour on a plain panel, centred in a square frame, transparent background, readable at small size. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Timelines"
+      ]
+    },
+    {
+      "key": "mood-gauge-ic109",
+      "title": "Mood Gauge · IC109",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic109.webp",
+      "sha256": "da06819bbd2e43cc7558418cdcb884fbfe07dc1a51d388ac2d8123e42841589f",
+      "tags": [
+        "data",
+        "ic109"
+      ],
+      "alt": "A semicircular gauge with an arc grading from red through orange and yellow to green, a dark needle pointing to the green side, and six small round faces spaced around the outside from sad to happy.",
+      "redraw": "A semicircular gauge with an arc grading from red to green and a needle pointing toward green, ringed by small round faces from sad to happy, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms"
+      ]
+    },
+    {
+      "key": "mood-gauge-ic138",
+      "title": "Mood Gauge · IC138",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic138.webp",
+      "sha256": "93516f008c0cbf37af3a1cc04db0e586c36da45bc5f22ee9d2405ae38bacfac4",
+      "tags": [
+        "data",
+        "ic138"
+      ],
+      "alt": "A semicircular red to green gauge with a dark needle pointing toward green and six small round faces around the outside; the same gauge as ic109 cut from another screen.",
+      "redraw": "A semicircular gauge with an arc grading from red to green and a needle pointing toward green, ringed by small round faces from sad to happy, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Sentiment Analysis"
+      ]
+    },
+    {
+      "key": "node-lattice-sphere-ic061",
+      "title": "Node Lattice Sphere · IC061",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic061.webp",
+      "sha256": "152a1b464614ee678227e8708f18307a78db536a3465481549af748a148bfa64",
+      "tags": [
+        "data",
+        "ic061"
+      ],
+      "alt": "A gold wireframe sphere built from rings of small linked nodes around a glowing gold ball at the centre, drawn softly with a blurred glow.",
+      "redraw": "A wireframe sphere built from rings of small linked nodes surrounding a glowing ball at the centre, drawn in warm gold with a soft glow, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "QuickStart Aura"
+      ]
+    },
+    {
+      "key": "person-inside-data-wall-ic112",
+      "title": "Person Inside Data Wall · IC112",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic112.webp",
+      "sha256": "ec11aab1229e5b53e3a3642f91a9b5f475b5c909aa44054bcc2155f404218625",
+      "tags": [
+        "data",
+        "ic112"
+      ],
+      "alt": "A flat illustration of a person in a red jumper and dark trousers standing hands on hips inside a curved blue panel showing bar charts, a rising arrow and list lines, with green side panels on either side.",
+      "redraw": "A person standing hands on hips inside a curved wraparound screen showing bar charts and a rising arrow, side panels either side, flat illustration, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms"
+      ]
+    },
+    {
+      "key": "personal-space-bands-ic295",
+      "title": "Personal Space Bands · IC295",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic295.webp",
+      "sha256": "40dc5458202a338065202a516d217ac073f44383930acc2da54bc05b1f60942d",
+      "tags": [
+        "data",
+        "ic295"
+      ],
+      "alt": "A dark blue standing silhouette on the left with four curved bands spreading to the right in magenta, pink, yellow and green, labelled intimate, casual, social and public with distances marked above, flat diagram style.",
+      "redraw": "A standing person seen from the side with four curved colour bands spreading out beside them, labelled intimate, casual, social and public, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Avatar - Body to Aura Ratios - Social Proximity"
+      ]
+    },
+    {
+      "key": "qr-code-ic334",
+      "title": "QR Code · IC334",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic334.webp",
+      "sha256": "945ff1cc9fb4633d41ff629e5b26037969e3bf891fbfdd506275b8e0478d9fa0",
+      "tags": [
+        "data",
+        "ic334"
+      ],
+      "alt": "A black and white QR code square with the three usual corner markers; a redrawn version will look similar but will not scan.",
+      "redraw": "A square black and white QR code pattern with three corner markers, centred in a square frame, transparent background, readable at 48 pixels; a generated code will not scan. {STYLE}",
+      "screens": [
+        "GAJRA.Earth - Kickstarter"
+      ]
+    },
+    {
+      "key": "report-review-ic203",
+      "title": "Report Review · IC203",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic203.webp",
+      "sha256": "ebb68745e600c62531fcc88f1ae18f9f88b3fbeab2a339b38f21967d4d446be7",
+      "tags": [
+        "data",
+        "ic203"
+      ],
+      "alt": "A black line drawing of a laptop showing a pie chart and a panel of text lines, with a large magnifying glass held over the screen, no fill and an even stroke weight.",
+      "redraw": "A laptop whose screen shows a pie chart beside a panel of text lines, with a magnifying glass held over the screen, outline only with even stroke weight, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Analyze Data"
+      ]
+    },
+    {
+      "key": "storage-devices-ic163",
+      "title": "Storage Devices · IC163",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic163.webp",
+      "sha256": "bffe989101a02b4454b3f432488e8b614063348644236f9e306efb893590e74a",
+      "tags": [
+        "data",
+        "ic163"
+      ],
+      "alt": "A group of product photos on white showing a pink memory card reader with cards part inserted, two black and red USB flash drives and a row of portable hard drives in black, white, blue and red.",
+      "redraw": "A small arranged group of storage devices, a memory card reader with cards, two USB flash drives and a row of portable hard drives standing on edge, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Memory"
+      ]
+    },
+    {
+      "key": "sun-and-cloud-ic257",
+      "title": "Sun And Cloud · IC257",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic257.webp",
+      "sha256": "3034ed7978f1217dbf9aca74af90fa0d05845dd1fccf8c6571d0b581b6f231da",
+      "tags": [
+        "data",
+        "ic257"
+      ],
+      "alt": "A flat weather symbol: a mid blue circle behind an orange eight pointed sun with a yellow disc at its centre, with a white cloud made of overlapping bumps sitting across the lower half.",
+      "redraw": "A sun with a yellow disc and orange pointed rays sitting behind a white cloud, all on a round blue background, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Timelines - Weather"
+      ]
+    },
+    {
+      "key": "three-stars-ic331",
+      "title": "Three Stars · IC331",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic331.webp",
+      "sha256": "85bfc3af0202d9bae8726476f7aad5ae7b4ac54f7563bf42d2a7d35acc5b711a",
+      "tags": [
+        "data",
+        "ic331"
+      ],
+      "alt": "One large mid blue five pointed star in front, with two smaller dark grey five pointed stars behind it to the left and right, flat style with slightly soft edges.",
+      "redraw": "One large five pointed star in front with two smaller stars behind it to either side, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "GAJRA.Earth - Game"
+      ]
+    },
+    {
+      "key": "values-wheel-ic201",
+      "title": "Values Wheel · IC201",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic201.webp",
+      "sha256": "3415deb1a4716479dd1dd53d5a05d1638beb53f1cf349630a6ad330f735488ba",
+      "tags": [
+        "data",
+        "ic201"
+      ],
+      "alt": "A circle split into about twenty bright wedges in red, orange, yellow, green, blue, purple and pink, each wedge carrying a small word such as intuition, creativity, courage or growth, drawn flat with thin white gaps between wedges; most of the smaller words are too small to read here.",
+      "redraw": "A full circle divided into about twenty equal wedges cycling through the colour spectrum, each wedge carrying one short word set along the radius, thin white gaps between wedges, centred in a square frame, transparent background, still readable as a shape at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Social Import - Import A Different Dataset"
+      ]
+    },
+    {
+      "key": "wellbeing-wheel-ic376",
+      "title": "Wellbeing Wheel · IC376",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic376.webp",
+      "sha256": "49a9452c5ca7ca23961fccb03a12d1ef1cf83f8a462222586c8eee46ffc213ea",
+      "tags": [
+        "data",
+        "ic376"
+      ],
+      "alt": "An eight petal pinwheel of overlapping translucent petals in blue, purple, teal, yellow green, navy, orange and peach, each labelled with a dimension of wellbeing: Physical, Emotional or Mental, Environmental, Financial, Occupational, Social, Intellectual and Spiritual.",
+      "redraw": "An eight petal pinwheel of overlapping translucent petals in eight different colours, one segment for each dimension of wellbeing, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "The Aura Affinity - Marketplace - Aura of Health and Wellbeing"
+      ]
+    },
+    {
+      "key": "aura-wordmark-ic059",
+      "title": "Aura Wordmark · IC059",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic059.webp",
+      "sha256": "1b267945e01b1e746c484c86dd72dffc04e83da28f9f49ec8a5abe2850a30e02",
+      "tags": [
+        "decorative",
+        "ic059"
+      ],
+      "alt": "The word AURA in bold capitals filled with a polished gold gradient and a soft shadow, which is lettering rather than a pictorial icon.",
+      "redraw": "The word AURA in bold capital letters with a polished gold gradient fill and a soft shadow, set horizontally and centred in a wide frame, transparent background, readable at small size. {STYLE}",
+      "screens": [
+        "QuickStart Aura"
+      ]
+    },
+    {
+      "key": "aura-wordmark-ic350",
+      "title": "Aura Wordmark · IC350",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic350.webp",
+      "sha256": "44d80c163c8b19ca78ed86c328e9b7df33ce0f5a9f75b4eba0e71dd06dfd318a",
+      "tags": [
+        "decorative",
+        "ic350"
+      ],
+      "alt": "The word AURA set in a slab serif with a gold gradient running through the letters, a wordmark rather than a picture.",
+      "redraw": "The word AURA in slab serif capitals filled with a gold gradient, centred in a wide frame, transparent background, legible at small size. {STYLE}",
+      "screens": [
+        "The Aura Affinity - Vision"
+      ]
+    },
+    {
+      "key": "heart-mandala-ic060",
+      "title": "Heart Mandala · IC060",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic060.webp",
+      "sha256": "b64664fbfd6f6fe66f2f79679722592b1975b1c1e1996d54cd1ee4c4c9c1d4f7",
+      "tags": [
+        "decorative",
+        "ic060"
+      ],
+      "alt": "Two overlapping heart outlines drawn as loose brush strokes, one pink and one pale blue, with a small gold ring of linked nodes around a glowing centre sitting inside the heart.",
+      "redraw": "Two overlapping heart outlines drawn as loose brush strokes, one pink and one pale blue, with a small gold ring of linked nodes glowing inside the heart, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "QuickStart Aura"
+      ]
+    },
+    {
+      "key": "jasmine-garland-ic337",
+      "title": "Jasmine Garland · IC337",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic337.webp",
+      "sha256": "feb837a0c7e5b057c5bb57ac0cad1c952283b0488b1935894d43992a933a20da",
+      "tags": [
+        "decorative",
+        "ic337"
+      ],
+      "alt": "A tall narrow photo crop showing a strand of small white jasmine buds next to a gold and pearl hair ornament laid on black cloth, photographic rather than drawn.",
+      "redraw": "A vertical strand of small white jasmine buds beside a gold and pearl hair ornament on a dark cloth, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "GAJRA.Earth - Programs - GAJRAearthVOW"
+      ]
+    },
+    {
+      "key": "kick-starter-badge-ic332",
+      "title": "Kick Starter Badge · IC332",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic332.webp",
+      "sha256": "713224382be6912be1328d9d516fddd350f1456952f259783cd2d03dad215c1f",
+      "tags": [
+        "decorative",
+        "ic332"
+      ],
+      "alt": "A ring of eight round gold nodes joined by thin gold lines, circling a green scalloped badge carrying the words KICK STARTER in white.",
+      "redraw": "A ring of eight round nodes joined by thin lines, circling a scalloped centre badge, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "GAJRA.Earth - Kickstarter"
+      ]
+    },
+    {
+      "key": "private-wish-dandelion-ic207",
+      "title": "Private Wish Dandelion · IC207",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic207.webp",
+      "sha256": "fc59cc76901abda8e5e1f0c9ebbc6abfc70584003c0aed291cbd3ce1efa3a687",
+      "tags": [
+        "decorative",
+        "ic207"
+      ],
+      "alt": "A black and white lockup rather than a plain pictogram: the word Private in thin grey type above the letters w and s, with a dandelion seed head on a long stalk standing in for the letter i so the lower line reads wish.",
+      "redraw": "A dandelion seed head on a long stalk with a few seeds drifting off to the right, used as the letter i inside the word wish, black on a light ground, centred in a square frame, transparent background, the dandelion still readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Private Wish Lists"
+      ]
+    },
+    {
+      "key": "shooting-star-ic280",
+      "title": "Shooting Star · IC280",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic280.webp",
+      "sha256": "f4a67f94ae64781802b4bdf7c9333b0c991e45a17951d5de825d9dfbf039e7e9",
+      "tags": [
+        "decorative",
+        "ic280"
+      ],
+      "alt": "A round dark slate tile holding a large soft yellow five pointed star with a wide tapering tail streaking off to the upper right and a few small four pointed sparkles scattered around it, drawn flat, with a small pink curved arrow marker left in the bottom right corner.",
+      "redraw": "A large five pointed star with a wide tapering tail streaking off to the upper right and a few small four pointed sparkles around it, on a round dark night sky background, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras - Crown"
+      ]
+    },
+    {
+      "key": "spoked-half-dome-ic266",
+      "title": "Spoked Half Dome · IC266",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic266.webp",
+      "sha256": "f43357de6875e7f9d22ab7d6fac14a0373bdcda9f56376ec9968adaffb54ebbe",
+      "tags": [
+        "decorative",
+        "ic266"
+      ],
+      "alt": "A dark teal half circle split into six segments by thin pale radiating lines with a small semicircular notch cut out of the flat bottom edge; I cannot tell what it is meant to be, it reads as a fanned parasol or a rising arc, and green colour bleed in the top corners shows it was cut from a larger graphic.",
+      "redraw": "A half circle in dark teal divided into six segments by thin pale radiating lines, with a small semicircular notch cut from the centre of its flat bottom edge, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Timelines - Community"
+      ]
+    },
+    {
+      "key": "triangle-with-hole-ic312",
+      "title": "Triangle With Hole · IC312",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic312.webp",
+      "sha256": "8287ca72b743974696be67cb9a8ad1229ce5dc2aeaab027177c7447e28fce358",
+      "tags": [
+        "decorative",
+        "ic312"
+      ],
+      "alt": "A solid black wide low triangle with a round hole punched near the top centre; I cannot tell what it stands for from the cut out, it reads like a simple roof or tent shape.",
+      "redraw": "A wide flat solid triangle with a round hole punched near its top centre, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Mind Palace - Map Public Buildings"
+      ]
+    },
+    {
+      "key": "winner-envelope-ic253",
+      "title": "Winner Envelope · IC253",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic253.webp",
+      "sha256": "9c59989b8ae82609b2ab6ac10f3cd64f7389555ae9bfe0c8949c2d629a690c93",
+      "tags": [
+        "decorative",
+        "ic253"
+      ],
+      "alt": "A glossy three dimensional clip art piece: a white open envelope with a fan of rainbow coloured rays and five pointed stars bursting upward and the word WINNER in white block capitals across the top, with a faint stock library watermark still visible behind the rays.",
+      "redraw": "An open envelope with a fan of rainbow coloured rays and five pointed stars bursting upward out of it and the word WINNER in bold capitals across the top, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Timelines - Work"
+      ]
+    },
+    {
+      "key": "ad-target-ic037",
+      "title": "Ad Target · IC037",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic037.webp",
+      "sha256": "246054b78bbc33813a3dcdff748dbf2c48223942fd670df8b5eda4f4a27a16fc",
+      "tags": [
+        "media",
+        "ic037"
+      ],
+      "alt": "A round target marker with a coral filled centre lettered AD in white, a dark grey ring around it, a pale blue outer ring, and four short coral tick marks at top, bottom, left and right, drawn flat.",
+      "redraw": "A round target made of a filled coral centre circle lettered AD, a dark grey ring, and a pale blue outer ring, with four short coral tick marks at top, bottom, left and right, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Advertising Options - Incoming Advertising"
+      ]
+    },
+    {
+      "key": "advertising-pyramid-ic092",
+      "title": "Advertising Pyramid · IC092",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic092.webp",
+      "sha256": "6c7e4894f3c853d550227dd31f9f65580bb7a456d97ea7782d0cc831fb04c2ce",
+      "tags": [
+        "media",
+        "ic092"
+      ],
+      "alt": "The word ADVERTISING in red capitals above a stepped three dimensional pyramid of glossy coloured slabs labelled Internet, Television, Radio, Print, Newspaper, Billboard and Magazine.",
+      "redraw": "A stepped three dimensional pyramid built from coloured slabs, each slab carrying the name of an advertising channel, with a heading word in capitals above it, centred in a square frame, transparent background, readable at small size. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences"
+      ]
+    },
+    {
+      "key": "advertising-pyramid-ic096",
+      "title": "Advertising Pyramid · IC096",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic096.webp",
+      "sha256": "398062ce5abcef3b941d8ee3c93f9eda2db395616a65857cb92eb778c9239926",
+      "tags": [
+        "media",
+        "ic096"
+      ],
+      "alt": "The same advertising pyramid as ic092 at a slightly larger size: the word ADVERTISING in red capitals above stepped glossy slabs labelled Internet, Television, Radio, Print, Newspaper, Billboard and Magazine.",
+      "redraw": "A stepped three dimensional pyramid built from coloured slabs, each slab carrying the name of an advertising channel, with a heading word in capitals above it, centred in a square frame, transparent background, readable at small size. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Advertising Options"
+      ]
+    },
+    {
+      "key": "camera-drone-ic172",
+      "title": "Camera Drone · IC172",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic172.webp",
+      "sha256": "b58adcb4e5e553b6912dfcfa4c4e7798516919dac323934d814f040756bb33bd",
+      "tags": [
+        "media",
+        "ic172"
+      ],
+      "alt": "A dark navy quadcopter seen from the front with four blue rotor discs, a small camera pod underneath and bright blue landing skids curving down, drawn as flat vector shapes.",
+      "redraw": "A quadcopter drone seen head on with four rotor discs, a small gimbal camera hanging below the body and two curved landing skids, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Network Devices - Service Drones"
+      ]
+    },
+    {
+      "key": "compact-disc-ic162",
+      "title": "Compact Disc · IC162",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic162.webp",
+      "sha256": "b1e4464f9abba91c8b318bb1945c2badd7414162026262e8c1e40a24e4999e56",
+      "tags": [
+        "media",
+        "ic162"
+      ],
+      "alt": "A compact disc seen face on, silver with a rainbow sheen across its surface and a white hub in the centre, rendered photographically at small size so it looks slightly soft.",
+      "redraw": "A compact disc seen face on with a central hub hole and an iridescent sheen across the surface, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Memory"
+      ]
+    },
+    {
+      "key": "drone-signal-ic169",
+      "title": "Drone Signal · IC169",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic169.webp",
+      "sha256": "a1a9be77b5565af67adc3a7c2f4fb1ea7d6fbd833fa45b23afc9a2d5633bb0b6",
+      "tags": [
+        "media",
+        "ic169"
+      ],
+      "alt": "A dark navy drone seen from the front with blue rotor discs, sending three curved blue signal arcs downwards from its underside, drawn as flat vector shapes.",
+      "redraw": "A small drone seen head on with rotor discs on each arm and three curved signal arcs fanning down from its underside, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Network Devices - Service Drones"
+      ]
+    },
+    {
+      "key": "generated-image-layers-ic100",
+      "title": "Generated Image Layers · IC100",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic100.webp",
+      "sha256": "76cfa5a72c3a198ecb8eb44d39d150f40d2a062110b090140139c69250804ccf",
+      "tags": [
+        "media",
+        "ic100"
+      ],
+      "alt": "A small thumbnail of stacked white pages or canvases, with a bright magenta horse and two pink human silhouettes sitting over faint grey technical line drawings; the detail is low so the exact scene is hard to read.",
+      "redraw": "A stack of layered white canvases where a bright magenta horse and pink human silhouettes sit over faint grey wireframe drawings, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms"
+      ]
+    },
+    {
+      "key": "generated-image-layers-ic119",
+      "title": "Generated Image Layers · IC119",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic119.webp",
+      "sha256": "b8c352d3eb303217f8da611c5836e29a40151c74ea30409712bebaf95436482e",
+      "tags": [
+        "media",
+        "ic119"
+      ],
+      "alt": "A duplicate of ic100: stacked white pages or canvases with a bright magenta horse and pink human silhouettes over faint grey wireframe lines, too small to read the scene exactly.",
+      "redraw": "A stack of layered white canvases where a bright magenta horse and pink human silhouettes sit over faint grey wireframe drawings, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Object Detection"
+      ]
+    },
+    {
+      "key": "headset-wearer-ic327",
+      "title": "Headset Wearer · IC327",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic327.webp",
+      "sha256": "79f0ebea830a3db4f28fb70d337dcb3e23e70e7faf70e2d05bc5fb2b7735d180",
+      "tags": [
+        "media",
+        "ic327"
+      ],
+      "alt": "A front view line drawing of a person's head and shoulders wearing a wide virtual reality headset with a strap over the top, black outline with no fill on white.",
+      "redraw": "A front view line drawing of a person's head and shoulders wearing a wide virtual reality headset with a head strap, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "GAJRA.Earth - Game"
+      ]
+    },
+    {
+      "key": "paint-palette-ic111",
+      "title": "Paint Palette · IC111",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic111.webp",
+      "sha256": "75b4ea117f1e3561bed311a601fa08374bc9b2be84311d66f67931ce2eedd30d",
+      "tags": [
+        "media",
+        "ic111"
+      ],
+      "alt": "A pale blue artist palette holding four round paint blobs in yellow, orange, green and purple, with a blue handled brush laid diagonally across it; a small pink watermark arrow overlaps the brush tip.",
+      "redraw": "An artist palette with four round paint blobs and a brush laid diagonally across it, flat shapes, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms"
+      ]
+    },
+    {
+      "key": "paint-palette-ic146",
+      "title": "Paint Palette · IC146",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic146.webp",
+      "sha256": "f79eb8c5a7be72477bf98da10d74d44a5c7910fe458265899d59cbb95e0738b4",
+      "tags": [
+        "media",
+        "ic146"
+      ],
+      "alt": "A pale blue artist's palette holds four paint blobs in green, yellow, orange and purple with a blue and grey brush laid diagonally across it, drawn as flat vector shapes with no outline.",
+      "redraw": "An artist's palette with four round paint blobs and a paintbrush laid diagonally across it, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - AuraOZ Artist"
+      ]
+    },
+    {
+      "key": "play-button-ic365",
+      "title": "Play Button · IC365",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic365.webp",
+      "sha256": "20ee7d04a7f22d154e79d9c77cc9887c85cf545bd9ad7fff9b4891d5c6a9357a",
+      "tags": [
+        "media",
+        "ic365"
+      ],
+      "alt": "A dark grey filled circle with a white triangle pointing right, a plain play control with no outline or shadow.",
+      "redraw": "A right pointing triangle inside a filled circle, a play control, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "The Aura Affinity - Search - Search Results"
+      ]
+    },
+    {
+      "key": "quadcopter-top-view-ic167",
+      "title": "Quadcopter Top View · IC167",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic167.webp",
+      "sha256": "421e6df19fd9798b478cff5bd12060861477a5f09f43bf2f894be6c8d38ae618",
+      "tags": [
+        "media",
+        "ic167"
+      ],
+      "alt": "A quadcopter drone seen from directly above with a dark navy X shaped body and four bright blue spinning rotor discs, drawn as flat vector shapes.",
+      "redraw": "A quadcopter drone seen from directly above, a dark X shaped body with four blurred rotor discs at the arm ends, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Network Devices - Service Drones"
+      ]
+    },
+    {
+      "key": "rolled-document-ic113",
+      "title": "Rolled Document · IC113",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic113.webp",
+      "sha256": "713c71d64864cb6cf6e53349627905e4bc82c522825a17dc9cabd5728d661e49",
+      "tags": [
+        "media",
+        "ic113"
+      ],
+      "alt": "A thick black brush style drawing of a sheet of printed paper rolled up, with the open roll end at the left and rows of shorthand text marks across the flat part; the detail is coarse so it could be a scroll or a rolled newspaper.",
+      "redraw": "A sheet of printed paper rolled up with the open roll end facing the viewer and rows of text marks across the flat part, thick brush style black line art, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms"
+      ]
+    },
+    {
+      "key": "voice-waveform-ic307",
+      "title": "Voice Waveform · IC307",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic307.webp",
+      "sha256": "d4423fe23fac6fce96b35f820eec68df002d2e5514169248dbc80eb79f833e1a",
+      "tags": [
+        "media",
+        "ic307"
+      ],
+      "alt": "A wide dark navy panel with the silhouette outline of a face in profile on the left and a bright blue audio waveform spreading out from the mouth across the right, glowing digital style.",
+      "redraw": "A face in profile with a bright audio waveform spreading out from the mouth, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Avatar - Natural Language"
+      ]
+    },
+    {
+      "key": "arrow-down-ic001",
+      "title": "Arrow Down · IC001",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic001.webp",
+      "sha256": "62921577a9778ffc446c14016b1f0e952e0313c20624f2dfe5c94094db94dedd",
+      "tags": [
+        "navigation",
+        "ic001"
+      ],
+      "alt": "A mid grey downward arrow with a straight stem and a wide open chevron head, drawn as flat solid strokes, with a small pink prototype hotspot marker overlapping its lower right that is not part of the icon.",
+      "redraw": "A downward pointing arrow with a straight stem and a wide open chevron head, mid grey, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Bucket List",
+        "Aura Menu - Aura Menu CK - Social Web - Favorites Lists",
+        "Aura Menu - Aura Menu CK - Social Web - Private Wish Lists",
+        "Aura Menu - Aura Menu CK - Social Web - Public Life Goals"
+      ]
+    },
+    {
+      "key": "arrow-down-ic005",
+      "title": "Arrow Down · IC005",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic005.webp",
+      "sha256": "0b7b567e9e68fd88026b36391741f1e366b4b908292587e2bd49f0e55406a1c6",
+      "tags": [
+        "navigation",
+        "ic005"
+      ],
+      "alt": "The same mid grey downward arrow as ic001, straight stem with a wide chevron head in flat solid strokes, with a pink prototype hotspot marker at its lower right.",
+      "redraw": "A downward pointing arrow with a straight stem and a wide open chevron head, mid grey, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Advertising Options - Crowdfunding",
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Anomoly Detection",
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - AuraOZ Artist",
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Cosmic Nexus Hub"
+      ]
+    },
+    {
+      "key": "arrow-down-ic012",
+      "title": "Arrow Down · IC012",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic012.webp",
+      "sha256": "233a9c5a63369d9d0500ab0942bdb8aaa1bd3d2413a028909dea1aec50d4d5c2",
+      "tags": [
+        "navigation",
+        "ic012"
+      ],
+      "alt": "Another copy of the mid grey downward arrow with a straight stem and wide chevron head, flat solid strokes, pink prototype hotspot marker at its lower right.",
+      "redraw": "A downward pointing arrow with a straight stem and a wide open chevron head, mid grey, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Advertising Options - Incoming Advertising",
+        "GAJRA.Earth - Game",
+        "GAJRA.Earth - Programs - Billionaire Aura",
+        "GAJRA.Earth - Programs - GAJRAearthVOW"
+      ]
+    },
+    {
+      "key": "arrow-left-ic002",
+      "title": "Arrow Left · IC002",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic002.webp",
+      "sha256": "684f9f27a4dba996c02a7ad5ca82c38e24579020cf821594ba3c89b8f14839f0",
+      "tags": [
+        "navigation",
+        "ic002"
+      ],
+      "alt": "A mid grey left pointing arrow with a long straight shaft and a wide chevron head, flat solid strokes, with a small orange hook arrow overlaid at the base that is a prototype link marker rather than part of the icon.",
+      "redraw": "A left pointing arrow with a long straight shaft and a wide open chevron head, mid grey, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Analyze Data",
+        "Aura Menu - Aura Menu CK - Social Web - Private Wish Lists",
+        "Aura Menu - Aura Menu CK - Social Web - Public Life Goals",
+        "Aura Menu - Aura Menu CK - Social Web - Social Access Login - Request A.P.I"
+      ]
+    },
+    {
+      "key": "arrow-left-ic003",
+      "title": "Arrow Left · IC003",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic003.webp",
+      "sha256": "852d97a4c1ea5281befd06f5b84b29eb840df9d1442ed20692182ebbd85c5bf9",
+      "tags": [
+        "navigation",
+        "ic003"
+      ],
+      "alt": "The same mid grey left pointing arrow as ic002, long shaft and chevron head in flat solid strokes, with the small orange prototype link marker sitting at its base.",
+      "redraw": "A left pointing arrow with a long straight shaft and a wide open chevron head, mid grey, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web",
+        "Aura Menu - Aura Menu CK - Social Web - Bucket List",
+        "Aura Menu - Aura Menu CK - Social Web - Social Import - Import A Different Dataset",
+        "Aura Menu - Aura Menu CK - Social Web - We Are Family"
+      ]
+    },
+    {
+      "key": "arrow-left-ic008",
+      "title": "Arrow Left · IC008",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic008.webp",
+      "sha256": "9f1bd9e2a15d955503445aeada055e4777c9241c12f65362fb232760e84c499b",
+      "tags": [
+        "navigation",
+        "ic008"
+      ],
+      "alt": "Another copy of the mid grey left pointing arrow, long shaft and wide chevron head in flat solid strokes, with the small orange prototype link marker at its base.",
+      "redraw": "A left pointing arrow with a long straight shaft and a wide open chevron head, mid grey, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Anomoly Detection",
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - AuraOZ Artist",
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Cosmic Nexus Hub",
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Differently Abled"
+      ]
+    },
+    {
+      "key": "arrow-left-ic009",
+      "title": "Arrow Left · IC009",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic009.webp",
+      "sha256": "5b1b2e82f2a524112f026484a0d45c2e1432fb3b7ea312a2825ca1643e510aef",
+      "tags": [
+        "navigation",
+        "ic009"
+      ],
+      "alt": "Another copy of the mid grey left pointing arrow with a long shaft and wide chevron head, flat solid strokes, orange prototype link marker sitting at the base.",
+      "redraw": "A left pointing arrow with a long straight shaft and a wide open chevron head, mid grey, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Favorites Lists",
+        "Aura Menu - Aura Menu CK - Social Web - Social Access Login",
+        "Aura Menu - Aura Menu CK - Social Web - Social Import",
+        "Aura Menu - Aura Menu CK - System Preferences"
+      ]
+    },
+    {
+      "key": "arrow-left-ic021",
+      "title": "Arrow Left · IC021",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic021.webp",
+      "sha256": "e00ca1291ff544a8747f4b88d23fdc92e3051e4570e89ac13a4568185bdbccae",
+      "tags": [
+        "navigation",
+        "ic021"
+      ],
+      "alt": "Another copy of the mid grey left pointing arrow with a long shaft and wide chevron head, flat solid strokes, with the orange prototype link marker at its base.",
+      "redraw": "A left pointing arrow with a long straight shaft and a wide open chevron head, mid grey, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Social Access Login - A Small World",
+        "Aura Menu - Aura Menu CK - Social Web - Social Access Login - Dating and Relationships",
+        "Aura Menu - Aura Menu CK - Social Web - Social Access Login - My Heritage",
+        "GAJRA.Earth - Programs - GAJRAearthVOW"
+      ]
+    },
+    {
+      "key": "arrow-up-ic010",
+      "title": "Arrow Up · IC010",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic010.webp",
+      "sha256": "8f8029015c04dcbaa1d88e50e202c68bd0f5acc02903ce2dd0de8ccee31a9e50",
+      "tags": [
+        "navigation",
+        "ic010"
+      ],
+      "alt": "A mid grey upward arrow with a straight stem and a wide open chevron head, flat solid strokes, with a small pink prototype hotspot marker beside the stem.",
+      "redraw": "An upward pointing arrow with a straight stem and a wide open chevron head, mid grey, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras - Blue",
+        "Chakras - Green",
+        "Chakras - Indigo",
+        "Chakras - Orange"
+      ]
+    },
+    {
+      "key": "back-and-return-ic254",
+      "title": "Back And Return · IC254",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic254.webp",
+      "sha256": "3ed794d3b2ef2b9b6a03a139750162d80f341de9ae0f30828f856a5d43a31e55",
+      "tags": [
+        "navigation",
+        "ic254"
+      ],
+      "alt": "A thick grey left pointing arrow with a small orange arrow pointing up from an L shaped stem laid over its lower half, drawn as flat solid strokes.",
+      "redraw": "A thick left pointing arrow in grey with a small orange upward arrow on an L shaped stem crossing its lower half, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Timelines - Work"
+      ]
+    },
+    {
+      "key": "back-arrow-ic034",
+      "title": "Back Arrow · IC034",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic034.webp",
+      "sha256": "d1914de629b81623e7dbf7ed1209251c82436bdefde742ff7abf0b3a3fb57a14",
+      "tags": [
+        "navigation",
+        "ic034"
+      ],
+      "alt": "A large mid grey left pointing arrow with a long thick shaft and a wide open chevron head, flat solid style, with a small pink prototype marker sitting below the shaft.",
+      "redraw": "A large left pointing arrow with a long thick shaft and a wide open chevron head, mid grey, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "QuickStart Aura - Quick Navigation",
+        "QuickStart Aura - SiteMap"
+      ]
+    },
+    {
+      "key": "map-on-phone-ic171",
+      "title": "Map On Phone · IC171",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic171.webp",
+      "sha256": "8cf26b8d01b1b2396bd6b27ecae712e881a9c82bbd6f3769547d538f03d5a39f",
+      "tags": [
+        "navigation",
+        "ic171"
+      ],
+      "alt": "A dark blue smartphone stands upright showing a green and blue map screen, with a large orange location pin in front of it and small teal buildings at the base, drawn as flat vector shapes.",
+      "redraw": "An upright smartphone showing a map on its screen with a large teardrop location pin standing in front of it and a few small building shapes at the base, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Network Devices - Service Drones"
+      ]
+    },
+    {
+      "key": "next-arrow-ic064",
+      "title": "Next Arrow · IC064",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic064.webp",
+      "sha256": "3b386a12d53296184d83a093b76df40ab7f540ce0c4b546c5fbf86fa0f35a747",
+      "tags": [
+        "navigation",
+        "ic064"
+      ],
+      "alt": "A thick grey arrow pointing right, made of a straight shaft and a bold chevron head, flat with square cut ends.",
+      "redraw": "A thick arrow pointing right, a straight shaft with a bold chevron head, flat single colour, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "QuickStart Aura"
+      ]
+    },
+    {
+      "key": "programs-door-ic335",
+      "title": "Programs Door · IC335",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic335.webp",
+      "sha256": "4eb9053cc45875515d83f043e5772f6be52381a2ddaa58215b86407868e10d78",
+      "tags": [
+        "navigation",
+        "ic335"
+      ],
+      "alt": "A dark blue filled circle holding a white open door with an arrow pointing out through it and the word PROGRAMS in white capitals underneath, flat style with a soft shadow.",
+      "redraw": "An open door with an arrow pointing out through it, set inside a filled circle, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "GAJRA.Earth - Programs"
+      ]
+    },
+    {
+      "key": "programs-door-small-ic322",
+      "title": "Programs Door Small · IC322",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic322.webp",
+      "sha256": "2fd6fd2244a813f1e746c7da1d83116d2cb38febcb8aecb6406cc66df6fb7302",
+      "tags": [
+        "navigation",
+        "ic322"
+      ],
+      "alt": "A dark blue filled circle holding a white open door with a small arrow pointing out through it, with a word underneath that is too blurred to read at this size, and a small red curl at the lower right.",
+      "redraw": "An open door with an arrow pointing out through it, set inside a filled circle, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "GAJRA.Earth - Vision"
+      ]
+    },
+    {
+      "key": "route-map-ic184",
+      "title": "Route Map · IC184",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic184.webp",
+      "sha256": "b529ea86b28d2735c503f5bf45ca74a77a8dcd50e9ef181e25c586760991d602",
+      "tags": [
+        "navigation",
+        "ic184"
+      ],
+      "alt": "An open folded paper map in green and blue shows four round yellow numbered markers joined by a dashed red route, drawn as flat vector shapes with soft fold shading.",
+      "redraw": "An open folded paper map with visible fold panels, showing four round numbered markers linked by a dashed route line, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web"
+      ]
+    },
+    {
+      "key": "route-to-destination-ic104",
+      "title": "Route To Destination · IC104",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic104.webp",
+      "sha256": "a57423fad544464a418a074face5c03a13c1a7468ad6c949c8b1ee055d10f978",
+      "tags": [
+        "navigation",
+        "ic104"
+      ],
+      "alt": "A red and black route icon: a red map pin on the left, a winding black path with one dashed section, and a small red finish flag at the top right.",
+      "redraw": "A winding route line running from a map pin to a small finish flag, with one dashed section, red and black, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms"
+      ]
+    },
+    {
+      "key": "route-to-destination-ic131",
+      "title": "Route To Destination · IC131",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic131.webp",
+      "sha256": "d6b1221da85a9de358cad4ce69750f416f5223690548ede5f3807d82fd4d623c",
+      "tags": [
+        "navigation",
+        "ic131"
+      ],
+      "alt": "A red map pin, a winding black path with a dashed section and a small red flag at the end; the same route icon as ic104 cut from another screen.",
+      "redraw": "A winding route line running from a map pin to a small finish flag, with one dashed section, red and black, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Navigation Pathfinder"
+      ]
+    },
+    {
+      "key": "route-to-pin-ic329",
+      "title": "Route To Pin · IC329",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic329.webp",
+      "sha256": "19272c2e2ec13681e19bf9ef124ad73a1ee9873a9b00a9e2e0a9aa3da2e45027",
+      "tags": [
+        "navigation",
+        "ic329"
+      ],
+      "alt": "A thick black outlined path made of segmented blocks winding back and forth from a round start marker at the lower left up to a map pin at the upper right, line art with no fill.",
+      "redraw": "A winding segmented path running from a round start marker to a map pin at the far end, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "GAJRA.Earth - Game"
+      ]
+    },
+    {
+      "key": "avatar-placeholder-ic013",
+      "title": "Avatar Placeholder · IC013",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic013.webp",
+      "sha256": "844197c38f429fd2cb2bdfbc30ec91baffe12ef8e861a1650c744b4f9441421d",
+      "tags": [
+        "person",
+        "ic013"
+      ],
+      "alt": "A default profile placeholder: a plain white head and shoulders silhouette centred on a mid grey square with a thin dark border, no facial features at all.",
+      "redraw": "A plain head and shoulders silhouette, white on a flat mid grey square with a thin dark border, no facial features, centred, square frame, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Social Access Login - FaceBook",
+        "Aura Menu - Aura Menu CK - Social Web - Social Access Login - LinkedIn",
+        "Aura Menu - Aura Menu CK - Social Web - Social Access Login - Luxy",
+        "Aura Menu - Aura Menu CK - Social Web - Social Access Login - Pinterest"
+      ]
+    },
+    {
+      "key": "avatar-placeholder-ic020",
+      "title": "Avatar Placeholder · IC020",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic020.webp",
+      "sha256": "97ada3db57e879e022fcbc1d71d2fe0fcc508adfeba22c9ae5ad54554ceb7f22",
+      "tags": [
+        "person",
+        "ic020"
+      ],
+      "alt": "The same default profile placeholder, a white head and shoulders silhouette on a mid grey square with a dark border, here with a thin purple line along the bottom edge.",
+      "redraw": "A plain head and shoulders silhouette, white on a flat mid grey square with a thin dark border and a thin coloured underline along the bottom edge, centred, square frame, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Social Access Login - A Small World",
+        "Aura Menu - Aura Menu CK - Social Web - Social Access Login - Dating and Relationships",
+        "Aura Menu - Aura Menu CK - Social Web - Social Access Login - Instagram",
+        "Aura Menu - Aura Menu CK - Social Web - Social Access Login - My Heritage"
+      ]
+    },
+    {
+      "key": "climbing-the-books-ic214",
+      "title": "Climbing The Books · IC214",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic214.webp",
+      "sha256": "57ce693221aac17ecee387d229b862c295e65f51be060e3694a092db58555962",
+      "tags": [
+        "person",
+        "ic214"
+      ],
+      "alt": "An orange stick figure with one arm raised climbing a staircase built from stacked pale blue books, with a small flag on a pole and a four point sparkle to the right, flat colour with dark navy outlines.",
+      "redraw": "A simple human figure with one arm raised climbing a staircase made of stacked books, a small flag on a pole at the top step and a four point sparkle beside it, flat colour with a dark outline, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Public Life Goals"
+      ]
+    },
+    {
+      "key": "default-avatar-ic189",
+      "title": "Default Avatar · IC189",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic189.webp",
+      "sha256": "5e268e51ab374a581b2941c65d8c4e38ad7f59608900be98057a52adaca6a4e1",
+      "tags": [
+        "person",
+        "ic189"
+      ],
+      "alt": "A plain white head and shoulders silhouette centred on a mid grey square with a thin blue border, the usual stand in for a missing profile photo.",
+      "redraw": "A plain head and shoulders silhouette centred on a flat square panel, no facial detail, used as a stand in profile picture, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Social Access Login - Trello"
+      ]
+    },
+    {
+      "key": "flowered-hair-bun-ic338",
+      "title": "Flowered Hair Bun · IC338",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic338.webp",
+      "sha256": "d9caa88b0f64f6cbf6ea7b3493bf35e28979c1fa33e8f0fc964090be1edada02",
+      "tags": [
+        "person",
+        "ic338"
+      ],
+      "alt": "A cut out photo of the back of a dark hair bun dressed with a white jasmine garland and three red roses, photographic rather than drawn.",
+      "redraw": "The back of a dark hair bun dressed with a white jasmine garland and three red roses, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "GAJRA.Earth - Programs - GAJRAearthVOW"
+      ]
+    },
+    {
+      "key": "headset-profile-ic174",
+      "title": "Headset Profile · IC174",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic174.webp",
+      "sha256": "eb58b67f3e9b9bd79a244aa60bb8d91cac2db651a7eef8793709dbbf9036a53b",
+      "tags": [
+        "person",
+        "ic174"
+      ],
+      "alt": "A navy head in side profile wears an orange strap style virtual reality headset with a small square lens, with orange shoulders below and short teal lines beside it, drawn flat with no outline.",
+      "redraw": "A head shown in side profile wearing a strap style virtual reality headset with a small square lens on the temple, shoulders visible below, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Network Devices - Service Drones"
+      ]
+    },
+    {
+      "key": "headset-wearer-ic168",
+      "title": "Headset Wearer · IC168",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic168.webp",
+      "sha256": "36fbbd8506c14706eb8daed31e5e1967b504a9935607dcb090bc3ac1f5352c6c",
+      "tags": [
+        "person",
+        "ic168"
+      ],
+      "alt": "A navy head and shoulders in three quarter view wears a wide orange virtual reality headset, with small teal lines and orange marks floating beside the face, drawn flat with no outline.",
+      "redraw": "A head and shoulders figure in three quarter view wearing a wide visor style virtual reality headset, with a few small floating interface marks beside the face, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Network Devices - Service Drones"
+      ]
+    },
+    {
+      "key": "ledger-node-ic379",
+      "title": "Ledger Node · IC379",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic379.webp",
+      "sha256": "0ed4483a1346efc7744edcee9bb6fef17b2a27fcf0ea9b4b6962baa73a62d79b",
+      "tags": [
+        "person",
+        "ic379"
+      ],
+      "alt": "A round pale blue avatar of a person in a suit, with a small blue ledger table and a numeric display panel in front, cut from a larger diagram so an orange arrow tip is clipped at the left edge.",
+      "redraw": "A round avatar of a person in a suit with a small ledger table and a numeric display panel in front of them, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "The Aura Affinity - BlockChain"
+      ]
+    },
+    {
+      "key": "mind-full-of-apps-ic200",
+      "title": "Mind Full Of Apps · IC200",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic200.webp",
+      "sha256": "9b8d55fa91733a87a67f8a4a8c1bbf934815b0cba93c5549204b0eec318c20a0",
+      "tags": [
+        "person",
+        "ic200"
+      ],
+      "alt": "A black profile silhouette of a head with three coloured cogs inside it, and a scattered cloud of small colourful app cards, charts and message tiles floating above, joined by faint dashed lines.",
+      "redraw": "A head shown in profile as a solid silhouette with three interlocking cogs inside it, and a loose cloud of small app cards, charts and message tiles floating above the head connected by thin dashed lines, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Social Import - Import A Different Dataset"
+      ]
+    },
+    {
+      "key": "mind-map-head-ic094",
+      "title": "Mind Map Head · IC094",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic094.webp",
+      "sha256": "171a553f997ca6eda779045117a9913538786fb286b5f6c6b3ba24c67957f170",
+      "tags": [
+        "person",
+        "ic094"
+      ],
+      "alt": "A head in profile facing left drawn as a single blue outline, with the brain inside sketched as loose looping strokes in pink, yellow, green and blue.",
+      "redraw": "A head in profile facing left drawn as a single flowing outline, with the brain inside sketched as loose looping strokes in several colours, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences"
+      ]
+    },
+    {
+      "key": "person-running-with-briefcase-ic105",
+      "title": "Person Running With Briefcase · IC105",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic105.webp",
+      "sha256": "46d86bd2a72f7cd2619d96f0125e69f2db3cdc141f44f5074c749bf54a0d2cbe",
+      "tags": [
+        "person",
+        "ic105"
+      ],
+      "alt": "A solid black silhouette of a person mid stride running to the left while carrying a briefcase, drawn in a plain pictogram style with no outline or colour.",
+      "redraw": "A person running mid stride while carrying a briefcase, solid silhouette pictogram, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms"
+      ]
+    },
+    {
+      "key": "person-running-with-briefcase-ic133",
+      "title": "Person Running With Briefcase · IC133",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic133.webp",
+      "sha256": "4b47ec5223d619707bd45ee25646f1bfbe910d8509849adfb1ad6985561e2ea3",
+      "tags": [
+        "person",
+        "ic133"
+      ],
+      "alt": "A solid black pictogram silhouette of a person running while carrying a briefcase; the same figure as ic105 cut from another screen.",
+      "redraw": "A person running mid stride while carrying a briefcase, solid silhouette pictogram, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Multi-Stop Journey Planner"
+      ]
+    },
+    {
+      "key": "smart-glasses-face-ic099",
+      "title": "Smart Glasses Face · IC099",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic099.webp",
+      "sha256": "215fee2be62ed1ee7707f56ab55843b47fce275ff7edd58801ee88aef0f7c2a9",
+      "tags": [
+        "person",
+        "ic099"
+      ],
+      "alt": "A bold black and white line drawing of a round smiling face with solid black hair, wearing a wide rectangular visor across the eyes to suggest smart glasses.",
+      "redraw": "A smiling round face wearing a wide rectangular visor of smart glasses across the eyes, bold black line art, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms"
+      ]
+    },
+    {
+      "key": "smart-glasses-face-ic116",
+      "title": "Smart Glasses Face · IC116",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic116.webp",
+      "sha256": "cc26c36857ec925f5f3a82c693f319ebcd83ae84d2b1a7253ce28d43b4c96274",
+      "tags": [
+        "person",
+        "ic116"
+      ],
+      "alt": "A bold black and white line drawing of a round smiling face with solid black hair wearing a wide rectangular visor across the eyes; this is the same drawing as ic099 cut from another screen.",
+      "redraw": "A smiling round face wearing a wide rectangular visor of smart glasses across the eyes, bold black line art, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Gaze Tracking"
+      ]
+    },
+    {
+      "key": "waving-man-ic306",
+      "title": "Waving Man · IC306",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic306.webp",
+      "sha256": "9240d3b6e542f7c739107aae85dd47b2acba952a6227c99fdfa521f9173efeae",
+      "tags": [
+        "person",
+        "ic306"
+      ],
+      "alt": "A cartoon man with brown hair, a light blue shirt, red tie, dark belt and brown trousers, raising one hand in a wave, clean vector style with black outlines.",
+      "redraw": "A friendly cartoon man in a shirt and tie raising one hand in a wave, standing full body, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Avatar - Emotional Expression"
+      ]
+    },
+    {
+      "key": "earth-maps-globe-ic326",
+      "title": "Earth Maps Globe · IC326",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic326.webp",
+      "sha256": "5b002cfd2ead17260397c1b036b3cc87a6e5deeff0ee08b273a43362a4b361f8",
+      "tags": [
+        "place",
+        "ic326"
+      ],
+      "alt": "A thick black oval outline holding a rough solid black world map, with the words Earth Maps in grey type above it, plain outline and fill style.",
+      "redraw": "An oval globe outline holding a solid silhouette world map, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "GAJRA.Earth - Game"
+      ]
+    },
+    {
+      "key": "earth-with-aurora-ic344",
+      "title": "Earth With Aurora · IC344",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic344.webp",
+      "sha256": "84f5e1db53468533f807965dc3aab30c20b8e30f2d9de0f273d97f8636474a35",
+      "tags": [
+        "place",
+        "ic344"
+      ],
+      "alt": "A photograph of Earth from space with the day and night line down the middle and red and pink auroral arcs curling off the top right and bottom edges against black.",
+      "redraw": "Earth seen from space with the day and night line across it and red and pink auroral arcs curling off the limb, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "GAJRA.Earth - Programs - Music For Good 2025"
+      ]
+    },
+    {
+      "key": "globe-tile-ic281",
+      "title": "Globe Tile · IC281",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic281.webp",
+      "sha256": "e8c1d1c5537482d61274fcc5f9d5cd01b39d8d18cf06d797b4a040b4d6401143",
+      "tags": [
+        "place",
+        "ic281"
+      ],
+      "alt": "A rounded square tile in two blues speckled with tiny white stars, holding a deep blue sphere wrapped in three white swooping ribbon bands with a long shadow falling to the lower right; it closely resembles the Google Earth app tile, with a small pink curved arrow marker left in the bottom right corner.",
+      "redraw": "A deep blue sphere wrapped in three white swooping ribbon bands, sitting on a rounded square tile of lighter blue speckled with tiny stars, with a long flat shadow to the lower right, centred, square framing, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras - Crown"
+      ]
+    },
+    {
+      "key": "green-city-globe-ic377",
+      "title": "Green City Globe · IC377",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic377.webp",
+      "sha256": "df6a7385662bb40d154364ed3ce8b97877600cd5b116a1362703b3b7067dce9c",
+      "tags": [
+        "place",
+        "ic377"
+      ],
+      "alt": "A globe showing Africa in solid green, with a green city skyline, a wind turbine, trees and cloud shapes rising from its upper edge, drawn flat in shades of green only.",
+      "redraw": "A globe with a small city skyline, a wind turbine and trees rising from its upper edge, drawn in a single green, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "The Aura Affinity - Marketplace - Aura Cities and Developments"
+      ]
+    },
+    {
+      "key": "group-location-pin-ic102",
+      "title": "Group Location Pin · IC102",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic102.webp",
+      "sha256": "5216bfcfa76af6d7d0592d4f83a5725d75a6ab55778543450df7d5bdf32172d3",
+      "tags": [
+        "place",
+        "ic102"
+      ],
+      "alt": "A dark grey map pin with a round head containing a cluster of small black people silhouettes, sitting on a pale grey background with a soft drop shadow.",
+      "redraw": "A map pin with a round head containing a cluster of people silhouettes, solid dark grey, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms"
+      ]
+    },
+    {
+      "key": "group-location-pin-ic127",
+      "title": "Group Location Pin · IC127",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic127.webp",
+      "sha256": "5036110acaa4b20a3970e7caaaa5efe8355079f7a13639848de7af43487b9d49",
+      "tags": [
+        "place",
+        "ic127"
+      ],
+      "alt": "A dark grey map pin with a round head containing a cluster of small black people silhouettes on a pale background; the same pin as ic102 cut from another screen.",
+      "redraw": "A map pin with a round head containing a cluster of people silhouettes, solid dark grey, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Nearby Friends"
+      ]
+    },
+    {
+      "key": "hotel-traveller-ic368",
+      "title": "Hotel Traveller · IC368",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic368.webp",
+      "sha256": "7024da77db53d42317ded4090f479645b3800430a0d8c46e6ecd255becf74240",
+      "tags": [
+        "place",
+        "ic368"
+      ],
+      "alt": "A solid black silhouette of a man in a suit and tie holding a briefcase beside a wheeled suitcase, standing in front of a multi storey building marked HOTEL.",
+      "redraw": "A traveller in a suit holding a briefcase beside a wheeled suitcase, standing in front of a multi storey hotel building, solid silhouette, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "The Aura Affinity - Marketplace - Aura Accommodation"
+      ]
+    },
+    {
+      "key": "house-row-ic262",
+      "title": "House Row · IC262",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic262.webp",
+      "sha256": "05d2b96ca27bbb1b8163ccf7a109e22a4521b005b8b8edabfcf27d49fd58cd6e",
+      "tags": [
+        "place",
+        "ic262"
+      ],
+      "alt": "A flat wide mark showing three houses joined at their gables, the roofs and walls in lime green with dark teal doors and windows, small green oval and half circle shapes above the rooflines that read as people, and a dark teal ground line beneath.",
+      "redraw": "Three houses joined in a row by their rooflines, each with a door and windows, small rounded shapes above the roofs suggesting people, all standing on a single ground line, wide horizontal composition, centred, lime green with dark teal details, transparent background, readable at small sizes. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Timelines - Community"
+      ]
+    },
+    {
+      "key": "lagoon-precinct-ic315",
+      "title": "Lagoon Precinct · IC315",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic315.webp",
+      "sha256": "bb4f178e4f92832ebe030ed97ca8a55f82290449eab1ab74185965db654dc120",
+      "tags": [
+        "place",
+        "ic315"
+      ],
+      "alt": "An isometric illustration of a long curved building with a green roof set behind a round blue lagoon edged with sand, striped beach umbrellas and lounge chairs at the front and blue and gold glass towers rising behind.",
+      "redraw": "An isometric curved building with a green roof behind a round blue lagoon with sand, beach umbrellas and glass towers behind, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Mind Palace - Map Resorts and Nature"
+      ]
+    },
+    {
+      "key": "logistics-location-ic374",
+      "title": "Logistics Location · IC374",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic374.webp",
+      "sha256": "2cbf53a4befc3e7d48b682144ae6624eebcf695b3526ccf5d10fe6a4f6c7ff11",
+      "tags": [
+        "place",
+        "ic374"
+      ],
+      "alt": "Two blue sketch elements side by side: a figure holding a board lettered LOGISTICS above their head, and a rounded map pin with LOCATION lettered under it.",
+      "redraw": "A person holding a sign board above their head beside a rounded map location pin, two elements side by side, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "The Aura Affinity - Marketplace - Aura Event Management"
+      ]
+    },
+    {
+      "key": "market-stall-ic367",
+      "title": "Market Stall · IC367",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic367.webp",
+      "sha256": "9c5dc1426db0241e78dd28b92c671693ef231501b3abbd792c754d33e01396ad",
+      "tags": [
+        "place",
+        "ic367"
+      ],
+      "alt": "A flat vector shopfront with a red and white striped awning and a sign reading MARKET, sitting on a bright cyan tile and ringed by a dashed line carrying a gold dollar coin, a red target, a red play button and a yellow lightbulb, with small clouds above.",
+      "redraw": "A small market stall shopfront with a striped awning, ringed by a dashed circle carrying a coin, a target, a play button and a lightbulb, centred in a square frame, flat colour tile, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "The Aura Affinity - Marketplace"
+      ]
+    },
+    {
+      "key": "marketplace-stall-ic058",
+      "title": "Marketplace Stall · IC058",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic058.webp",
+      "sha256": "03cc37d31a479fee7b953b8baf35747c8188056be95412f667c5e10eb93fc0f6",
+      "tags": [
+        "place",
+        "ic058"
+      ],
+      "alt": "A flat vector shopfront with an orange and white striped awning, a MARKET sign board, glass windows and a door, on a cyan sky with clouds, a gold dollar coin, a lightbulb, a target and a play button floating around it.",
+      "redraw": "A small market shopfront with a striped awning, a MARKET sign board, glass windows and a door, with a coin, a lightbulb and a target floating around it, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "QuickStart Aura"
+      ]
+    },
+    {
+      "key": "mind-palace-man-ic308",
+      "title": "Mind Palace Man · IC308",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic308.webp",
+      "sha256": "3402578b8d8d28d61bb6c3533f6fdceec787d6bf6b9e379da7143b4e2c3a65dc",
+      "tags": [
+        "place",
+        "ic308"
+      ],
+      "alt": "A man in a dark suit and tie with both hands raised palms forward, standing in front of a large blue line drawn mansion with towers and rows of windows, retro comic print style in blues, teal and black.",
+      "redraw": "A man in a suit with both hands raised palms forward, standing in front of a large mansion facade with towers and many windows, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Mind Palace"
+      ]
+    },
+    {
+      "key": "mind-palace-man-small-ic309",
+      "title": "Mind Palace Man Small · IC309",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic309.webp",
+      "sha256": "5a7822a7671350fc73094a02ebc05e2f893f50f667e85fd5b1db46f93af6e400",
+      "tags": [
+        "place",
+        "ic309"
+      ],
+      "alt": "The same picture as ic308 at a smaller size: a suited man with both hands raised in front of a blue line drawn mansion, retro comic print style in blues and black.",
+      "redraw": "A man in a suit with both hands raised palms forward, standing in front of a large mansion facade with towers and many windows, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Mind Palace - Load Sample Mind Palace"
+      ]
+    },
+    {
+      "key": "room-floor-plan-ic054",
+      "title": "Room Floor Plan · IC054",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic054.webp",
+      "sha256": "0c8fc9b0a35612ea89163ea9a8590331102beb2ecfb53a066c36a626d2e51cae",
+      "tags": [
+        "place",
+        "ic054"
+      ],
+      "alt": "A small three dimensional cutaway floor plan of an office suite with partition walls, desks, office chairs and a meeting table, drawn at an isometric angle in grey, white and yellow.",
+      "redraw": "A three dimensional cutaway floor plan of a small office suite with partition walls, desks, chairs and a meeting table, seen from an isometric angle, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Mind Palace - Map Your Home and Office"
+      ]
+    },
+    {
+      "key": "route-map-ic219",
+      "title": "Route Map · IC219",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic219.webp",
+      "sha256": "178c35ad940e5855c4ec24ec76105c5249c3ca5b280c16a3cc2c59f0b16386eb",
+      "tags": [
+        "place",
+        "ic219"
+      ],
+      "alt": "A folded paper map in blue and green with a red dashed route winding across it and four round gold markers numbered one to four, drawn flat with soft shading in the folds.",
+      "redraw": "A folded paper map tilted slightly, land and water in two tones, a dashed route winding across it, and four round numbered markers sitting along the route, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Travel Plans"
+      ]
+    },
+    {
+      "key": "two-houses-ic314",
+      "title": "Two Houses · IC314",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic314.webp",
+      "sha256": "a97ba87e3553d753296759c9c506a4f02a775c78a1048c0aa6260b156f49a9fc",
+      "tags": [
+        "place",
+        "ic314"
+      ],
+      "alt": "Two overlapping houses drawn in loose brush outlines: red roofs, yellow and orange walls and a green ground line, with windows and doors left as white gaps.",
+      "redraw": "Two overlapping simple houses drawn in loose brush outlines with windows and a door, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Mind Palace - Map Real Estate"
+      ]
+    },
+    {
+      "key": "connected-crowd-ic247",
+      "title": "Connected Crowd · IC247",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic247.webp",
+      "sha256": "d74dc2a0ca2a2629ad003968a0b5933509cc50ed9fb460f8164eb34d8574c598",
+      "tags": [
+        "social",
+        "ic247"
+      ],
+      "alt": "A wide flat illustration: six dark navy silhouetted heads and shoulders with hands raised, each head marked with a lime green dot, and above them a network of thin lines linking small green, teal and navy symbols for a phone, an envelope, a laptop, a lightbulb, a gear, a chart and a cloud.",
+      "redraw": "A row of six people shown as flat silhouettes from behind with their hands raised, and above them a network of thin connecting lines linking small symbols for a phone, an envelope, a laptop, a lightbulb, a gear, a bar chart and a cloud, wide horizontal composition, subject centred, transparent background, clear at small sizes. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Timelines - Learning"
+      ]
+    },
+    {
+      "key": "crowdfunding-ic097",
+      "title": "Crowdfunding · IC097",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic097.webp",
+      "sha256": "d096b2d60aa5ec4569dd1d9fe382c19f2ec4acdc5aa8e134c35af4e9f70c1c65",
+      "tags": [
+        "social",
+        "ic097"
+      ],
+      "alt": "A flat vector illustration of four hands rising from a teal bar chart holding green banknotes, with a separate hand holding a yellow lit light bulb, and the word CROWDFUNDING set in dark blue on the left.",
+      "redraw": "Four hands rising from behind a bar chart holding folded banknotes, with one more hand above holding a lit light bulb, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Advertising Options - Crowdfunding"
+      ]
+    },
+    {
+      "key": "endorsement-bubble-ic038",
+      "title": "Endorsement Bubble · IC038",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic038.webp",
+      "sha256": "be8308e52f7f7cdda3c8ce31134ecfa96da2e5ff6d12cec27c7b6c2260676708",
+      "tags": [
+        "social",
+        "ic038"
+      ],
+      "alt": "A teal oval speech bubble holding a thumbs up hand in pale orange with a purple sleeve, with a yellow figure on the left and a pink figure on the right standing below it, drawn as a flat sticker with heavy black outlines.",
+      "redraw": "A rounded speech bubble containing a thumbs up hand with a cuffed sleeve, with two simple standing figures below it in two different colours, flat sticker style with heavy outlines, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms",
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Recomendations"
+      ]
+    },
+    {
+      "key": "heart-of-connections-ic328",
+      "title": "Heart Of Connections · IC328",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic328.webp",
+      "sha256": "e849591553c95bd077c211aa5a7db9e4c7c1358e550643dc11edd62fd7fe8a72",
+      "tags": [
+        "social",
+        "ic328"
+      ],
+      "alt": "A hand drawn heart outline in pink with a pale teal line offset behind it, holding a faint ring of small gold figures joined around a gold centre disc.",
+      "redraw": "A hand drawn heart outline holding a ring of small linked figures around a central disc, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "GAJRA.Earth - Game"
+      ]
+    },
+    {
+      "key": "invisible-disability-sign-ic110",
+      "title": "Invisible Disability Sign · IC110",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic110.webp",
+      "sha256": "a9243fca028c295ffd936921675dffdfa91aca2fb90d243e0629b742f3eea4fd",
+      "tags": [
+        "social",
+        "ic110"
+      ],
+      "alt": "A blue square sign with a white standing person pictogram at the top, a light blue curved symbol beneath it, and the line not every disability is visible in small white and light blue text; a small pink watermark arrow sits in the bottom right corner.",
+      "redraw": "A white standing person pictogram above a simple curved accessibility symbol on a solid blue square sign, with a short caption line beneath, centred in a square frame, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms"
+      ]
+    },
+    {
+      "key": "membership-badge-ic056",
+      "title": "Membership Badge · IC056",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic056.webp",
+      "sha256": "52f2383e5d5d643a63a45ca94266338f9b777716af4107a503ff4513891e7765",
+      "tags": [
+        "social",
+        "ic056"
+      ],
+      "alt": "A round badge with an orange radiating background and a grey rim, three white silhouetted people at the centre, a small plus sign in a circle at their lower right and the word MEMBERSHIP in white capitals beneath.",
+      "redraw": "A round badge with three silhouetted people at the centre, a small plus sign in a circle beside them and the word MEMBERSHIP in capitals beneath, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "GAJRA.Earth - Membership",
+        "GAJRA.Earth - Vision"
+      ]
+    },
+    {
+      "key": "membership-badge-ic380",
+      "title": "Membership Badge · IC380",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic380.webp",
+      "sha256": "ce711e35ada71ec55873236d403e680d5e7e9922fd4b19605fa07dc7696de45a",
+      "tags": [
+        "social",
+        "ic380"
+      ],
+      "alt": "A round gold and orange badge with faceted rays and a grey rim, carrying three white person silhouettes, a white circled plus sign and the word MEMBERSHIP.",
+      "redraw": "Three overlapping person silhouettes with a small circled plus sign, set on a round badge with faceted rays, centred in a square frame, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "The Aura Affinity - Membership"
+      ]
+    },
+    {
+      "key": "sponsorship-badge-ic098",
+      "title": "Sponsorship Badge · IC098",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic098.webp",
+      "sha256": "f6d72b3507c6aedd5a9288835cdb0c68483aa423d0bc76c4dcb782e341bcf51c",
+      "tags": [
+        "social",
+        "ic098"
+      ],
+      "alt": "A round black badge with two forearms gripping each other in a solidarity clasp drawn as white line art, and the word SPONSORSHIP in white capitals across the lower half.",
+      "redraw": "Two forearms clasped in a solidarity grip inside a round badge, high contrast black and white, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Advertising Options - Sponsorships"
+      ]
+    },
+    {
+      "key": "vote-earth-badge-ic345",
+      "title": "Vote Earth Badge · IC345",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic345.webp",
+      "sha256": "2945ee58c0b1f5cb5dd2d70917cd7d4eb7944feae18b999023ab3b5f273f97ed",
+      "tags": [
+        "social",
+        "ic345"
+      ],
+      "alt": "A square poster in dark teal with cream capitals reading VOTE! EARTH, the letter O replaced by a small blue and green globe, over faint pale rays.",
+      "redraw": "A square campaign badge reading VOTE! EARTH in cream capitals on a dark teal tile, with a small blue and green globe standing in for the letter O and faint rays radiating behind, centred in a square frame, flat colour, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "GAJRA.Earth - Programs - Proposing the First Global Vote"
+      ]
+    },
+    {
+      "key": "alert-dot-ic069",
+      "title": "Alert Dot · IC069",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic069.webp",
+      "sha256": "c2d64eb3a8c3623cdda75731291236e2378181861e11dd064cf03d858f36ab41",
+      "tags": [
+        "system",
+        "ic069"
+      ],
+      "alt": "A solid red circle with a white exclamation mark centred in it, flat with no outline or shading.",
+      "redraw": "A solid filled circle with an exclamation mark knocked out of the centre in white, flat and unshaded, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "QuickStart Aura - SiteMap"
+      ]
+    },
+    {
+      "key": "assistant-bot-ic108",
+      "title": "Assistant Bot · IC108",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic108.webp",
+      "sha256": "fd6252aa3bee321f3de6b934338d0dca91536ee265fee5c0912741b09a463863",
+      "tags": [
+        "system",
+        "ic108"
+      ],
+      "alt": "A flat illustration of a grey robot head with two yellow tipped antennae and cyan eyes, set inside a pale mint speech bubble, with a dark grey headset and red ear cups drawn over the top.",
+      "redraw": "A friendly robot head with two antennae and glowing eyes inside a speech bubble, wearing a headset with a microphone, flat shapes, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms"
+      ]
+    },
+    {
+      "key": "blue-hub-orb-ic175",
+      "title": "Blue Hub Orb · IC175",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic175.webp",
+      "sha256": "3bcf73273f93e42b2ff529e5a304d5b343841799c50bab47b47c015ca28f8dda",
+      "tags": [
+        "system",
+        "ic175"
+      ],
+      "alt": "A glowing blue orb made of concentric rings around a dark navy core, with two small orange dots on the upper right ring and a soft glow at the edge.",
+      "redraw": "A glowing orb built from concentric rings around a dark core, with two small accent dots on one ring and a soft outer glow, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Network Devices - Service Drones"
+      ]
+    },
+    {
+      "key": "board-on-legs-ic158",
+      "title": "Board On Legs · IC158",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic158.webp",
+      "sha256": "fc03e5abcd7a5ea8a5a75b4e1f5ffff45159ab14f1ef44e89ee68b901b83712b",
+      "tags": [
+        "system",
+        "ic158"
+      ],
+      "alt": "A solid dark teal silhouette of a rectangle with a short post on top and two legs below, with no detail to confirm what it is, so it reads as a small board, easel or signboard.",
+      "redraw": "A simple solid silhouette of a rectangular board standing on two legs with a short post rising from its top edge, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Nearby Opportunities"
+      ]
+    },
+    {
+      "key": "brain-bulb-ic153",
+      "title": "Brain Bulb · IC153",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic153.webp",
+      "sha256": "3b6e6de2d46cf414eb1e228b757c92113c068153410ca28e52d53bec133e1884",
+      "tags": [
+        "system",
+        "ic153"
+      ],
+      "alt": "A brain sits on top of a lightbulb with a ribbed screw base and a short stem below, drawn in solid black line art on white with no other colour.",
+      "redraw": "A brain sitting on top of a lightbulb with a ribbed screw base, drawn as a single bold silhouette, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Nearby Opportunities"
+      ]
+    },
+    {
+      "key": "bucket-list-ic180",
+      "title": "Bucket List · IC180",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic180.webp",
+      "sha256": "b0d583cce92870afe83f00fa8c8bc81713c2684d2c6772cee4fb80d3205bbabb",
+      "tags": [
+        "system",
+        "ic180"
+      ],
+      "alt": "A black metal bucket with a swing handle and banded rim carries the words My Bucket List in white chalk style handwriting across its front, rendered as a photographic cut out.",
+      "redraw": "A metal bucket with a swing handle and a banded rim, seen straight on, with short handwritten chalk style words across the front, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web"
+      ]
+    },
+    {
+      "key": "face-detection-ic101",
+      "title": "Face Detection · IC101",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic101.webp",
+      "sha256": "88a4d98e3d93ad1fb45e4f12ab1e249ccef306cacab61e2d9252c11f85b17a2c",
+      "tags": [
+        "system",
+        "ic101"
+      ],
+      "alt": "A grey outline drawing of a smiling face framed by four corner brackets like a camera focus box, with small square code blocks and the digits 0 and 1 above the head.",
+      "redraw": "A smiling outline face framed by four camera focus corner brackets, with small square code blocks and binary digits above the head, thin grey line art, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms"
+      ]
+    },
+    {
+      "key": "face-detection-labelled-ic117",
+      "title": "Face Detection Labelled · IC117",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic117.webp",
+      "sha256": "9e07b1b7154c1a96b75f139f2c369cc8d766580fc91d27158edc0d6681965d70",
+      "tags": [
+        "system",
+        "ic117"
+      ],
+      "alt": "A grey outline face inside four camera focus corner brackets with code blocks above, the same drawing as ic101 but with the caption face detection cropped along the bottom edge.",
+      "redraw": "A smiling outline face framed by four camera focus corner brackets, with small square code blocks above the head and a short caption underneath, thin grey line art, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Face Recognition"
+      ]
+    },
+    {
+      "key": "favourites-folder-ic205",
+      "title": "Favourites Folder · IC205",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic205.webp",
+      "sha256": "e4c3f230a763ff810deff6f3614d2895fb998dfc4d644ba984892b9fc3f3e1c2",
+      "tags": [
+        "system",
+        "ic205"
+      ],
+      "alt": "A glossy gold folder tilted forward with a red love heart and a dark pen resting on it, and blue and white pages showing behind, drawn with soft shading in an older three dimensional desktop style.",
+      "redraw": "A folder tilted forward with a love heart and a pen resting on its face and pages showing behind it, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Social Web - Favorites Lists"
+      ]
+    },
+    {
+      "key": "idea-burst-ic151",
+      "title": "Idea Burst · IC151",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic151.webp",
+      "sha256": "e3d8c3f6d217a1725167573e5ec5356b0a2ad06421c3c4e9a4b338f2cebd56d0",
+      "tags": [
+        "system",
+        "ic151"
+      ],
+      "alt": "A brain drawn in thin black line sits inside a heavy black lightbulb outline with thick rounded rays in pink, red, orange and purple fanning out around it, and a stray line of black text is cropped into the top of the cell.",
+      "redraw": "A brain drawn in thin line work inside a bold lightbulb outline, with thick rounded rays fanning out around the top in several colours, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Nearby Opportunities"
+      ]
+    },
+    {
+      "key": "invisible-disability-sign-ic149",
+      "title": "Invisible Disability Sign · IC149",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic149.webp",
+      "sha256": "8c34c63e085f511eab557574ca51392ac046176ad1ac728f1149c0fda5f96de5",
+      "tags": [
+        "system",
+        "ic149"
+      ],
+      "alt": "A deep blue square sign shows a white standing figure with a lighter blue wheelchair symbol behind and below it, above small caption text reading not every disability is visible.",
+      "redraw": "A square signage panel with a solid background, a standing human figure in the upper half and a lighter wheelchair symbol behind and below it, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Differently Abled"
+      ]
+    },
+    {
+      "key": "robot-assistant-ic145",
+      "title": "Robot Assistant · IC145",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic145.webp",
+      "sha256": "d668ff8cffd2ea4be0c2acc56e4fee42a7a6cda4a170fc9a08a867c5949ff643",
+      "tags": [
+        "system",
+        "ic145"
+      ],
+      "alt": "A grey robot head with cyan eyes and two small antennae sits inside a pale blue speech bubble and wears a black over-ear headset with a boom microphone, drawn as flat vector shapes with rounded corners.",
+      "redraw": "A robot head with round glowing eyes and two short antennae, wearing an over-ear headset with a boom microphone, sitting inside a rounded speech bubble, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Personal Assistant"
+      ]
+    },
+    {
+      "key": "settings-folder-ic090",
+      "title": "Settings Folder · IC090",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic090.webp",
+      "sha256": "68a8f96bb6fbdf735c4343b3a54297284ecc9d0d96f574a133c52e7b76ce98c8",
+      "tags": [
+        "system",
+        "ic090"
+      ],
+      "alt": "A tan manila folder standing open with a large silver three dimensional cog in front of it, the cog hub hollow so the folder shows through, drawn in a glossy desktop icon style.",
+      "redraw": "A manila folder standing open with a large metal cog in front of it, the cog hub hollow so the folder shows through, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences"
+      ]
+    },
+    {
+      "key": "small-blue-hub-ic165",
+      "title": "Small Blue Hub · IC165",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic165.webp",
+      "sha256": "a3eaeded2a2dc82f90f2165d6be50d14f8d4dac050aff7818d40c2c7e383a595",
+      "tags": [
+        "system",
+        "ic165"
+      ],
+      "alt": "A small glowing blue disc with concentric rings, a dark navy centre and one orange dot, cut out at about 28 pixels so the detail is blurry and hard to read.",
+      "redraw": "A glowing circular hub made of concentric rings around a dark core, with one bright accent dot on the outer ring, centred in a square frame, transparent background, app icon readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Network Devices"
+      ]
+    },
+    {
+      "key": "smart-home-ic107",
+      "title": "Smart Home · IC107",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic107.webp",
+      "sha256": "8153664adc5879b51056adf5e1274a9b0c261a91e887167e0e8cd504f5507443",
+      "tags": [
+        "system",
+        "ic107"
+      ],
+      "alt": "A light blue filled circle with a white house shape at the centre, and inside the house a blue branching circuit pattern drawn like a tree with small round nodes at the tips.",
+      "redraw": "A house outline containing a branching circuit board pattern shaped like a tree with round nodes at the branch tips, white on a filled circle, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms"
+      ]
+    },
+    {
+      "key": "smart-home-ic141",
+      "title": "Smart Home · IC141",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic141.webp",
+      "sha256": "ffc4a47e834563ee659a9823b88230861305cf301ad157e454ffe4ce1f1a3935",
+      "tags": [
+        "system",
+        "ic141"
+      ],
+      "alt": "A light blue circle with a white house at the centre and a blue branching circuit tree inside the house; the same badge as ic107 cut from another screen.",
+      "redraw": "A house outline containing a branching circuit board pattern shaped like a tree with round nodes at the branch tips, white on a filled circle, centred in a square frame, transparent background, readable as an app icon at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - System Preferences - Algorithms - Home Automation"
+      ]
+    },
+    {
+      "key": "stopwatch-ic282",
+      "title": "Stopwatch · IC282",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic282.webp",
+      "sha256": "d8e871c926a5467ec67965635dad7148809d47225300011b27745fec60654f77",
+      "tags": [
+        "system",
+        "ic282"
+      ],
+      "alt": "A grey and white stopwatch inside a rounded square with a dark outline, the face showing a grey bezel, a short stem and crown at twelve, four small tick marks and two hands pointing up and to the lower right.",
+      "redraw": "A stopwatch with a short stem and crown at the top, a grey bezel, four tick marks and two hands, set inside a rounded square with a dark outline, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras - Crown"
+      ]
+    },
+    {
+      "key": "stopwatch-soft-ic283",
+      "title": "Stopwatch Soft · IC283",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic283.webp",
+      "sha256": "d5c9430a0c1eb0ac2f8f602f26a21c91693146aae76cfbc51e6f74abb8ff18b8",
+      "tags": [
+        "system",
+        "ic283"
+      ],
+      "alt": "The same grey and white stopwatch in a dark outlined rounded square as the previous cell, but softer and more blurred, with the bezel, stem, tick marks and two hands all slightly smeared.",
+      "redraw": "A stopwatch with a short stem and crown at the top, a grey bezel, four tick marks and two hands, set inside a rounded square with a dark outline, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Chakras - Crown"
+      ]
+    },
+    {
+      "key": "two-gears-ic248",
+      "title": "Two Gears · IC248",
+      "kind": "sprite",
+      "sourcePath": "assets/icons/lib/ic248.webp",
+      "sha256": "74de90d868794b30a1301911e6fa97bc94fb6521ea0976a3b26eddfd0cc15792",
+      "tags": [
+        "system",
+        "ic248"
+      ],
+      "alt": "Two toothed gears overlapping on the diagonal, the upper one dark navy and the lower one bright cyan, drawn as flat solid shapes with open hubs and a soft blur from being scaled up.",
+      "redraw": "Two interlocking toothed gears set on a diagonal, the upper one dark navy and the lower one bright cyan, each with an open circular hub, centred in a square frame, transparent background, readable at 48 pixels. {STYLE}",
+      "screens": [
+        "Aura Menu - Aura Menu CK - Timelines - Learning"
+      ]
+    }
+  ]
+}
