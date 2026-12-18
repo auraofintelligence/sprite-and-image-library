@@ -1,0 +1,246 @@
+{
+  "key": "marriages",
+  "version": 1,
+  "collection": "Global Group Marriages",
+  "project": "global-group-marriages",
+  "source": "global-group-marriages",
+  "commit": "ebfcbcc29370bc2a9b363859a6bf0d4fde780318",
+  "webroot": "",
+  "evidence": "README.md",
+  "licence": "LICENSE",
+  "credit": "Based on global-group-marriages by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/global-group-marriages\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "relationships",
+    "family"
+  ],
+  "style": "Follow the framing and palette of the Global Group Marriages collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "hero-constellations",
+      "title": "Constellations",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-constellations.webp",
+      "sha256": "8e2fd2ce888f2f79ab406ee787d7042b578890523d8825847a975ed9b56232cc",
+      "tags": [
+        "hero",
+        "constellations"
+      ],
+      "alt": "Concept artwork looking across connected homes and gardens as adults move naturally between shared family spaces at dusk."
+    },
+    {
+      "key": "hero-country-australia",
+      "title": "Country australia",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-country-australia.webp",
+      "sha256": "b4d88e55c6fe62c713ea72d82991b701c8b2f68a1768204241afd5d5aaac91f6",
+      "tags": [
+        "hero",
+        "country",
+        "australia"
+      ],
+      "alt": "Concept artwork of a diverse adult family beside a contemporary Australian coastal home and civic landscape."
+    },
+    {
+      "key": "hero-country-canada",
+      "title": "Country canada",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-country-canada.webp",
+      "sha256": "f6e5ce97aad7acc31535c3994b12c97938f835356ae3ab45fdfd895dc193e29e",
+      "tags": [
+        "hero",
+        "country",
+        "canada"
+      ],
+      "alt": "Concept artwork of a diverse adult family in a timber home beside a Canadian city, lake and northern landscape."
+    },
+    {
+      "key": "hero-country-netherlands",
+      "title": "Country netherlands",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-country-netherlands.webp",
+      "sha256": "4797468f3b56b8f3f06c08eadab796695a55fb6d99bc696d01c586e4aa83ed9c",
+      "tags": [
+        "hero",
+        "country",
+        "netherlands"
+      ],
+      "alt": "Concept artwork of a multi-adult family beside a warm canal home, bicycles and a contemporary Dutch civic landscape."
+    },
+    {
+      "key": "hero-country-new-zealand",
+      "title": "Country new zealand",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-country-new-zealand.webp",
+      "sha256": "e4c786cd4431aa2e95dbff18ecdf4983356d804ed6ebf3a32cee38c9d83eb103",
+      "tags": [
+        "hero",
+        "country",
+        "new",
+        "zealand"
+      ],
+      "alt": "Concept artwork of a multi-adult family between a warm New Zealand home, ocean and green mountain landscape."
+    },
+    {
+      "key": "hero-country-south-africa",
+      "title": "Country south africa",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-country-south-africa.webp",
+      "sha256": "06eb6b614ce7df76ee9831487906c5a908b24f135329847e7b9083d11fb58ba6",
+      "tags": [
+        "hero",
+        "country",
+        "south",
+        "africa"
+      ],
+      "alt": "Concept artwork of a multi-generational adult family in a South African courtyard with city, coast and highveld landscapes."
+    },
+    {
+      "key": "hero-country-united-states",
+      "title": "Country united states",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-country-united-states.webp",
+      "sha256": "31d622f7fb6f252dbe5d2641cb63a7ca700e7950b1d769c5b14b7cadcc5c4a91",
+      "tags": [
+        "hero",
+        "country",
+        "united",
+        "states"
+      ],
+      "alt": "Concept artwork of a diverse multi-adult family across several American homes, cities and landscapes."
+    },
+    {
+      "key": "hero-framework",
+      "title": "Framework",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-framework.webp",
+      "sha256": "cd4df40b8fdf719be3b93768a0d11170b47bd3e1785586673db5129c46768d08",
+      "tags": [
+        "hero",
+        "framework"
+      ],
+      "alt": "Concept artwork of several adults weaving colourful fabric together around a household table while children play nearby."
+    },
+    {
+      "key": "hero-gajra-earth",
+      "title": "Gajra earth",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-gajra-earth.webp",
+      "sha256": "0ac702be777aa8833ee076a8895c757ff43359f06deae9bccf068a4329f452c3",
+      "tags": [
+        "hero",
+        "gajra",
+        "earth"
+      ],
+      "alt": "Concept artwork of a diverse multi-adult family weaving a real flower garland together in a planetary garden at sunrise."
+    },
+    {
+      "key": "hero-home",
+      "title": "Global Group Marriages overview",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-home.webp",
+      "sha256": "0457eafc058799c274405e518f201ab87fc2826dae1a2f6000039201ef28da95",
+      "tags": [
+        "hero",
+        "home"
+      ],
+      "alt": "Concept artwork of a loving multi-adult family and children gathering at a circular coastal home at sunrise."
+    },
+    {
+      "key": "hero-household-lab",
+      "title": "Household lab",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-household-lab.webp",
+      "sha256": "93d8a8dc1833a3b43a05e4f5a36ae84948b6ea8069c607f7e7b8dee00708f10c",
+      "tags": [
+        "hero",
+        "household",
+        "lab"
+      ],
+      "alt": "Concept artwork of adults around a table with notebooks, choice cards and a warm model of a shared home."
+    },
+    {
+      "key": "hero-possible-futures",
+      "title": "Possible futures",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-possible-futures.webp",
+      "sha256": "7a4c3b0d6c82ff39d63a4b37968ad3f183cc4f74901696658785ada4ccc16147",
+      "tags": [
+        "hero",
+        "possible",
+        "futures"
+      ],
+      "alt": "Concept artwork showing one multi-adult family sharing care, work and everyday life across the connected rooms of a warm home."
+    },
+    {
+      "key": "hero-research-method",
+      "title": "Research method",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-research-method.webp",
+      "sha256": "dbe462f2fc75ec8f33a19f956e75dd4017ddec40dacb67ba31d0289348b582fd",
+      "tags": [
+        "hero",
+        "research",
+        "method"
+      ],
+      "alt": "Concept artwork of a luminous library table with source books, world maps, notes and dated research receipts."
+    },
+    {
+      "key": "hero-sovereignty-care",
+      "title": "Sovereignty care",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-sovereignty-care.webp",
+      "sha256": "aa8634f657215848ffe36a09d24ac805979d4a4e3bed719207807be5f6caea8c",
+      "tags": [
+        "hero",
+        "sovereignty",
+        "care"
+      ],
+      "alt": "Concept artwork of adults at an open round table, each warmly lit and connected without hierarchy."
+    },
+    {
+      "key": "hero-un-of-love",
+      "title": "Un of love",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-un-of-love.webp",
+      "sha256": "fd9c63a9affe3f10d3b11822696caf472a59dc7d73162cc9c7b8d8a1ceee0afa",
+      "tags": [
+        "hero",
+        "un",
+        "of",
+        "love"
+      ],
+      "alt": "Concept artwork of adult women and men from many cultures gathered as one loving family in a circular world pavilion, with no official emblems."
+    },
+    {
+      "key": "hero-why-now",
+      "title": "Why now",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-why-now.webp",
+      "sha256": "b624886cd536efd2976f3107b9cf81c114373c8fc0965335c2d7484074af462c",
+      "tags": [
+        "hero",
+        "why",
+        "now"
+      ],
+      "alt": "Concept artwork of adults considering family life beside a city, home and changing climate at dawn."
+    },
+    {
+      "key": "hero-world-atlas",
+      "title": "World atlas",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-world-atlas.webp",
+      "sha256": "0b36e0d60b2466d34054eb2ed61b2fe0cd22095c354875ec638a9168a733b179",
+      "tags": [
+        "hero",
+        "world",
+        "atlas"
+      ],
+      "alt": "Concept artwork of an illuminated world map, civic landscapes and open legal source books."
+    }
+  ],
+  "edition": 2
+}

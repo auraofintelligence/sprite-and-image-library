@@ -25,6 +25,8 @@ def main():
     search=commands.add_parser('search')
     search.add_argument('terms',nargs='*')
     search.add_argument('--kind',choices=['sprite','sheet','art'])
+    search.add_argument('--latest',action='store_true',help='Only the most recent library batch')
+    search.add_argument('--sort',choices=['name','latest','project','collection','pages','sheet','largest','smallest','bytes'])
     search.add_argument('--json',action='store_true')
     for name in ['show','copy','where']:
         command=commands.add_parser(name)
@@ -48,10 +50,24 @@ def main():
     if args.cmd=='search':
         terms=normalise(' '.join(args.terms)).split()
         results=[]
+        latest=max(a['edition'] for a in assets)
         for a in assets:
+            if args.latest and a['edition']!=latest:continue
             if args.kind and args.kind!=a['kind']:continue
             fields=[a.get(k) for k in ('title','id','collection','tags','alt','uses','pages','project','sheet','file','source','sha256','screens')]
             if all(t in normalise(fields) for t in terms):results.append(a)
+        keys={
+            'name':lambda a:a['title'].casefold(),
+            'latest':lambda a:-a['edition'],
+            'project':lambda a:a['project'].casefold(),
+            'collection':lambda a:a['collection'].casefold(),
+            'pages':lambda a:-len(a['pages']),
+            'sheet':lambda a:(a.get('sheet',a['id']),a.get('cell',0)),
+            'largest':lambda a:-a['width']*a['height'],
+            'smallest':lambda a:a['width']*a['height'],
+            'bytes':lambda a:a['bytes'],
+        }
+        if args.sort:results.sort(key=keys[args.sort])
         if args.json:print(json.dumps(results,indent=2))
         else:
             for a in results:print(a['id'],a['title'],a['width'],'x',a['height'],len(a['pages']),'pages')
@@ -59,12 +75,13 @@ def main():
     if args.cmd=='verify':
         if len(known)!=len(assets) or len(by_id)!=len(assets):fail('Duplicate IDs or bytes')
         for a in assets:
+            if a['bytes']!=(ROOT/a['file']).stat().st_size or not isinstance(a['edition'],int) or a['edition']<1:fail(a['id'])
             if digest(ROOT/a['file'])!=a['sha256'] or not (ROOT/a['preview']).is_file():fail(a['id'])
             for i,uid in enumerate(a.get('cells',[]),1):
                 b=by_id[uid]
                 if b['sheet']!=a['id'] or b['cell']!=i:fail(uid)
                 x,y,w,h=b['rect']
-                if not (0<=x<x+w<=a['width'] and 0<=y<y+h<=a['height'] and (w,h)==(b['width'],b['height'])):fail(uid)
+                if not (0<=x<x+w<=a['width'] and 0<=y<y+h<=a['height'] and (b.get('exported') or (w,h)==(b['width'],b['height']))):fail(uid)
         print('Verified',len(assets),'files, previews and sheet relationships')
         return
     a=by_id.get(args.id)

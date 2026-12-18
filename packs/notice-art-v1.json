@@ -1,0 +1,50 @@
+{
+  "key": "notice-art",
+  "version": 1,
+  "collection": "Noticeboard scenes",
+  "project": "straddie-noticeboard-cloudflare",
+  "source": "straddie-noticeboard-cloudflare",
+  "commit": "cc1085538f4de523bfdc83ce663679e250376f7e",
+  "webroot": "public/",
+  "evidence": "README.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on straddie-noticeboard-network by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/straddie-noticeboard-network\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "community",
+    "island",
+    "bulletin"
+  ],
+  "style": "Follow the framing and palette of the Noticeboard scenes collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "island-artists-workshop",
+      "title": "Island artists workshop",
+      "kind": "art",
+      "sourcePath": "public/assets/island-artists-workshop.webp",
+      "sha256": "294fd105b3e196aba23ad7e431ce6237c8586f12468bad59046a403b9d20603c",
+      "tags": [
+        "island",
+        "artists",
+        "workshop"
+      ],
+      "alt": "A learner films a printmaker holding up a botanical print. A painter at an easel and a guitarist are behind them."
+    },
+    {
+      "key": "pilot-rehearsal",
+      "title": "Pilot rehearsal",
+      "kind": "art",
+      "sourcePath": "public/assets/pilot-rehearsal.webp",
+      "sha256": "ef22acdbfe06aeca4dd147908934b7d8bfde309e149f0590f6c7e9464146e6b9",
+      "tags": [
+        "pilot",
+        "rehearsal"
+      ],
+      "alt": "Concept showing a volunteer coordinator and learner checking the same notice on a phone and a venue TV"
+    }
+  ],
+  "edition": 2
+}

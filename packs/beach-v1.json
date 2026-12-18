@@ -1,0 +1,74 @@
+{
+  "key": "beach",
+  "version": 1,
+  "collection": "Beach conditions",
+  "project": "Sandy-Sports-Club",
+  "source": "Sandy-Sports-Club",
+  "commit": "ce95ec7db03c1df11f81f32ce0b72e8bc7208aae",
+  "webroot": "",
+  "evidence": "pages.css",
+  "licence": "LICENCE.md",
+  "credit": "Based on Sandy Sports Club proposal by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\r\nOriginal project: https://github.com/auraofintelligence/Sandy-Sports-Club\r\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Navigation",
+    "Illustration"
+  ],
+  "tags": [
+    "sea",
+    "weather",
+    "coast"
+  ],
+  "style": "Preserve the original aspect ratio, outline weight and transparent margins. Match companion icons in this set.",
+  "items": [
+    {
+      "key": "beach-conditions",
+      "title": "Beach conditions",
+      "kind": "sheet",
+      "sourcePath": "assets/conditions/beach-conditions.webp",
+      "sha256": "f958c066ed20f3e611d0a19d10c4b97689c587f1a976e9776cd93f4d6d9a4e89",
+      "tags": [
+        "beach",
+        "conditions"
+      ],
+      "grid": [
+        2,
+        2
+      ],
+      "cells": [
+        {
+          "key": "beach-sun",
+          "title": "Beach sun",
+          "tags": [
+            "beach",
+            "sun"
+          ]
+        },
+        {
+          "key": "beach-swell",
+          "title": "Beach swell",
+          "tags": [
+            "beach",
+            "swell"
+          ]
+        },
+        {
+          "key": "beach-tide",
+          "title": "Beach tide",
+          "tags": [
+            "beach",
+            "tide"
+          ]
+        },
+        {
+          "key": "storm-radar",
+          "title": "Storm radar",
+          "tags": [
+            "storm",
+            "radar"
+          ]
+        }
+      ]
+    }
+  ],
+  "edition": 2
+}

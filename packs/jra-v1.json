@@ -1,0 +1,70 @@
+{
+  "key": "jra",
+  "version": 1,
+  "collection": "JRA product engine",
+  "project": "JRA-Product-Engine-Plan",
+  "source": "JRA-Product-Engine-Plan",
+  "commit": "eca1940cfe7f6f9b9eb359f1f3eaf58cd53fd0a7",
+  "webroot": "dist/",
+  "evidence": "IMAGE-PROMPTS.md",
+  "licence": "LICENSE.md",
+  "credit": "Based on JRA Product Engine Plan by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/JRA-Product-Engine-Plan\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "products",
+    "circular",
+    "design"
+  ],
+  "style": "Follow the framing and palette of the JRA product engine collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "circular-use",
+      "title": "Circular use",
+      "kind": "art",
+      "sourcePath": "dist/assets/circular-use.png",
+      "sha256": "a504d8a9a9b298a85aad4bf032523659feb09ba4944b3c76bc46f4877e6bff64",
+      "tags": [
+        "circular",
+        "use"
+      ],
+      "alt": "Imagined coastal workshop where people repair purple textiles and prepare reusable containers"
+    },
+    {
+      "key": "hero",
+      "title": "JRA product engine overview",
+      "kind": "art",
+      "sourcePath": "dist/assets/hero.png",
+      "sha256": "e0e72d7e9bc0cfc486c30a407570c86f57797da3c83159f8ea721a0c23779e1a",
+      "tags": [
+        "hero"
+      ],
+      "alt": "Imagined coastal making garden with luminous purple loops, green terraces and shared creative spaces"
+    },
+    {
+      "key": "process",
+      "title": "JRA product engine · Process",
+      "kind": "art",
+      "sourcePath": "dist/assets/process.png",
+      "sha256": "ddd8bba55126017851fc8f2b020cf18861deb98fa69121e492ebbd66bc2896d7",
+      "tags": [
+        "process"
+      ],
+      "alt": "AI-generated concept samples on a product workbench"
+    },
+    {
+      "key": "workbench-journey",
+      "title": "Workbench journey",
+      "kind": "art",
+      "sourcePath": "dist/assets/workbench-journey.png",
+      "sha256": "c7e255bcc755f98fa18c710f83119875a4809309f8bba77c15b604da24794f71",
+      "tags": [
+        "workbench",
+        "journey"
+      ]
+    }
+  ],
+  "edition": 2
+}

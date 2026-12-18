@@ -1,0 +1,115 @@
+{
+  "key": "reuse",
+  "version": 1,
+  "collection": "Island reuse",
+  "project": "straddie-tip-loop-lab",
+  "source": "straddie-tip-loop-lab",
+  "commit": "257e8a961a63ed397b782e1558f2c4a94b0b3948",
+  "webroot": "",
+  "evidence": "docs/image-prompts.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on straddie-tip-loop-lab by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/straddie-tip-loop-lab\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "circular",
+    "repair",
+    "Straddie"
+  ],
+  "style": "Follow the framing and palette of the Island reuse collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "ecosystem-links",
+      "title": "Ecosystem links",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/ecosystem-links.webp",
+      "sha256": "f7f997e8e74fa82b79b8cf6940613770a7199abfa5c46783790b7937be32fce4",
+      "tags": [
+        "ecosystem",
+        "links"
+      ]
+    },
+    {
+      "key": "field-records",
+      "title": "Field records",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/field-records.webp",
+      "sha256": "ecfeb72b14f333a27fba25530644bf7c84224e8d0f2a4ee1fd344af81da8f013",
+      "tags": [
+        "field",
+        "records"
+      ]
+    },
+    {
+      "key": "governance-evidence",
+      "title": "Governance evidence",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/governance-evidence.webp",
+      "sha256": "410b2b11362066c7dd070ace52b0ef1eeb8c646c94d2cf6ea2ddf54eb80f4181",
+      "tags": [
+        "governance",
+        "evidence"
+      ]
+    },
+    {
+      "key": "home-reuse-depot",
+      "title": "Home reuse depot",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/home-reuse-depot.webp",
+      "sha256": "a8b0ac465d43306ea9a34fd31973f27e7df027b2896f34a4236da4ac09718591",
+      "tags": [
+        "home",
+        "reuse",
+        "depot"
+      ]
+    },
+    {
+      "key": "lawful-loop-design",
+      "title": "Lawful loop design",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/lawful-loop-design.webp",
+      "sha256": "e5356c792705a25544e588d186468e9a275b07dd5318d9cb0396d64ee7142ac8",
+      "tags": [
+        "lawful",
+        "loop",
+        "design"
+      ]
+    },
+    {
+      "key": "material-streams",
+      "title": "Material streams",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/material-streams.webp",
+      "sha256": "2e5e346905e8cc94801fbc01bccd18cc16f48b6474f802be9a88894b20a9c015",
+      "tags": [
+        "material",
+        "streams"
+      ]
+    },
+    {
+      "key": "microfactory-tools",
+      "title": "Microfactory tools",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/microfactory-tools.webp",
+      "sha256": "08dd8f93d04ec633847a5e7db742e014c7e1b6aeda7ae6b23047f32791883446",
+      "tags": [
+        "microfactory",
+        "tools"
+      ]
+    },
+    {
+      "key": "sources-trail",
+      "title": "Sources trail",
+      "kind": "art",
+      "sourcePath": "assets/img/heroes/sources-trail.webp",
+      "sha256": "713e64f8f0b5c95e8ad7c98d8f72088d23708cca3d93893d72e3ecc5f1d62058",
+      "tags": [
+        "sources",
+        "trail"
+      ]
+    }
+  ],
+  "edition": 2
+}

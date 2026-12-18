@@ -656,5 +656,5418 @@
       "two-gears-ic248"
     ],
     "evidence": "script"
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/brisbane.html",
+    "title": "A Brisbane home",
+    "evidence": "live HTML",
+    "keys": [
+      "brisbane-hero",
+      "commons-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/capital.html",
+    "title": "Capital and shared prosperity",
+    "evidence": "live HTML",
+    "keys": [
+      "capital-hero",
+      "leadership-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/",
+    "title": "Home",
+    "evidence": "live HTML",
+    "keys": [
+      "capital-hero",
+      "commons-hero",
+      "equality-community",
+      "home-hero",
+      "horizons-hero",
+      "leadership-hero",
+      "seed-queen",
+      "shield-queen",
+      "spark-queen",
+      "ventures-hero",
+      "beacon"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/leadership.html",
+    "title": "Leadership development",
+    "evidence": "live HTML",
+    "keys": [
+      "capital-hero",
+      "leadership-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/ventures.html",
+    "title": "Venture ideas",
+    "evidence": "live HTML",
+    "keys": [
+      "capital-hero",
+      "commons-hero",
+      "horizons-hero",
+      "leadership-hero",
+      "ventures-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/care.html",
+    "title": "Care and C-Hour",
+    "evidence": "live HTML",
+    "keys": [
+      "care-hero",
+      "commons-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/community.html",
+    "title": "Our community",
+    "evidence": "live HTML",
+    "keys": [
+      "care-hero",
+      "commons-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/catalogue.html",
+    "title": "120 startup ideas",
+    "evidence": "live HTML",
+    "keys": [
+      "catalogue-hero",
+      "aura-of-intelligence",
+      "clean-power-systems",
+      "closed-loop-food",
+      "extreme-metamaterials",
+      "humanities-and-fun",
+      "market-analysis",
+      "micro-architectures",
+      "simulations-and-robots",
+      "space-industry",
+      "subterranean-cities",
+      "waste-reclamation"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/category-aura-of-intelligence.html",
+    "title": "Aura of Intelligence",
+    "evidence": "live HTML",
+    "keys": [
+      "aura-of-intelligence",
+      "dream-queen",
+      "shield-queen",
+      "spark-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-500-queens-aura-framework.html",
+    "title": "500 Queens: Aura Framework",
+    "evidence": "live HTML",
+    "keys": [
+      "aura-of-intelligence",
+      "shield-queen",
+      "spark-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-aged-care-aura-development.html",
+    "title": "Aged Care Aura Development",
+    "evidence": "live HTML",
+    "keys": [
+      "aura-of-intelligence",
+      "dream-queen",
+      "shield-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-aura-events-on-nvidia-dgx1.html",
+    "title": "Aura Events on NVIDIA DGX1",
+    "evidence": "live HTML",
+    "keys": [
+      "aura-of-intelligence",
+      "forge-queen",
+      "spark-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-billionaire-aura.html",
+    "title": "Billionaire Aura",
+    "evidence": "live HTML",
+    "keys": [
+      "aura-of-intelligence",
+      "lore-queen",
+      "shield-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-female-prisoner-rehabilitation.html",
+    "title": "Female Prisoner Rehabilitation",
+    "evidence": "live HTML",
+    "keys": [
+      "aura-of-intelligence",
+      "dream-queen",
+      "shield-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-intimate-values-underwear.html",
+    "title": "Intimate Values Underwear",
+    "evidence": "live HTML",
+    "keys": [
+      "aura-of-intelligence",
+      "dream-queen",
+      "forge-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-magic-mirror-conscious-aura.html",
+    "title": "Magic Mirror Conscious Aura",
+    "evidence": "live HTML",
+    "keys": [
+      "aura-of-intelligence",
+      "dream-queen",
+      "shield-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-millionaire-aura.html",
+    "title": "Millionaire Aura",
+    "evidence": "live HTML",
+    "keys": [
+      "aura-of-intelligence",
+      "shield-queen",
+      "silk-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-ndis-aura-development.html",
+    "title": "NDIS Aura Development",
+    "evidence": "live HTML",
+    "keys": [
+      "aura-of-intelligence",
+      "dream-queen",
+      "shield-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-queens-wharf-conscious-a-i-art.html",
+    "title": "Queens Wharf Conscious A.i. Art",
+    "evidence": "live HTML",
+    "keys": [
+      "aura-of-intelligence",
+      "dream-queen",
+      "lore-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/category-clean-power-systems.html",
+    "title": "Clean power systems",
+    "evidence": "live HTML",
+    "keys": [
+      "clean-power-systems",
+      "ember-queen",
+      "forge-queen",
+      "river-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-battery-technology.html",
+    "title": "Battery Technology",
+    "evidence": "live HTML",
+    "keys": [
+      "clean-power-systems",
+      "ember-queen",
+      "forge-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-bladeless-wind-turbines.html",
+    "title": "Bladeless Wind Turbines",
+    "evidence": "live HTML",
+    "keys": [
+      "clean-power-systems",
+      "ember-queen",
+      "forge-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-gravity-power.html",
+    "title": "Gravity Power",
+    "evidence": "live HTML",
+    "keys": [
+      "clean-power-systems",
+      "ember-queen",
+      "forge-queen",
+      "lore-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-hydrogen.html",
+    "title": "Hydrogen",
+    "evidence": "live HTML",
+    "keys": [
+      "clean-power-systems",
+      "ember-queen",
+      "river-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-mid-level-plasma-fusion.html",
+    "title": "Mid Level Plasma Fusion",
+    "evidence": "live HTML",
+    "keys": [
+      "clean-power-systems",
+      "ember-queen",
+      "forge-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-pumped-water-storage.html",
+    "title": "Pumped Water Storage",
+    "evidence": "live HTML",
+    "keys": [
+      "clean-power-systems",
+      "ember-queen",
+      "river-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-solar-concentration-furnaces.html",
+    "title": "Solar Concentration Furnaces",
+    "evidence": "live HTML",
+    "keys": [
+      "clean-power-systems",
+      "ember-queen",
+      "forge-queen",
+      "lore-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-solar-desalination-bubbles.html",
+    "title": "Solar Desalination Bubbles",
+    "evidence": "live HTML",
+    "keys": [
+      "clean-power-systems",
+      "ember-queen",
+      "forge-queen",
+      "river-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-superchargers.html",
+    "title": "Superchargers",
+    "evidence": "live HTML",
+    "keys": [
+      "clean-power-systems",
+      "dream-queen",
+      "ember-queen",
+      "forge-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-tidal-and-wave-power.html",
+    "title": "Tidal and Wave Power",
+    "evidence": "live HTML",
+    "keys": [
+      "clean-power-systems",
+      "ember-queen",
+      "forge-queen",
+      "river-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/category-closed-loop-food.html",
+    "title": "Closed-loop food",
+    "evidence": "live HTML",
+    "keys": [
+      "closed-loop-food",
+      "river-queen",
+      "seed-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-bacteria-and-viruses.html",
+    "title": "Bacteria and Viruses",
+    "evidence": "live HTML",
+    "keys": [
+      "closed-loop-food",
+      "seed-queen",
+      "shield-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-food-compute-produce-dao.html",
+    "title": "Food Compute/Produce DAO",
+    "evidence": "live HTML",
+    "keys": [
+      "closed-loop-food",
+      "seed-queen",
+      "shield-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-insects.html",
+    "title": "Insects",
+    "evidence": "live HTML",
+    "keys": [
+      "closed-loop-food",
+      "forge-queen",
+      "seed-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-legumes.html",
+    "title": "Legumes",
+    "evidence": "live HTML",
+    "keys": [
+      "closed-loop-food",
+      "dream-queen",
+      "seed-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-medicinal-plants-and-spices.html",
+    "title": "Medicinal Plants and Spices",
+    "evidence": "live HTML",
+    "keys": [
+      "closed-loop-food",
+      "lore-queen",
+      "seed-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-mushrooms-and-fungi.html",
+    "title": "Mushrooms and Fungi",
+    "evidence": "live HTML",
+    "keys": [
+      "closed-loop-food",
+      "forge-queen",
+      "river-queen",
+      "seed-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-poultry.html",
+    "title": "Poultry",
+    "evidence": "live HTML",
+    "keys": [
+      "closed-loop-food",
+      "seed-queen",
+      "shield-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-seafood.html",
+    "title": "Seafood",
+    "evidence": "live HTML",
+    "keys": [
+      "closed-loop-food",
+      "river-queen",
+      "seed-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-seaweed.html",
+    "title": "Seaweed",
+    "evidence": "live HTML",
+    "keys": [
+      "closed-loop-food",
+      "forge-queen",
+      "river-queen",
+      "seed-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-superfoods.html",
+    "title": "Superfoods",
+    "evidence": "live HTML",
+    "keys": [
+      "closed-loop-food",
+      "dream-queen",
+      "seed-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/category-extreme-metamaterials.html",
+    "title": "Extreme metamaterials",
+    "evidence": "live HTML",
+    "keys": [
+      "extreme-metamaterials",
+      "ember-queen",
+      "forge-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-absolute-vacuums.html",
+    "title": "Absolute Vacuums",
+    "evidence": "live HTML",
+    "keys": [
+      "extreme-metamaterials",
+      "forge-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-anodes-and-cathodes.html",
+    "title": "Anodes and Cathodes",
+    "evidence": "live HTML",
+    "keys": [
+      "extreme-metamaterials",
+      "ember-queen",
+      "forge-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-ceramics.html",
+    "title": "Ceramics",
+    "evidence": "live HTML",
+    "keys": [
+      "extreme-metamaterials",
+      "ember-queen",
+      "forge-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-electrolytes.html",
+    "title": "Electrolytes",
+    "evidence": "live HTML",
+    "keys": [
+      "extreme-metamaterials",
+      "ember-queen",
+      "forge-queen",
+      "river-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-extreme-magnetism-or-levitation.html",
+    "title": "Extreme Magnetism or Levitation",
+    "evidence": "live HTML",
+    "keys": [
+      "extreme-metamaterials",
+      "ember-queen",
+      "forge-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-extremely-precise-lasers.html",
+    "title": "Extremely Precise Lasers",
+    "evidence": "live HTML",
+    "keys": [
+      "extreme-metamaterials",
+      "forge-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-perfect-crystal-growth.html",
+    "title": "Perfect Crystal Growth",
+    "evidence": "live HTML",
+    "keys": [
+      "extreme-metamaterials",
+      "forge-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-polymers.html",
+    "title": "Polymers",
+    "evidence": "live HTML",
+    "keys": [
+      "extreme-metamaterials",
+      "forge-queen",
+      "river-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-resonators.html",
+    "title": "Resonators",
+    "evidence": "live HTML",
+    "keys": [
+      "extreme-metamaterials",
+      "forge-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-superconductors.html",
+    "title": "Superconductors",
+    "evidence": "live HTML",
+    "keys": [
+      "extreme-metamaterials",
+      "forge-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/category-humanities-and-fun.html",
+    "title": "Humanities and fun",
+    "evidence": "live HTML",
+    "keys": [
+      "humanities-and-fun",
+      "dream-queen",
+      "lore-queen",
+      "shield-queen",
+      "spark-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-cinematic-universe.html",
+    "title": "Cinematic Universe",
+    "evidence": "live HTML",
+    "keys": [
+      "humanities-and-fun",
+      "dream-queen",
+      "lore-queen",
+      "spark-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-creativity-and-performance-art.html",
+    "title": "Creativity and Performance Art",
+    "evidence": "live HTML",
+    "keys": [
+      "humanities-and-fun",
+      "dream-queen",
+      "silk-queen",
+      "spark-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-game-design-school.html",
+    "title": "Game Design School",
+    "evidence": "live HTML",
+    "keys": [
+      "humanities-and-fun",
+      "dream-queen",
+      "forge-queen",
+      "spark-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-just-in-time-learning.html",
+    "title": "Just-In-Time Learning",
+    "evidence": "live HTML",
+    "keys": [
+      "humanities-and-fun",
+      "dream-queen",
+      "lore-queen",
+      "spark-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-matrimony-of-many.html",
+    "title": "Matrimony of Many",
+    "evidence": "live HTML",
+    "keys": [
+      "humanities-and-fun",
+      "dream-queen",
+      "lore-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-mental-health-support.html",
+    "title": "Mental Health Support",
+    "evidence": "live HTML",
+    "keys": [
+      "humanities-and-fun",
+      "dream-queen",
+      "lore-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-micro-biome-mastery.html",
+    "title": "Micro Biome Mastery",
+    "evidence": "live HTML",
+    "keys": [
+      "humanities-and-fun",
+      "lore-queen",
+      "seed-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-philosophy-and-life-long-learning.html",
+    "title": "Philosophy and Life Long Learning",
+    "evidence": "live HTML",
+    "keys": [
+      "humanities-and-fun",
+      "dream-queen",
+      "lore-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-radical-life-extension.html",
+    "title": "Radical Life Extension",
+    "evidence": "live HTML",
+    "keys": [
+      "humanities-and-fun",
+      "dream-queen",
+      "lore-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-sex-and-sexual-education.html",
+    "title": "Sex and Sexual Education",
+    "evidence": "live HTML",
+    "keys": [
+      "humanities-and-fun",
+      "dream-queen",
+      "lore-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/category-market-analysis.html",
+    "title": "Market analysis",
+    "evidence": "live HTML",
+    "keys": [
+      "market-analysis",
+      "lore-queen",
+      "shield-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-aged-care-and-ndis.html",
+    "title": "Aged Care and NDIS",
+    "evidence": "live HTML",
+    "keys": [
+      "market-analysis",
+      "dream-queen",
+      "shield-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-agriculture-and-aquaculture.html",
+    "title": "Agriculture and Aquaculture",
+    "evidence": "live HTML",
+    "keys": [
+      "market-analysis",
+      "river-queen",
+      "seed-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-education-and-training.html",
+    "title": "Education and Training",
+    "evidence": "live HTML",
+    "keys": [
+      "market-analysis",
+      "lore-queen",
+      "silk-queen",
+      "spark-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-governing-protocol-confidence.html",
+    "title": "Governing Protocol & Confidence",
+    "evidence": "live HTML",
+    "keys": [
+      "market-analysis",
+      "lore-queen",
+      "shield-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-housing-and-tourism.html",
+    "title": "Housing and Tourism",
+    "evidence": "live HTML",
+    "keys": [
+      "market-analysis",
+      "river-queen",
+      "shield-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-mental-health-happiness.html",
+    "title": "Mental Health & Happiness",
+    "evidence": "live HTML",
+    "keys": [
+      "market-analysis",
+      "dream-queen",
+      "shield-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-migration-international-students.html",
+    "title": "Migration & International Students",
+    "evidence": "live HTML",
+    "keys": [
+      "market-analysis",
+      "lore-queen",
+      "shield-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-pandemics-plagues-extreme-weather.html",
+    "title": "Pandemics, Plagues & Extreme Weather",
+    "evidence": "live HTML",
+    "keys": [
+      "market-analysis",
+      "shield-queen",
+      "silk-queen",
+      "storm-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-physical-health-living-standards.html",
+    "title": "Physical Health & Living Standards",
+    "evidence": "live HTML",
+    "keys": [
+      "market-analysis",
+      "dream-queen",
+      "river-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-population-stability.html",
+    "title": "Population Stability",
+    "evidence": "live HTML",
+    "keys": [
+      "market-analysis",
+      "lore-queen",
+      "shield-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/category-micro-architectures.html",
+    "title": "Micro-architectures",
+    "evidence": "live HTML",
+    "keys": [
+      "micro-architectures",
+      "forge-queen",
+      "lore-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-claytronics.html",
+    "title": "Claytronics",
+    "evidence": "live HTML",
+    "keys": [
+      "micro-architectures",
+      "dream-queen",
+      "forge-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-micro-fluidics.html",
+    "title": "Micro Fluidics",
+    "evidence": "live HTML",
+    "keys": [
+      "micro-architectures",
+      "forge-queen",
+      "river-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-molecular-machines.html",
+    "title": "Molecular Machines",
+    "evidence": "live HTML",
+    "keys": [
+      "micro-architectures",
+      "forge-queen",
+      "lore-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-near-eye-light-field-displays.html",
+    "title": "Near Eye Light Field Displays",
+    "evidence": "live HTML",
+    "keys": [
+      "micro-architectures",
+      "dream-queen",
+      "forge-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-quantum-computers.html",
+    "title": "Quantum Computers",
+    "evidence": "live HTML",
+    "keys": [
+      "micro-architectures",
+      "forge-queen",
+      "lore-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-quantum-entanglement.html",
+    "title": "Quantum Entanglement",
+    "evidence": "live HTML",
+    "keys": [
+      "micro-architectures",
+      "forge-queen",
+      "lore-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-rubidium-quantum-compute.html",
+    "title": "Rubidium Quantum Compute",
+    "evidence": "live HTML",
+    "keys": [
+      "micro-architectures",
+      "forge-queen",
+      "star-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-sensors-and-switches.html",
+    "title": "Sensors and Switches",
+    "evidence": "live HTML",
+    "keys": [
+      "micro-architectures",
+      "forge-queen",
+      "river-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-solid-state-crystal-compute.html",
+    "title": "Solid State Crystal Compute",
+    "evidence": "live HTML",
+    "keys": [
+      "micro-architectures",
+      "forge-queen",
+      "lore-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-system-on-a-chip.html",
+    "title": "System on a Chip",
+    "evidence": "live HTML",
+    "keys": [
+      "micro-architectures",
+      "forge-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/category-simulations-and-robots.html",
+    "title": "Simulations and robots",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "dream-queen",
+      "forge-queen",
+      "star-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-100k-solar-system-satellite-web.html",
+    "title": "100K Solar System Satellite Web",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "forge-queen",
+      "star-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-aged-care-support-systems.html",
+    "title": "Aged Care Support Systems",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "dream-queen",
+      "shield-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-automated-fleet-cleaning.html",
+    "title": "Automated Fleet Cleaning",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "forge-queen",
+      "river-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-cinematic-universe-simulations.html",
+    "title": "Cinematic Universe Simulations",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "dream-queen",
+      "spark-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-earthquake-volcano-prediction.html",
+    "title": "Earthquake/Volcano Prediction",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "lore-queen",
+      "shield-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-east-coast-under-ocean-ufrt.html",
+    "title": "East Coast Under Ocean UFRT",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "forge-queen",
+      "shield-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-frozen-food-warehouse-systems.html",
+    "title": "Frozen Food Warehouse Systems",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "ember-queen",
+      "forge-queen",
+      "seed-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-fukushima-extreme-robotics.html",
+    "title": "Fukushima Extreme Robotics",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "forge-queen",
+      "shield-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-global-governance-networks.html",
+    "title": "Global Governance Networks",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "lore-queen",
+      "shield-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-live-aid-2025-artistic-world-vote.html",
+    "title": "Live Aid 2025 Artistic World Vote",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "dream-queen",
+      "shield-queen",
+      "spark-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-live-aid-2025-cities-50k-people.html",
+    "title": "Live Aid 2025 Cities >50K People",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "dream-queen",
+      "silk-queen",
+      "spark-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-ndis-support-systems.html",
+    "title": "NDIS Support Systems",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "dream-queen",
+      "shield-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-near-earth-object-mapping.html",
+    "title": "Near Earth Object Mapping",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "lore-queen",
+      "star-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-off-world-mining-and-refining.html",
+    "title": "Off World Mining and Refining",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "ember-queen",
+      "forge-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-quantum-computing-frameworks.html",
+    "title": "Quantum Computing Frameworks",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "forge-queen",
+      "lore-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-smart-city-capsule-hotels.html",
+    "title": "Smart City Capsule Hotels",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "dream-queen",
+      "forge-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-smart-city-quarantine-hotels.html",
+    "title": "Smart City Quarantine Hotels",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "dream-queen",
+      "shield-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-space-port-island-construction.html",
+    "title": "Space Port Island Construction",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "forge-queen",
+      "shield-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-space-weather-modelling.html",
+    "title": "Space Weather Modelling",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "shield-queen",
+      "star-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-subterranean-city-building.html",
+    "title": "Subterranean City Building",
+    "evidence": "live HTML",
+    "keys": [
+      "simulations-and-robots",
+      "dream-queen",
+      "forge-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/category-space-industry.html",
+    "title": "Space industry",
+    "evidence": "live HTML",
+    "keys": [
+      "space-industry",
+      "dream-queen",
+      "ember-queen",
+      "forge-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-3d-metallic-printers-welders.html",
+    "title": "3D Metallic Printers/Welders",
+    "evidence": "live HTML",
+    "keys": [
+      "space-industry",
+      "forge-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-interstellar-warp-or-portals.html",
+    "title": "Interstellar Warp or Portals",
+    "evidence": "live HTML",
+    "keys": [
+      "space-industry",
+      "dream-queen",
+      "lore-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-plasma-fusion-in-space.html",
+    "title": "Plasma Fusion in Space",
+    "evidence": "live HTML",
+    "keys": [
+      "space-industry",
+      "ember-queen",
+      "forge-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-radiation-protection-systems.html",
+    "title": "Radiation Protection Systems",
+    "evidence": "live HTML",
+    "keys": [
+      "space-industry",
+      "forge-queen",
+      "shield-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-radiation-remediation-systems.html",
+    "title": "Radiation Remediation Systems",
+    "evidence": "live HTML",
+    "keys": [
+      "space-industry",
+      "forge-queen",
+      "river-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-second-skin-space-suits.html",
+    "title": "Second Skin Space Suits",
+    "evidence": "live HTML",
+    "keys": [
+      "space-industry",
+      "dream-queen",
+      "forge-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-starship-size-deep-space-payloads.html",
+    "title": "Starship Size Deep Space Payloads",
+    "evidence": "live HTML",
+    "keys": [
+      "space-industry",
+      "forge-queen",
+      "shield-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-starship-size-eternal-life-support.html",
+    "title": "Starship Size Eternal Life Support",
+    "evidence": "live HTML",
+    "keys": [
+      "space-industry",
+      "river-queen",
+      "seed-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-starship-size-mining-payloads.html",
+    "title": "Starship Size Mining Payloads",
+    "evidence": "live HTML",
+    "keys": [
+      "space-industry",
+      "ember-queen",
+      "forge-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-subterranean-city-designs.html",
+    "title": "Subterranean City Designs",
+    "evidence": "live HTML",
+    "keys": [
+      "space-industry",
+      "dream-queen",
+      "forge-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/category-subterranean-cities.html",
+    "title": "Subterranean cities",
+    "evidence": "live HTML",
+    "keys": [
+      "subterranean-cities",
+      "dream-queen",
+      "ember-queen",
+      "forge-queen",
+      "shield-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-dna-rna-embryo-ark.html",
+    "title": "DNA RNA Embryo Ark",
+    "evidence": "live HTML",
+    "keys": [
+      "subterranean-cities",
+      "lore-queen",
+      "seed-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-drilling-tunnelling-lateral-mining.html",
+    "title": "Drilling, Tunnelling, Lateral Mining",
+    "evidence": "live HTML",
+    "keys": [
+      "subterranean-cities",
+      "forge-queen",
+      "shield-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-eternal-human-life-support.html",
+    "title": "Eternal Human Life Support",
+    "evidence": "live HTML",
+    "keys": [
+      "subterranean-cities",
+      "dream-queen",
+      "river-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-eternal-maintenance.html",
+    "title": "Eternal Maintenance",
+    "evidence": "live HTML",
+    "keys": [
+      "subterranean-cities",
+      "forge-queen",
+      "shield-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-gamification-of-governance.html",
+    "title": "Gamification of Governance",
+    "evidence": "live HTML",
+    "keys": [
+      "subterranean-cities",
+      "dream-queen",
+      "shield-queen",
+      "spark-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-minimum-ideal-maximum-limits.html",
+    "title": "Minimum, Ideal, Maximum Limits",
+    "evidence": "live HTML",
+    "keys": [
+      "subterranean-cities",
+      "dream-queen",
+      "forge-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-olympic-scale-entertainment.html",
+    "title": "Olympic Scale Entertainment",
+    "evidence": "live HTML",
+    "keys": [
+      "subterranean-cities",
+      "dream-queen",
+      "silk-queen",
+      "spark-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-on-demand-production.html",
+    "title": "On Demand Production",
+    "evidence": "live HTML",
+    "keys": [
+      "subterranean-cities",
+      "forge-queen",
+      "silk-queen",
+      "spark-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-resurface-expansion-planning.html",
+    "title": "Resurface & Expansion Planning",
+    "evidence": "live HTML",
+    "keys": [
+      "subterranean-cities",
+      "lore-queen",
+      "shield-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-ultra-fast-transport.html",
+    "title": "Ultra Fast Transport",
+    "evidence": "live HTML",
+    "keys": [
+      "subterranean-cities",
+      "dream-queen",
+      "forge-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/category-waste-reclamation.html",
+    "title": "Waste reclamation",
+    "evidence": "live HTML",
+    "keys": [
+      "waste-reclamation",
+      "forge-queen",
+      "river-queen",
+      "seed-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-computer-e-waste.html",
+    "title": "Computer E-Waste",
+    "evidence": "live HTML",
+    "keys": [
+      "waste-reclamation",
+      "forge-queen",
+      "shield-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-farming-process-byproducts.html",
+    "title": "Farming Process Byproducts",
+    "evidence": "live HTML",
+    "keys": [
+      "waste-reclamation",
+      "river-queen",
+      "seed-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-human-waste-and-life-support.html",
+    "title": "Human Waste and Life Support",
+    "evidence": "live HTML",
+    "keys": [
+      "waste-reclamation",
+      "dream-queen",
+      "forge-queen",
+      "river-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-industrial-process-byproducts.html",
+    "title": "Industrial Process Byproducts",
+    "evidence": "live HTML",
+    "keys": [
+      "waste-reclamation",
+      "forge-queen",
+      "river-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-mining-process-byproducts.html",
+    "title": "Mining Process Byproducts",
+    "evidence": "live HTML",
+    "keys": [
+      "waste-reclamation",
+      "forge-queen",
+      "river-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-nuclear-waste-and-water.html",
+    "title": "Nuclear Waste and Water",
+    "evidence": "live HTML",
+    "keys": [
+      "waste-reclamation",
+      "forge-queen",
+      "river-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-plastics-and-glass.html",
+    "title": "Plastics and Glass",
+    "evidence": "live HTML",
+    "keys": [
+      "waste-reclamation",
+      "forge-queen",
+      "river-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-solid-waste-refuse-tips.html",
+    "title": "Solid Waste Refuse Tips",
+    "evidence": "live HTML",
+    "keys": [
+      "waste-reclamation",
+      "forge-queen",
+      "river-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-subterranean-city-displaced-muck.html",
+    "title": "Subterranean City Displaced Muck",
+    "evidence": "live HTML",
+    "keys": [
+      "waste-reclamation",
+      "forge-queen",
+      "river-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/startup-water-pollution.html",
+    "title": "Water Pollution",
+    "evidence": "live HTML",
+    "keys": [
+      "waste-reclamation",
+      "river-queen",
+      "shield-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/join.html",
+    "title": "Find your place",
+    "evidence": "live HTML",
+    "keys": [
+      "commons-hero",
+      "invitation-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/ai-queens.html",
+    "title": "AI Queens",
+    "evidence": "live HTML",
+    "keys": [
+      "council-hero",
+      "clover-queen",
+      "coral-queen",
+      "crescent-queen",
+      "dragon-queen",
+      "dream-queen",
+      "ember-queen",
+      "flame-queen",
+      "forge-queen",
+      "lore-queen",
+      "lotus-queen",
+      "olive-queen",
+      "pearl-queen",
+      "phoenix-queen",
+      "prism-queen",
+      "rainbow-serpent-queen",
+      "river-queen",
+      "seed-queen",
+      "shield-queen",
+      "silk-queen",
+      "spark-queen",
+      "star-queen",
+      "storm-queen",
+      "sun-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/shared-intelligence.html",
+    "title": "Shared intelligence",
+    "evidence": "live HTML",
+    "keys": [
+      "council-hero",
+      "intelligence-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/designing-equality.html",
+    "title": "Designing equality",
+    "evidence": "live HTML",
+    "keys": [
+      "equality-community"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/network.html",
+    "title": "Explore the network",
+    "evidence": "live HTML",
+    "keys": [
+      "equality-community"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/global.html",
+    "title": "Oceania and the world",
+    "evidence": "live HTML",
+    "keys": [
+      "horizons-hero",
+      "ventures-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/vision.html",
+    "title": "The vision",
+    "evidence": "live HTML",
+    "keys": [
+      "horizons-hero",
+      "vision-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queens-origins.html",
+    "title": "The early plans",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/references.html",
+    "title": "Source library",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero",
+      "licence-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/site-map.html",
+    "title": "Visual site map",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero",
+      "clover-queen",
+      "coral-queen",
+      "crescent-queen",
+      "dragon-queen",
+      "dream-queen",
+      "ember-queen",
+      "flame-queen",
+      "forge-queen",
+      "lore-queen",
+      "lotus-queen",
+      "olive-queen",
+      "pearl-queen",
+      "phoenix-queen",
+      "prism-queen",
+      "rainbow-serpent-queen",
+      "river-queen",
+      "seed-queen",
+      "shield-queen",
+      "silk-queen",
+      "spark-queen",
+      "star-queen",
+      "storm-queen",
+      "sun-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-01.html",
+    "title": "500 Queens w AuraSpuer AssistantGPT",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-02.html",
+    "title": "1-page 500 Queens Venture Capital",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-03.html",
+    "title": "500 Queens VC NEW Long",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-04.html",
+    "title": "500 Queens",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-05.html",
+    "title": "500 Queens facts and figures",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-06.html",
+    "title": "500 Queens Profiling",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-07.html",
+    "title": "500 Female Founder Start-ups",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-08.html",
+    "title": "Queens VC Global Scale Plan",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-09.html",
+    "title": "500 Queens VC NEW Long",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-10.html",
+    "title": "500 Queens Profiling",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-11.html",
+    "title": "Global Operations $10K to $1M+",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-12.html",
+    "title": "Global Chaos Theory Itinerary",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-13.html",
+    "title": "Building 1a Global Regenerative Businesses",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-14.html",
+    "title": "UNGA81 Joyful Responsible Abundance Refined (New Reference Links)",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-15.html",
+    "title": "Space Weather Hub Pseudo Code",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-16.html",
+    "title": "Space Weather Data IFTTT",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-17.html",
+    "title": "Solar Swarm Satellite Research Report",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-18.html",
+    "title": "Australian C-Hour Legislative Strategy",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-19.html",
+    "title": "Web3 Sensorium for Science Debate",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-20.html",
+    "title": "Super Alignment of Artificial Super Intelligence",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-21.html",
+    "title": "A Fair Go for the AI Age Federated Sovereign Compute for Australian Communities",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-22.html",
+    "title": "Fiji Australia Vuvale Union Submission Luke Nathan Hayes 2026",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-23.html",
+    "title": "GAJRA Earth Civic AI Commons Business Plan for an A$250 Billion Protopian Gambit",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-24.html",
+    "title": "Ocean of Peace Alliance Veitacini Treaty Submission Luke Nathan Hayes 2026",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-25.html",
+    "title": "Submission to the Senate Environment and Communications References Committee",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-document-26.html",
+    "title": "Local Government 2Funding Inquiry Submission",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/source-planning-document.html",
+    "title": "Queens Venture Capital Planning Document",
+    "evidence": "live HTML",
+    "keys": [
+      "library-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/licence.html",
+    "title": "Licence and credits",
+    "evidence": "live HTML",
+    "keys": [
+      "licence-hero"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-clover-queen.html",
+    "title": "Clover Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "clover-queen",
+      "dream-queen",
+      "olive-queen",
+      "spark-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-dream-queen.html",
+    "title": "Dream Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "clover-queen",
+      "dream-queen",
+      "spark-queen",
+      "storm-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-coral-queen.html",
+    "title": "Coral Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "coral-queen",
+      "ember-queen",
+      "river-queen",
+      "seed-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-ember-queen.html",
+    "title": "Ember Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "coral-queen",
+      "ember-queen",
+      "forge-queen",
+      "star-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-seed-queen.html",
+    "title": "Seed Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "coral-queen",
+      "ember-queen",
+      "river-queen",
+      "seed-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-crescent-queen.html",
+    "title": "Crescent Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "crescent-queen",
+      "lore-queen",
+      "lotus-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-silk-queen.html",
+    "title": "Silk Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "crescent-queen",
+      "dragon-queen",
+      "shield-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-dragon-queen.html",
+    "title": "Dragon Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "dragon-queen",
+      "forge-queen",
+      "shield-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-forge-queen.html",
+    "title": "Forge Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "dragon-queen",
+      "ember-queen",
+      "forge-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-rainbow-serpent-queen.html",
+    "title": "Rainbow Serpent Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "dream-queen",
+      "lore-queen",
+      "rainbow-serpent-queen",
+      "river-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-storm-queen.html",
+    "title": "Storm Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "dream-queen",
+      "phoenix-queen",
+      "spark-queen",
+      "storm-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-flame-queen.html",
+    "title": "Flame Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "flame-queen",
+      "lore-queen",
+      "shield-queen",
+      "storm-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-river-queen.html",
+    "title": "River Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "forge-queen",
+      "rainbow-serpent-queen",
+      "river-queen",
+      "seed-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-star-queen.html",
+    "title": "Star Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "forge-queen",
+      "star-queen",
+      "sun-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-lore-queen.html",
+    "title": "Lore Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "lore-queen",
+      "olive-queen",
+      "prism-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-olive-queen.html",
+    "title": "Olive Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "lore-queen",
+      "olive-queen",
+      "seed-queen",
+      "shield-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-prism-queen.html",
+    "title": "Prism Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "lore-queen",
+      "prism-queen",
+      "spark-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-shield-queen.html",
+    "title": "Shield Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "lore-queen",
+      "pearl-queen",
+      "shield-queen",
+      "silk-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-sun-queen.html",
+    "title": "Sun Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "lore-queen",
+      "rainbow-serpent-queen",
+      "star-queen",
+      "sun-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-super-queen.html",
+    "title": "Super Queen (Aura)",
+    "evidence": "live HTML",
+    "keys": [
+      "lore-queen",
+      "prism-queen",
+      "star-queen",
+      "super-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-lotus-queen.html",
+    "title": "Lotus Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "lotus-queen",
+      "prism-queen",
+      "seed-queen",
+      "spark-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-pearl-queen.html",
+    "title": "Pearl Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "pearl-queen",
+      "prism-queen",
+      "shield-queen",
+      "storm-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-phoenix-queen.html",
+    "title": "Phoenix Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "phoenix-queen",
+      "silk-queen",
+      "spark-queen",
+      "storm-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queen-spark-queen.html",
+    "title": "Spark Queen",
+    "evidence": "live HTML",
+    "keys": [
+      "prism-queen",
+      "shield-queen",
+      "spark-queen",
+      "storm-queen"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queens-wharf-model.html",
+    "title": "The numbers",
+    "evidence": "live HTML",
+    "keys": [
+      "arrival"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queens-wharf-facilities.html",
+    "title": "Cinema & ballroom",
+    "evidence": "live HTML",
+    "keys": [
+      "ballroom"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queens-wharf.html",
+    "title": "Queen’s Wharf",
+    "evidence": "live HTML",
+    "keys": [
+      "beacon"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queens-wharf-cbd.html",
+    "title": "Your questions",
+    "evidence": "live HTML",
+    "keys": [
+      "future"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queens-wharf-capital.html",
+    "title": "Local co-ops",
+    "evidence": "live HTML",
+    "keys": [
+      "network"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queens-wharf-cinema.html",
+    "title": "Crystal Cities",
+    "evidence": "live HTML",
+    "keys": [
+      "premiere"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queens-wharf-vision.html",
+    "title": "Work & family",
+    "evidence": "live HTML",
+    "keys": [
+      "skydeck"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queens-layer.html",
+    "title": "Who decides?",
+    "evidence": "live HTML",
+    "keys": [
+      "table"
+    ]
+  },
+  {
+    "pack": "queens-v1",
+    "project": "500-Queens-VC-2026",
+    "url": "https://500queens.xyz/queens-wharf-acquisition.html",
+    "title": "Buying the resort",
+    "evidence": "live HTML",
+    "keys": [
+      "table"
+    ]
+  },
+  {
+    "pack": "amity-v1",
+    "project": "Anglican-Diocese-82-Claytons-Amity",
+    "url": "https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/dementia-care.html",
+    "title": "Dementia care informed by the whole person",
+    "evidence": "live HTML",
+    "keys": [
+      "care",
+      "geode",
+      "memory"
+    ]
+  },
+  {
+    "pack": "amity-v1",
+    "project": "Anglican-Diocese-82-Claytons-Amity",
+    "url": "https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/",
+    "title": "A gift for generations",
+    "evidence": "live HTML",
+    "keys": [
+      "care",
+      "contribution",
+      "fund-v2",
+      "genesis",
+      "geode",
+      "home",
+      "horizon",
+      "invitation-v2",
+      "learning",
+      "library",
+      "vision"
+    ]
+  },
+  {
+    "pack": "amity-v1",
+    "project": "Anglican-Diocese-82-Claytons-Amity",
+    "url": "https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/invitation.html",
+    "title": "The invitation to the Diocese",
+    "evidence": "live HTML",
+    "keys": [
+      "care",
+      "fund-v2",
+      "invitation-v2"
+    ]
+  },
+  {
+    "pack": "amity-v1",
+    "project": "Anglican-Diocese-82-Claytons-Amity",
+    "url": "https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/other-proposals.html",
+    "title": "Other proposals for the Indigenous community",
+    "evidence": "live HTML",
+    "keys": [
+      "care",
+      "contribution",
+      "fund-v2",
+      "home",
+      "invitation-v2",
+      "learning",
+      "towers"
+    ]
+  },
+  {
+    "pack": "amity-v1",
+    "project": "Anglican-Diocese-82-Claytons-Amity",
+    "url": "https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/c-hours.html",
+    "title": "C-hours: making contribution visible",
+    "evidence": "live HTML",
+    "keys": [
+      "contribution",
+      "learning",
+      "towers"
+    ]
+  },
+  {
+    "pack": "amity-v1",
+    "project": "Anglican-Diocese-82-Claytons-Amity",
+    "url": "https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/learning.html",
+    "title": "Pathways into learning, work and belonging",
+    "evidence": "live HTML",
+    "keys": [
+      "contribution",
+      "learning",
+      "towers"
+    ]
+  },
+  {
+    "pack": "amity-v1",
+    "project": "Anglican-Diocese-82-Claytons-Amity",
+    "url": "https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/community.html",
+    "title": "A community asset that serves generations",
+    "evidence": "live HTML",
+    "keys": [
+      "fund-v2",
+      "invitation-v2",
+      "towers"
+    ]
+  },
+  {
+    "pack": "amity-v1",
+    "project": "Anglican-Diocese-82-Claytons-Amity",
+    "url": "https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/aura-genesis.html",
+    "title": "Aura Genesis: growing a digital aura and avatar",
+    "evidence": "live HTML",
+    "keys": [
+      "genesis",
+      "geode",
+      "memory"
+    ]
+  },
+  {
+    "pack": "amity-v1",
+    "project": "Anglican-Diocese-82-Claytons-Amity",
+    "url": "https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/aura-geode.html",
+    "title": "Aura Geode: where experience becomes understanding",
+    "evidence": "live HTML",
+    "keys": [
+      "genesis",
+      "geode",
+      "memory"
+    ]
+  },
+  {
+    "pack": "amity-v1",
+    "project": "Anglican-Diocese-82-Claytons-Amity",
+    "url": "https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/vision.html",
+    "title": "Joyful Responsible Abundance",
+    "evidence": "live HTML",
+    "keys": [
+      "genesis",
+      "vision"
+    ]
+  },
+  {
+    "pack": "amity-v1",
+    "project": "Anglican-Diocese-82-Claytons-Amity",
+    "url": "https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/shared-horizon.html",
+    "title": "A shared horizon, a practical beginning",
+    "evidence": "live HTML",
+    "keys": [
+      "horizon",
+      "learning"
+    ]
+  },
+  {
+    "pack": "amity-v1",
+    "project": "Anglican-Diocese-82-Claytons-Amity",
+    "url": "https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/documents.html",
+    "title": "Document library",
+    "evidence": "live HTML",
+    "keys": [
+      "library"
+    ]
+  },
+  {
+    "pack": "amity-v1",
+    "project": "Anglican-Diocese-82-Claytons-Amity",
+    "url": "https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/references.html",
+    "title": "References",
+    "evidence": "live HTML",
+    "keys": [
+      "library"
+    ]
+  },
+  {
+    "pack": "amity-v1",
+    "project": "Anglican-Diocese-82-Claytons-Amity",
+    "url": "https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/source-history.html",
+    "title": "Source history",
+    "evidence": "live HTML",
+    "keys": [
+      "library"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/choose-an-adventure.html",
+    "title": "Choose your own adventure",
+    "evidence": "live HTML",
+    "keys": [
+      "choose-an-adventure",
+      "home"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/food-and-wellbeing.html",
+    "title": "Food, wellbeing and everyday life",
+    "evidence": "live HTML",
+    "keys": [
+      "choose-an-adventure",
+      "food-and-wellbeing"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/",
+    "title": "Joyful Responsible Abundance",
+    "evidence": "live HTML",
+    "keys": [
+      "choose-an-adventure",
+      "community-hours",
+      "food-and-wellbeing",
+      "home",
+      "mutual-futures",
+      "pilot",
+      "projects",
+      "sensorium"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/civic-ai.html",
+    "title": "Civic AI and shared capability",
+    "evidence": "live HTML",
+    "keys": [
+      "civic-ai",
+      "home"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/projects.html",
+    "title": "Connected projects",
+    "evidence": "live HTML",
+    "keys": [
+      "civic-ai",
+      "food-and-wellbeing",
+      "mutual-futures",
+      "projects",
+      "sensorium",
+      "software",
+      "stories",
+      "why-now"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/community-hours.html",
+    "title": "What a Community-Hour records",
+    "evidence": "live HTML",
+    "keys": [
+      "community-hours",
+      "reciprocity"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/corrections.html",
+    "title": "Reading the archive",
+    "evidence": "live HTML",
+    "keys": [
+      "corrections"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/growing-together.html",
+    "title": "Resource the work and grow together",
+    "evidence": "live HTML",
+    "keys": [
+      "growing-together",
+      "home"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/mutual-futures.html",
+    "title": "More possible lives",
+    "evidence": "live HTML",
+    "keys": [
+      "growing-together",
+      "mutual-futures"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/reciprocity.html",
+    "title": "Reciprocity and community thanks",
+    "evidence": "live HTML",
+    "keys": [
+      "home",
+      "reciprocity"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/stories.html",
+    "title": "Stories that help people join",
+    "evidence": "live HTML",
+    "keys": [
+      "home",
+      "stories"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/why-now.html",
+    "title": "Why begin now",
+    "evidence": "live HTML",
+    "keys": [
+      "home",
+      "why-now"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/licence.html",
+    "title": "Strange But True licence",
+    "evidence": "live HTML",
+    "keys": [
+      "licence"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/people-and-purpose.html",
+    "title": "People and purpose",
+    "evidence": "live HTML",
+    "keys": [
+      "people-and-purpose"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/pilot.html",
+    "title": "Begin on Minjerribah",
+    "evidence": "live HTML",
+    "keys": [
+      "people-and-purpose",
+      "pilot"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/sensorium.html",
+    "title": "Your agent, your world, your choices",
+    "evidence": "live HTML",
+    "keys": [
+      "sensorium",
+      "software"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/software.html",
+    "title": "Build the connected software",
+    "evidence": "live HTML",
+    "keys": [
+      "sensorium",
+      "software"
+    ]
+  },
+  {
+    "pack": "chour-v1",
+    "project": "C-Hour-introduction",
+    "url": "https://auraofintelligence.github.io/C-Hour-introduction/site-map.html",
+    "title": "Site map",
+    "evidence": "live HTML",
+    "keys": [
+      "sitemap"
+    ]
+  },
+  {
+    "pack": "oceania-v1",
+    "project": "Oceania-healthy-de-slop-co-ops",
+    "url": "https://auraofintelligence.github.io/Oceania-healthy-de-slop-co-ops/aura-geode/",
+    "title": "Aura Geode Research",
+    "evidence": "live HTML",
+    "keys": [
+      "geode-local-twin",
+      "geode-plasma-wound-research",
+      "geode-prototype-mineral-session",
+      "geode-prototype-modular-exit",
+      "geode-telomere-research",
+      "hero-aura-geode"
+    ]
+  },
+  {
+    "pack": "oceania-v1",
+    "project": "Oceania-healthy-de-slop-co-ops",
+    "url": "https://auraofintelligence.github.io/Oceania-healthy-de-slop-co-ops/a-protopian-gambit/",
+    "title": "A Protopian Gambit",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-a-protopian-gambit",
+      "track-60-days",
+      "track-kintsugi-protocol",
+      "track-primordial-consent"
+    ]
+  },
+  {
+    "pack": "oceania-v1",
+    "project": "Oceania-healthy-de-slop-co-ops",
+    "url": "https://auraofintelligence.github.io/Oceania-healthy-de-slop-co-ops/about/",
+    "title": "About, Connections and Licence",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-about"
+    ]
+  },
+  {
+    "pack": "oceania-v1",
+    "project": "Oceania-healthy-de-slop-co-ops",
+    "url": "https://auraofintelligence.github.io/Oceania-healthy-de-slop-co-ops/",
+    "title": "Oceania Healthy De-Slop Co-ops",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-aura-geode",
+      "hero-co-operative-paths-v2",
+      "hero-evidence",
+      "hero-home-v2",
+      "hero-shared-wellbeing",
+      "sovereign-modern-wellbeing",
+      "track-60-days",
+      "track-kintsugi-protocol",
+      "track-primordial-consent"
+    ]
+  },
+  {
+    "pack": "oceania-v1",
+    "project": "Oceania-healthy-de-slop-co-ops",
+    "url": "https://auraofintelligence.github.io/Oceania-healthy-de-slop-co-ops/co-operative-paths/",
+    "title": "Co-operative Paths",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-co-operative-paths-v2"
+    ]
+  },
+  {
+    "pack": "oceania-v1",
+    "project": "Oceania-healthy-de-slop-co-ops",
+    "url": "https://auraofintelligence.github.io/Oceania-healthy-de-slop-co-ops/oceania/",
+    "title": "Many Places Across Oceania",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-oceania"
+    ]
+  },
+  {
+    "pack": "oceania-v1",
+    "project": "Oceania-healthy-de-slop-co-ops",
+    "url": "https://auraofintelligence.github.io/Oceania-healthy-de-slop-co-ops/public-value/",
+    "title": "Public Value",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-public-value"
+    ]
+  },
+  {
+    "pack": "oceania-v1",
+    "project": "Oceania-healthy-de-slop-co-ops",
+    "url": "https://auraofintelligence.github.io/Oceania-healthy-de-slop-co-ops/shared-wellbeing/",
+    "title": "Shared Wellbeing",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-shared-wellbeing",
+      "sovereign-modern-wellbeing",
+      "track-60-days",
+      "wellbeing-clinical-concept",
+      "wellbeing-sauna-concept"
+    ]
+  },
+  {
+    "pack": "oceania-v1",
+    "project": "Oceania-healthy-de-slop-co-ops",
+    "url": "https://auraofintelligence.github.io/Oceania-healthy-de-slop-co-ops/site-map/",
+    "title": "Site Map",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-site-map"
+    ]
+  },
+  {
+    "pack": "oceania-v1",
+    "project": "Oceania-healthy-de-slop-co-ops",
+    "url": "https://auraofintelligence.github.io/Oceania-healthy-de-slop-co-ops/your-digital-self/",
+    "title": "Your Digital Self",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-your-digital-self",
+      "sovereign-modern-wellbeing"
+    ]
+  },
+  {
+    "pack": "assembly-v1",
+    "project": "UNGA81-Luke-Hayes",
+    "url": "https://auraofintelligence.github.io/UNGA81-Luke-Hayes/about.html",
+    "title": "An open invitation. A clear foundation.",
+    "evidence": "live HTML",
+    "keys": [
+      "about-1536"
+    ]
+  },
+  {
+    "pack": "assembly-v1",
+    "project": "UNGA81-Luke-Hayes",
+    "url": "https://auraofintelligence.github.io/UNGA81-Luke-Hayes/capability.html",
+    "title": "More capability. More choice.",
+    "evidence": "live HTML",
+    "keys": [
+      "capability-1536",
+      "reading-aura-repair-guidance-1536",
+      "reading-civic-compute-1536",
+      "reading-heat-twice-1536"
+    ]
+  },
+  {
+    "pack": "assembly-v1",
+    "project": "UNGA81-Luke-Hayes",
+    "url": "https://auraofintelligence.github.io/UNGA81-Luke-Hayes/",
+    "title": "A fair go in the age of intelligence",
+    "evidence": "live HTML",
+    "keys": [
+      "capability-1536",
+      "futures-1536",
+      "index-1536",
+      "intelligence-1536",
+      "invitation-1536",
+      "livelihoods-1536"
+    ]
+  },
+  {
+    "pack": "assembly-v1",
+    "project": "UNGA81-Luke-Hayes",
+    "url": "https://auraofintelligence.github.io/UNGA81-Luke-Hayes/futures.html",
+    "title": "A garland of possible futures.",
+    "evidence": "live HTML",
+    "keys": [
+      "futures-1536",
+      "reading-aura-shared-learning-1536",
+      "reading-learning-garland-1536",
+      "reading-past-present-future-1536",
+      "reading-reasons-to-continue-1536"
+    ]
+  },
+  {
+    "pack": "assembly-v1",
+    "project": "UNGA81-Luke-Hayes",
+    "url": "https://auraofintelligence.github.io/UNGA81-Luke-Hayes/intelligence.html",
+    "title": "Intelligence with a human centre.",
+    "evidence": "live HTML",
+    "keys": [
+      "intelligence-1536",
+      "reading-aura-timely-travel-1536",
+      "reading-civic-voices-1536"
+    ]
+  },
+  {
+    "pack": "assembly-v1",
+    "project": "UNGA81-Luke-Hayes",
+    "url": "https://auraofintelligence.github.io/UNGA81-Luke-Hayes/invitation.html",
+    "title": "Futures worth inhabiting",
+    "evidence": "live HTML",
+    "keys": [
+      "invitation-1536",
+      "reading-dialogue-1536",
+      "reading-possibility-1536"
+    ]
+  },
+  {
+    "pack": "assembly-v1",
+    "project": "UNGA81-Luke-Hayes",
+    "url": "https://auraofintelligence.github.io/UNGA81-Luke-Hayes/library.html",
+    "title": "Follow the ideas to their sources.",
+    "evidence": "live HTML",
+    "keys": [
+      "library-1536"
+    ]
+  },
+  {
+    "pack": "assembly-v1",
+    "project": "UNGA81-Luke-Hayes",
+    "url": "https://auraofintelligence.github.io/UNGA81-Luke-Hayes/livelihoods.html",
+    "title": "A richer life, in every sense.",
+    "evidence": "live HTML",
+    "keys": [
+      "livelihoods-1536",
+      "reading-community-care-1536",
+      "reading-shared-ownership-1536",
+      "reading-time-to-live-1536"
+    ]
+  },
+  {
+    "pack": "learning-futures-v1",
+    "project": "aura-child-services",
+    "url": "https://auraofintelligence.github.io/aura-child-services/community.html",
+    "title": "Contribution and wellbeing",
+    "evidence": "live HTML",
+    "keys": [
+      "community-mentorship-protopia-v3"
+    ]
+  },
+  {
+    "pack": "learning-futures-v1",
+    "project": "aura-child-services",
+    "url": "https://auraofintelligence.github.io/aura-child-services/",
+    "title": "Welcome",
+    "evidence": "live HTML",
+    "keys": [
+      "creative-project-geometry-v4"
+    ]
+  },
+  {
+    "pack": "learning-futures-v1",
+    "project": "aura-child-services",
+    "url": "https://auraofintelligence.github.io/aura-child-services/adult-opportunities.html",
+    "title": "Growing into adult life",
+    "evidence": "live HTML",
+    "keys": [
+      "future-work-geometry-v4"
+    ]
+  },
+  {
+    "pack": "civic-hubs-v1",
+    "project": "aura-civic-establishment",
+    "url": "https://auraofintelligence.github.io/aura-civic-establishment/",
+    "title": "A civic place. More possibilities.",
+    "evidence": "live HTML",
+    "keys": [
+      "generated-civic-hub-concept-1536"
+    ]
+  },
+  {
+    "pack": "civic-hubs-v1",
+    "project": "aura-civic-establishment",
+    "url": "https://auraofintelligence.github.io/aura-civic-establishment/shared-use.html",
+    "title": "A full week. Open possibilities.",
+    "evidence": "live HTML",
+    "keys": [
+      "generated-night-learning-concept-1536"
+    ]
+  },
+  {
+    "pack": "observer-v1",
+    "project": "aura-genesis-observer-studio",
+    "url": "https://auraofintelligence.github.io/aura-genesis-observer-studio/image-credits.html",
+    "title": "Image credits · Aura Genesis",
+    "evidence": "live HTML",
+    "keys": [
+      "aura-pattern-programming-hero-v1",
+      "geode-workspace-hero-v2",
+      "verse-box-community-v2"
+    ]
+  },
+  {
+    "pack": "observer-v1",
+    "project": "aura-genesis-observer-studio",
+    "url": "https://auraofintelligence.github.io/aura-genesis-observer-studio/",
+    "title": "Aura Genesis · Observer Studio",
+    "evidence": "live HTML",
+    "keys": [
+      "aura-pattern-programming-hero-v1",
+      "geode-workspace-hero-v2",
+      "verse-box-community-v2"
+    ]
+  },
+  {
+    "pack": "observer-v1",
+    "project": "aura-genesis-observer-studio",
+    "url": "https://auraofintelligence.github.io/aura-genesis-observer-studio/guide-settings.html",
+    "title": "The Geode and the Verse Box · Aura Genesis Observer Studio",
+    "evidence": "live HTML",
+    "keys": [
+      "geode-workspace-hero-v2",
+      "verse-box-community-v2"
+    ]
+  },
+  {
+    "pack": "teachers-v1",
+    "project": "aura-teacher-training",
+    "url": "https://auraofintelligence.github.io/aura-teacher-training/movement-5.html",
+    "title": "05 · Science and systems",
+    "evidence": "live HTML",
+    "keys": [
+      "frontier-stewardship-protopia-v3"
+    ]
+  },
+  {
+    "pack": "teachers-v1",
+    "project": "aura-teacher-training",
+    "url": "https://auraofintelligence.github.io/aura-teacher-training/movement-6.html",
+    "title": "06 · Frontier stewardship",
+    "evidence": "live HTML",
+    "keys": [
+      "frontier-stewardship-protopia-v3"
+    ]
+  },
+  {
+    "pack": "teachers-v1",
+    "project": "aura-teacher-training",
+    "url": "https://auraofintelligence.github.io/aura-teacher-training/",
+    "title": "A fair go in the age of superintelligence",
+    "evidence": "live HTML",
+    "keys": [
+      "personal-meaning-geometry-v4",
+      "teacher-studio-geometry-v4"
+    ]
+  },
+  {
+    "pack": "teachers-v1",
+    "project": "aura-teacher-training",
+    "url": "https://auraofintelligence.github.io/aura-teacher-training/movement-1.html",
+    "title": "01 · Personal meaning",
+    "evidence": "live HTML",
+    "keys": [
+      "personal-meaning-geometry-v4"
+    ]
+  },
+  {
+    "pack": "teachers-v1",
+    "project": "aura-teacher-training",
+    "url": "https://auraofintelligence.github.io/aura-teacher-training/movement-2.html",
+    "title": "02 · Learning and reasoning",
+    "evidence": "live HTML",
+    "keys": [
+      "personal-meaning-geometry-v4"
+    ]
+  },
+  {
+    "pack": "teachers-v1",
+    "project": "aura-teacher-training",
+    "url": "https://auraofintelligence.github.io/aura-teacher-training/movement-4.html",
+    "title": "04 · Shared intelligence",
+    "evidence": "live HTML",
+    "keys": [
+      "shared-intelligence-protopia-v3"
+    ]
+  },
+  {
+    "pack": "teachers-v1",
+    "project": "aura-teacher-training",
+    "url": "https://auraofintelligence.github.io/aura-teacher-training/movement-3.html",
+    "title": "03 · Tools and worlds",
+    "evidence": "live HTML",
+    "keys": [
+      "teacher-studio-geometry-v4"
+    ]
+  },
+  {
+    "pack": "verse-v1",
+    "project": "aura-verse-box",
+    "url": "https://auraofintelligence.github.io/aura-verse-box/",
+    "title": "Welcome",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-index-v2"
+    ]
+  },
+  {
+    "pack": "verse-v1",
+    "project": "aura-verse-box",
+    "url": "https://auraofintelligence.github.io/aura-verse-box/sources.html",
+    "title": "Documents & sources",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-sources"
+    ]
+  },
+  {
+    "pack": "life-v1",
+    "project": "aura-whole-of-life",
+    "url": "https://auraofintelligence.github.io/aura-whole-of-life/community-and-futures.html",
+    "title": "A whole life in the community",
+    "evidence": "live HTML",
+    "keys": [
+      "community-and-choice-protopia-v3"
+    ]
+  },
+  {
+    "pack": "life-v1",
+    "project": "aura-whole-of-life",
+    "url": "https://auraofintelligence.github.io/aura-whole-of-life/",
+    "title": "Aura of Intelligence for Adaptive Whole of Life Support",
+    "evidence": "live HTML",
+    "keys": [
+      "places-and-memories-protopia-v3",
+      "whole-life-hero-geometry-v4"
+    ]
+  },
+  {
+    "pack": "life-v1",
+    "project": "aura-whole-of-life",
+    "url": "https://auraofintelligence.github.io/aura-whole-of-life/memory-palaces.html",
+    "title": "Keep the meaning of a place",
+    "evidence": "live HTML",
+    "keys": [
+      "places-and-memories-protopia-v3"
+    ]
+  },
+  {
+    "pack": "life-v1",
+    "project": "aura-whole-of-life",
+    "url": "https://auraofintelligence.github.io/aura-whole-of-life/getting-started.html",
+    "title": "A first account you recognise",
+    "evidence": "live HTML",
+    "keys": [
+      "whole-life-hero-geometry-v4"
+    ]
+  },
+  {
+    "pack": "ballow-v1",
+    "project": "ballow-road-sand-screen-hub",
+    "url": "https://auraofintelligence.github.io/ballow-road-sand-screen-hub/film.html",
+    "title": "Film",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-film"
+    ]
+  },
+  {
+    "pack": "ballow-v1",
+    "project": "ballow-road-sand-screen-hub",
+    "url": "https://auraofintelligence.github.io/ballow-road-sand-screen-hub/funding.html",
+    "title": "Funding",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-funding"
+    ]
+  },
+  {
+    "pack": "ballow-v1",
+    "project": "ballow-road-sand-screen-hub",
+    "url": "https://auraofintelligence.github.io/ballow-road-sand-screen-hub/",
+    "title": "Ballow Road Sand & Screen Hub",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-home"
+    ]
+  },
+  {
+    "pack": "ballow-v1",
+    "project": "ballow-road-sand-screen-hub",
+    "url": "https://auraofintelligence.github.io/ballow-road-sand-screen-hub/markets.html",
+    "title": "Markets",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-markets"
+    ]
+  },
+  {
+    "pack": "ballow-v1",
+    "project": "ballow-road-sand-screen-hub",
+    "url": "https://auraofintelligence.github.io/ballow-road-sand-screen-hub/nearby.html",
+    "title": "Nearby",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-nearby"
+    ]
+  },
+  {
+    "pack": "ballow-v1",
+    "project": "ballow-road-sand-screen-hub",
+    "url": "https://auraofintelligence.github.io/ballow-road-sand-screen-hub/sources.html",
+    "title": "Sources",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-sources"
+    ]
+  },
+  {
+    "pack": "ballow-v1",
+    "project": "ballow-road-sand-screen-hub",
+    "url": "https://auraofintelligence.github.io/ballow-road-sand-screen-hub/sports.html",
+    "title": "Sand Sports",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-sports"
+    ]
+  },
+  {
+    "pack": "ballow-v1",
+    "project": "ballow-road-sand-screen-hub",
+    "url": "https://auraofintelligence.github.io/ballow-road-sand-screen-hub/trust.html",
+    "title": "Local Say",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-trust"
+    ]
+  },
+  {
+    "pack": "ballow-v1",
+    "project": "ballow-road-sand-screen-hub",
+    "url": "https://auraofintelligence.github.io/ballow-road-sand-screen-hub/youth-elders.html",
+    "title": "Youth & Older Locals",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-youth-elders"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/agent-roles.html",
+    "title": "Research computation and paid work",
+    "evidence": "live HTML",
+    "keys": [
+      "agent-roles"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/deployment.html",
+    "title": "Room design and deployment",
+    "evidence": "live HTML",
+    "keys": [
+      "deployment"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/downloads.html",
+    "title": "Read and develop the full plan",
+    "evidence": "live HTML",
+    "keys": [
+      "downloads"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/economics.html",
+    "title": "Cost evidence and calculators",
+    "evidence": "live HTML",
+    "keys": [
+      "economics"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/finance.html",
+    "title": "Finance formulas and calculators",
+    "evidence": "live HTML",
+    "keys": [
+      "finance"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/",
+    "title": "Executive summary",
+    "evidence": "live HTML",
+    "keys": [
+      "index"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/learning.html",
+    "title": "Language teamwork and skill transfer",
+    "evidence": "live HTML",
+    "keys": [
+      "learning"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/licence.html",
+    "title": "Strange But True Public Source Licence",
+    "evidence": "live HTML",
+    "keys": [
+      "licence"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/market.html",
+    "title": "Market and venue evidence",
+    "evidence": "live HTML",
+    "keys": [
+      "market"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/network-tourism.html",
+    "title": "Network and tourism",
+    "evidence": "live HTML",
+    "keys": [
+      "network-tourism"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/partnerships.html",
+    "title": "Local enterprise and partnerships",
+    "evidence": "live HTML",
+    "keys": [
+      "partnerships"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/presentation.html",
+    "title": "Escape Room Team Building",
+    "evidence": "live HTML",
+    "keys": [
+      "presentation"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/renewal.html",
+    "title": "Renewal and rotation",
+    "evidence": "live HTML",
+    "keys": [
+      "renewal"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/roadmap.html",
+    "title": "Research priorities",
+    "evidence": "live HTML",
+    "keys": [
+      "roadmap"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/sitemap.html",
+    "title": "Explore the complete business plan",
+    "evidence": "live HTML",
+    "keys": [
+      "sitemap"
+    ]
+  },
+  {
+    "pack": "escape-v1",
+    "project": "escape-room-team-building",
+    "url": "https://auraofintelligence.github.io/escape-room-team-building/sources.html",
+    "title": "Sources and project connections",
+    "evidence": "live HTML",
+    "keys": [
+      "sources"
+    ]
+  },
+  {
+    "pack": "grain-v1",
+    "project": "grain-by-grain-documentary",
+    "url": "https://auraofintelligence.github.io/grain-by-grain-documentary/boundaries.html",
+    "title": "Boundaries",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-boundaries"
+    ]
+  },
+  {
+    "pack": "grain-v1",
+    "project": "grain-by-grain-documentary",
+    "url": "https://auraofintelligence.github.io/grain-by-grain-documentary/field-map.html",
+    "title": "Repo field map",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-field-map"
+    ]
+  },
+  {
+    "pack": "grain-v1",
+    "project": "grain-by-grain-documentary",
+    "url": "https://auraofintelligence.github.io/grain-by-grain-documentary/",
+    "title": "The Long Game: Grain by Grain",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-home"
+    ]
+  },
+  {
+    "pack": "grain-v1",
+    "project": "grain-by-grain-documentary",
+    "url": "https://auraofintelligence.github.io/grain-by-grain-documentary/mission.html",
+    "title": "Generation city",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-mission"
+    ]
+  },
+  {
+    "pack": "grain-v1",
+    "project": "grain-by-grain-documentary",
+    "url": "https://auraofintelligence.github.io/grain-by-grain-documentary/playbook.html",
+    "title": "Life playbook",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-playbook"
+    ]
+  },
+  {
+    "pack": "grain-v1",
+    "project": "grain-by-grain-documentary",
+    "url": "https://auraofintelligence.github.io/grain-by-grain-documentary/production.html",
+    "title": "Production pathway",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-production"
+    ]
+  },
+  {
+    "pack": "grain-v1",
+    "project": "grain-by-grain-documentary",
+    "url": "https://auraofintelligence.github.io/grain-by-grain-documentary/runtime.html",
+    "title": "90-minute map",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-runtime"
+    ]
+  },
+  {
+    "pack": "bills-v1",
+    "project": "household-bill-check",
+    "url": "https://auraofintelligence.github.io/household-bill-check/bill-check.html",
+    "title": "Contract and fee audit",
+    "evidence": "live HTML",
+    "keys": [
+      "bill-detail"
+    ]
+  },
+  {
+    "pack": "bills-v1",
+    "project": "household-bill-check",
+    "url": "https://auraofintelligence.github.io/household-bill-check/",
+    "title": "Australian Household Bill Check",
+    "evidence": "live HTML",
+    "keys": [
+      "bill-night",
+      "bill-table"
+    ]
+  },
+  {
+    "pack": "bills-v1",
+    "project": "household-bill-check",
+    "url": "https://auraofintelligence.github.io/household-bill-check/mutuals.html",
+    "title": "Straddie Mutuals",
+    "evidence": "live HTML",
+    "keys": [
+      "bill-night",
+      "coastal-weather"
+    ]
+  },
+  {
+    "pack": "middle-v1",
+    "project": "installing-the-missing-middle",
+    "url": "https://auraofintelligence.github.io/installing-the-missing-middle/component-briefs.html",
+    "title": "Three substantial components, developed together",
+    "evidence": "live HTML",
+    "keys": [
+      "component-briefs"
+    ]
+  },
+  {
+    "pack": "middle-v1",
+    "project": "installing-the-missing-middle",
+    "url": "https://auraofintelligence.github.io/installing-the-missing-middle/connections.html",
+    "title": "The work already connected",
+    "evidence": "live HTML",
+    "keys": [
+      "connections"
+    ]
+  },
+  {
+    "pack": "middle-v1",
+    "project": "installing-the-missing-middle",
+    "url": "https://auraofintelligence.github.io/installing-the-missing-middle/economics.html",
+    "title": "Build the numbers around the delivery model",
+    "evidence": "live HTML",
+    "keys": [
+      "economics"
+    ]
+  },
+  {
+    "pack": "middle-v1",
+    "project": "installing-the-missing-middle",
+    "url": "https://auraofintelligence.github.io/installing-the-missing-middle/federation.html",
+    "title": "People and organisations, working as a federation",
+    "evidence": "live HTML",
+    "keys": [
+      "federation"
+    ]
+  },
+  {
+    "pack": "middle-v1",
+    "project": "installing-the-missing-middle",
+    "url": "https://auraofintelligence.github.io/installing-the-missing-middle/",
+    "title": "Installing the Missing Middle",
+    "evidence": "live HTML",
+    "keys": [
+      "index"
+    ]
+  },
+  {
+    "pack": "middle-v1",
+    "project": "installing-the-missing-middle",
+    "url": "https://auraofintelligence.github.io/installing-the-missing-middle/installation.html",
+    "title": "A complete installation, not a box delivered to a building",
+    "evidence": "live HTML",
+    "keys": [
+      "installation"
+    ]
+  },
+  {
+    "pack": "middle-v1",
+    "project": "installing-the-missing-middle",
+    "url": "https://auraofintelligence.github.io/installing-the-missing-middle/learning.html",
+    "title": "Each installation builds the next workforce",
+    "evidence": "live HTML",
+    "keys": [
+      "learning"
+    ]
+  },
+  {
+    "pack": "middle-v1",
+    "project": "installing-the-missing-middle",
+    "url": "https://auraofintelligence.github.io/installing-the-missing-middle/national-discovery.html",
+    "title": "Invite the whole country. Build where the pieces meet.",
+    "evidence": "live HTML",
+    "keys": [
+      "national-discovery"
+    ]
+  },
+  {
+    "pack": "mobility-v1",
+    "project": "moreton-bay-autonomous-mobility",
+    "url": "https://auraofintelligence.github.io/moreton-bay-autonomous-mobility/everyday-journeys.html",
+    "title": "Everyday journeys",
+    "evidence": "live HTML",
+    "keys": [
+      "everyday-journeys"
+    ]
+  },
+  {
+    "pack": "mobility-v1",
+    "project": "moreton-bay-autonomous-mobility",
+    "url": "https://auraofintelligence.github.io/moreton-bay-autonomous-mobility/global-trajectory.html",
+    "title": "Global trajectory",
+    "evidence": "live HTML",
+    "keys": [
+      "global-trajectory"
+    ]
+  },
+  {
+    "pack": "mobility-v1",
+    "project": "moreton-bay-autonomous-mobility",
+    "url": "https://auraofintelligence.github.io/moreton-bay-autonomous-mobility/",
+    "title": "Moreton Bay Autonomous Mobility",
+    "evidence": "live HTML",
+    "keys": [
+      "home"
+    ]
+  },
+  {
+    "pack": "mobility-v1",
+    "project": "moreton-bay-autonomous-mobility",
+    "url": "https://auraofintelligence.github.io/moreton-bay-autonomous-mobility/how-it-works.html",
+    "title": "How it works",
+    "evidence": "live HTML",
+    "keys": [
+      "how-it-works"
+    ]
+  },
+  {
+    "pack": "mobility-v1",
+    "project": "moreton-bay-autonomous-mobility",
+    "url": "https://auraofintelligence.github.io/moreton-bay-autonomous-mobility/pilot-plan.html",
+    "title": "Action plan",
+    "evidence": "live HTML",
+    "keys": [
+      "pilot-plan"
+    ]
+  },
+  {
+    "pack": "mobility-v1",
+    "project": "moreton-bay-autonomous-mobility",
+    "url": "https://auraofintelligence.github.io/moreton-bay-autonomous-mobility/safety-and-trust.html",
+    "title": "Safety & trust",
+    "evidence": "live HTML",
+    "keys": [
+      "safety-and-trust"
+    ]
+  },
+  {
+    "pack": "mobility-v1",
+    "project": "moreton-bay-autonomous-mobility",
+    "url": "https://auraofintelligence.github.io/moreton-bay-autonomous-mobility/site-map.html",
+    "title": "Site map and sources",
+    "evidence": "live HTML",
+    "keys": [
+      "site-map"
+    ]
+  },
+  {
+    "pack": "mobility-v1",
+    "project": "moreton-bay-autonomous-mobility",
+    "url": "https://auraofintelligence.github.io/moreton-bay-autonomous-mobility/take-part.html",
+    "title": "Add local input",
+    "evidence": "live HTML",
+    "keys": [
+      "take-part"
+    ]
+  },
+  {
+    "pack": "mobility-v1",
+    "project": "moreton-bay-autonomous-mobility",
+    "url": "https://auraofintelligence.github.io/moreton-bay-autonomous-mobility/why-moreton-bay.html",
+    "title": "Why Moreton Bay?",
+    "evidence": "live HTML",
+    "keys": [
+      "why-moreton-bay"
+    ]
+  },
+  {
+    "pack": "network-v1",
+    "project": "multi-site-Minjerribah-network",
+    "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/ageing-longevity.html",
+    "title": "Aged care, longevity and rejuvenation research",
+    "evidence": "live HTML",
+    "keys": [
+      "ageing-longevity-hero"
+    ]
+  },
+  {
+    "pack": "network-v1",
+    "project": "multi-site-Minjerribah-network",
+    "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/ballow-road.html",
+    "title": "9 Ballow Road",
+    "evidence": "live HTML",
+    "keys": [
+      "ballow-hero"
+    ]
+  },
+  {
+    "pack": "network-v1",
+    "project": "multi-site-Minjerribah-network",
+    "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/claytons-road.html",
+    "title": "82 Claytons Road",
+    "evidence": "live HTML",
+    "keys": [
+      "claytons-hero"
+    ]
+  },
+  {
+    "pack": "network-v1",
+    "project": "multi-site-Minjerribah-network",
+    "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/connections.html",
+    "title": "Related public work",
+    "evidence": "live HTML",
+    "keys": [
+      "connections-hero"
+    ]
+  },
+  {
+    "pack": "network-v1",
+    "project": "multi-site-Minjerribah-network",
+    "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/documents.html",
+    "title": "Source documents",
+    "evidence": "live HTML",
+    "keys": [
+      "documents-hero"
+    ]
+  },
+  {
+    "pack": "network-v1",
+    "project": "multi-site-Minjerribah-network",
+    "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/",
+    "title": "Minjerribah Site and Service Ideas",
+    "evidence": "live HTML",
+    "keys": [
+      "home-hero"
+    ]
+  },
+  {
+    "pack": "network-v1",
+    "project": "multi-site-Minjerribah-network",
+    "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/housing.html",
+    "title": "Housing",
+    "evidence": "live HTML",
+    "keys": [
+      "housing-hero"
+    ]
+  },
+  {
+    "pack": "network-v1",
+    "project": "multi-site-Minjerribah-network",
+    "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/mens-recovery.html",
+    "title": "Men's recovery camp",
+    "evidence": "live HTML",
+    "keys": [
+      "mens-recovery-hero"
+    ]
+  },
+  {
+    "pack": "network-v1",
+    "project": "multi-site-Minjerribah-network",
+    "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/organisation-builder.html",
+    "title": "Organisation builder",
+    "evidence": "live HTML",
+    "keys": [
+      "organisation-builder-hero"
+    ]
+  },
+  {
+    "pack": "network-v1",
+    "project": "multi-site-Minjerribah-network",
+    "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/sand-screen.html",
+    "title": "Sand and Screen",
+    "evidence": "live HTML",
+    "keys": [
+      "sand-screen-hero"
+    ]
+  },
+  {
+    "pack": "network-v1",
+    "project": "multi-site-Minjerribah-network",
+    "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/seven-mile.html",
+    "title": "7 Mile",
+    "evidence": "live HTML",
+    "keys": [
+      "seven-mile-hero"
+    ]
+  },
+  {
+    "pack": "network-v1",
+    "project": "multi-site-Minjerribah-network",
+    "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/sitemap.html",
+    "title": "Site map",
+    "evidence": "live HTML",
+    "keys": [
+      "sitemap-hero"
+    ]
+  },
+  {
+    "pack": "network-v1",
+    "project": "multi-site-Minjerribah-network",
+    "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/sources.html",
+    "title": "Source trail",
+    "evidence": "live HTML",
+    "keys": [
+      "sources-hero"
+    ]
+  },
+  {
+    "pack": "network-v1",
+    "project": "multi-site-Minjerribah-network",
+    "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/structure.html",
+    "title": "Funding and operating vehicles",
+    "evidence": "live HTML",
+    "keys": [
+      "structure-hero"
+    ]
+  },
+  {
+    "pack": "network-v1",
+    "project": "multi-site-Minjerribah-network",
+    "url": "https://auraofintelligence.github.io/multi-site-Minjerribah-network/women-children.html",
+    "title": "Women and children",
+    "evidence": "live HTML",
+    "keys": [
+      "women-children-hero"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/about.html",
+    "title": "About Mutual Futures",
+    "evidence": "live HTML",
+    "keys": [
+      "about"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/succession.html",
+    "title": "Business succession",
+    "evidence": "live HTML",
+    "keys": [
+      "australian-aviation-v2",
+      "handover-ai"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/roadmap.html",
+    "title": "Possible next steps",
+    "evidence": "live HTML",
+    "keys": [
+      "australian-building"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/intelligence.html",
+    "title": "Personal AI & privacy",
+    "evidence": "live HTML",
+    "keys": [
+      "australian-design"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/simulation.html",
+    "title": "Try a simulation",
+    "evidence": "live HTML",
+    "keys": [
+      "australian-energy"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/",
+    "title": "Joyful Responsible Abundance",
+    "evidence": "live HTML",
+    "keys": [
+      "australian-food",
+      "australian-robotics-v2",
+      "civilisation-upgrade"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/health.html",
+    "title": "Health & care",
+    "evidence": "live HTML",
+    "keys": [
+      "australian-health"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/galactic.html",
+    "title": "The long-term future",
+    "evidence": "live HTML",
+    "keys": [
+      "australian-space-v2"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/resilience.html",
+    "title": "Preparing for disruption",
+    "evidence": "live HTML",
+    "keys": [
+      "australian-water"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/culture.html",
+    "title": "Culture & world stage",
+    "evidence": "live HTML",
+    "keys": [
+      "culture"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/library.html",
+    "title": "Document library",
+    "evidence": "live HTML",
+    "keys": [
+      "library"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/licence.html",
+    "title": "Licence",
+    "evidence": "live HTML",
+    "keys": [
+      "licence"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/livelihoods.html",
+    "title": "Intelligence & income",
+    "evidence": "live HTML",
+    "keys": [
+      "livelihoods"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/oceania.html",
+    "title": "Oceania & Native Nations",
+    "evidence": "live HTML",
+    "keys": [
+      "oceania"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/site-map.html",
+    "title": "Site map",
+    "evidence": "live HTML",
+    "keys": [
+      "sitemap"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/sources.html",
+    "title": "Sources & connections",
+    "evidence": "live HTML",
+    "keys": [
+      "sources"
+    ]
+  },
+  {
+    "pack": "mutual-v1",
+    "project": "mutual-futures",
+    "url": "https://auraofintelligence.github.io/mutual-futures/workforce.html",
+    "title": "Work & life",
+    "evidence": "live HTML",
+    "keys": [
+      "xr-learning"
+    ]
+  },
+  {
+    "pack": "habits-v1",
+    "project": "rough-as-guts",
+    "url": "https://auraofintelligence.github.io/rough-as-guts/habits.html",
+    "title": "Habit ideas · Rough as Guts",
+    "evidence": "live HTML",
+    "keys": [
+      "concept-gardening-habits",
+      "hero-habits"
+    ]
+  },
+  {
+    "pack": "habits-v1",
+    "project": "rough-as-guts",
+    "url": "https://auraofintelligence.github.io/rough-as-guts/men.html",
+    "title": "Men · Rough as Guts",
+    "evidence": "live HTML",
+    "keys": [
+      "concept-men-care-v2",
+      "hero-men-care-v2"
+    ]
+  },
+  {
+    "pack": "habits-v1",
+    "project": "rough-as-guts",
+    "url": "https://auraofintelligence.github.io/rough-as-guts/women.html",
+    "title": "Women · Rough as Guts",
+    "evidence": "live HTML",
+    "keys": [
+      "concept-women-care-v2",
+      "hero-women-care-v2"
+    ]
+  },
+  {
+    "pack": "habits-v1",
+    "project": "rough-as-guts",
+    "url": "https://auraofintelligence.github.io/rough-as-guts/youth.html",
+    "title": "Young Crew · Rough as Guts",
+    "evidence": "live HTML",
+    "keys": [
+      "concept-youth-care-v2",
+      "hero-youth"
+    ]
+  },
+  {
+    "pack": "habits-v1",
+    "project": "rough-as-guts",
+    "url": "https://auraofintelligence.github.io/rough-as-guts/",
+    "title": "Home · Rough as Guts",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-home",
+      "hero-men-care-v2",
+      "hero-women-care-v2",
+      "hero-youth"
+    ]
+  },
+  {
+    "pack": "habits-v1",
+    "project": "rough-as-guts",
+    "url": "https://auraofintelligence.github.io/rough-as-guts/library.html",
+    "title": "Original library · Rough as Guts",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-library"
+    ]
+  },
+  {
+    "pack": "habits-v1",
+    "project": "rough-as-guts",
+    "url": "https://auraofintelligence.github.io/rough-as-guts/pipeline.html",
+    "title": "Product pipeline · Rough as Guts",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-pipeline"
+    ]
+  },
+  {
+    "pack": "habits-v1",
+    "project": "rough-as-guts",
+    "url": "https://auraofintelligence.github.io/rough-as-guts/sitemap.html",
+    "title": "Site map · Rough as Guts",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-sitemap"
+    ]
+  },
+  {
+    "pack": "habits-v1",
+    "project": "rough-as-guts",
+    "url": "https://auraofintelligence.github.io/rough-as-guts/systems.html",
+    "title": "Systems · Rough as Guts",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-systems"
+    ]
+  },
+  {
+    "pack": "habits-v1",
+    "project": "rough-as-guts",
+    "url": "https://auraofintelligence.github.io/rough-as-guts/workplace.html",
+    "title": "Worksites · Rough as Guts",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-workplace-care-v2"
+    ]
+  },
+  {
+    "pack": "sandy-shop-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/alt-home.html",
+    "title": "Explore Sandy",
+    "evidence": "live HTML",
+    "keys": [
+      "container-clubhouse-40ft-members",
+      "founding-tee"
+    ]
+  },
+  {
+    "pack": "sandy-shop-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/site-map.html",
+    "title": "Whole Sandy system",
+    "evidence": "live HTML",
+    "keys": [
+      "container-clubhouse-40ft-members",
+      "enamel-pin-set",
+      "founding-tee"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/site-map.html",
+    "title": "Whole Sandy system",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-01-adult-mixed-volleyball",
+      "balanced-04-family-beach-cricket",
+      "balanced-05-seniors-airbadminton",
+      "balanced-07-teen-beach-football-training",
+      "balanced-09-teen-girls-beach-handball",
+      "balanced-11-junior-tag-rugby-league",
+      "balanced-12-adult-beach-5s-rugby",
+      "balanced-13-teen-beach-ultimate",
+      "balanced-14-adult-beach-tennis",
+      "balanced-16-mothers-daughters-netball",
+      "balanced-17-junior-football-kicking-clinic",
+      "balanced-21-family-roundnet"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-mixed-beach-volleyball.html",
+    "title": "Mixed beach volleyball",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-01-adult-mixed-volleyball",
+      "card-survey-mixed-beach-volleyball",
+      "equip-mixed-beach-volleyball"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sports.html",
+    "title": "Sports catalogue",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-02-teen-volleyball-squad",
+      "balanced-06-junior-airbadminton-lesson",
+      "balanced-08-adult-womens-beach-football",
+      "balanced-10-adult-beach-handball",
+      "balanced-18-adult-afl-marking",
+      "card-sport-beach-5s-rugby",
+      "card-sport-beach-bocce",
+      "card-sport-beach-cricket-family",
+      "card-sport-beach-flags-and-sprints",
+      "card-sport-beach-rugby-league-mixed",
+      "card-sport-beach-tennis-and-net-games",
+      "card-sport-flag-football",
+      "card-sport-netball-crossover",
+      "card-sport-pickleball",
+      "card-sport-roundnet",
+      "card-sport-sand-trap-chip-a-thon",
+      "card-sport-sumo-and-beach-wrestling",
+      "card-sport-touch-football",
+      "card-sport-tug-of-war",
+      "card-sport-ultimate-and-flying-disc"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-beach-cricket.html",
+    "title": "Beach cricket",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-04-family-beach-cricket",
+      "card-survey-beach-cricket",
+      "equip-beach-cricket"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-beach-football.html",
+    "title": "Beach football",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-07-teen-beach-football-training",
+      "card-survey-beach-football",
+      "equip-beach-football"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-beach-handball.html",
+    "title": "Beach handball",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-09-teen-girls-beach-handball",
+      "card-survey-beach-handball-mixed",
+      "equip-beach-handball"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-beach-rugby-league.html",
+    "title": "Beach rugby league",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-11-junior-tag-rugby-league",
+      "card-survey-beach-rugby-league-mixed",
+      "equip-beach-rugby-league"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-beach-5s-rugby.html",
+    "title": "Beach 5s rugby",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-12-adult-beach-5s-rugby",
+      "card-survey-beach-5s-rugby",
+      "equip-beach-5s-rugby"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-ultimate-and-flying-disc.html",
+    "title": "Ultimate frisbee / flying disc",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-13-teen-beach-ultimate",
+      "card-survey-ultimate-and-flying-disc",
+      "equip-ultimate-and-flying-disc"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-beach-tennis-and-net-games.html",
+    "title": "Beach tennis",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-14-adult-beach-tennis",
+      "card-survey-beach-tennis-and-net-games",
+      "equip-beach-tennis-and-net-games"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-netball-crossover.html",
+    "title": "Netball crossover",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-16-mothers-daughters-netball",
+      "card-survey-netball-crossover",
+      "equip-netball-crossover"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-afl-crossover.html",
+    "title": "AFL crossover",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-17-junior-football-kicking-clinic",
+      "card-survey-afl-crossover-mixed",
+      "equip-afl-crossover"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-island-made-formats.html",
+    "title": "Your sport on sand",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-21-family-roundnet",
+      "card-survey-island-made-formats",
+      "equip-island-made-formats"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/programme.html",
+    "title": "Events and cultural programme",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-22-all-ages-club-day",
+      "card-prog-cinema",
+      "card-prog-expo-straddie",
+      "card-prog-markets",
+      "card-prog-youth"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-flag-football.html",
+    "title": "Flag football",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-23-adult-social-flag-pull",
+      "balanced-24-teen-flag-squad",
+      "card-survey-flag-football",
+      "equip-flag-football"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/members.html",
+    "title": "Member clubhouse demo",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-25-families-clubhouse-deck"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/facilities.html",
+    "title": "Facilities and infrastructure",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-27-adult-open-tournament"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/clubhouse.html",
+    "title": "Clubhouse map",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-28-masters-volleyball"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/committee-events.html",
+    "title": "Events and summer programme",
+    "evidence": "live HTML",
+    "keys": [
+      "balanced-30-holiday-come-and-try-day"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/committee-sport.html",
+    "title": "Sport operations",
+    "evidence": "live HTML",
+    "keys": [
+      "card-csport-crossover",
+      "card-csport-league-equal",
+      "card-csport-surface"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/film-club.html",
+    "title": "Film Club",
+    "evidence": "live HTML",
+    "keys": [
+      "card-film-broadcast-straddie",
+      "card-film-festival",
+      "card-film-mediahub"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-beach-bocce.html",
+    "title": "Beach bocce",
+    "evidence": "live HTML",
+    "keys": [
+      "card-survey-beach-bocce",
+      "equip-beach-bocce"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-beach-flags-and-sprints.html",
+    "title": "Beach flags and sprints",
+    "evidence": "live HTML",
+    "keys": [
+      "card-survey-beach-flags-and-sprints",
+      "equip-beach-flags-and-sprints"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/index.html",
+    "title": "One island, many arenas",
+    "evidence": "live HTML",
+    "keys": [
+      "card-survey-home"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-pickleball.html",
+    "title": "Pickleball",
+    "evidence": "live HTML",
+    "keys": [
+      "card-survey-pickleball",
+      "equip-pickleball"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-roundnet.html",
+    "title": "Roundnet",
+    "evidence": "live HTML",
+    "keys": [
+      "card-survey-roundnet",
+      "equip-roundnet"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-sand-trap-chip-a-thon.html",
+    "title": "Sand-trap chip-a-thon",
+    "evidence": "live HTML",
+    "keys": [
+      "card-survey-sand-trap-chip-a-thon",
+      "equip-sand-trap-chip-a-thon"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-sumo-and-beach-wrestling.html",
+    "title": "Sumo and beach wrestling",
+    "evidence": "live HTML",
+    "keys": [
+      "card-survey-sumo-and-beach-wrestling",
+      "equip-sumo-and-beach-wrestling"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-touch-football.html",
+    "title": "Touch football",
+    "evidence": "live HTML",
+    "keys": [
+      "card-survey-touch-football",
+      "equip-touch-football"
+    ]
+  },
+  {
+    "pack": "sandy-play-v1",
+    "project": "Sandy-Sports-Club",
+    "url": "https://sandysportsclub.com/sport-tug-of-war.html",
+    "title": "Tug of war",
+    "evidence": "live HTML",
+    "keys": [
+      "card-survey-tug-of-war",
+      "equip-tug-of-war"
+    ]
+  },
+  {
+    "pack": "reuse-v1",
+    "project": "straddie-tip-loop-lab",
+    "url": "https://auraofintelligence.github.io/straddie-tip-loop-lab/ecosystem.html",
+    "title": "Ecosystem Links",
+    "evidence": "live HTML",
+    "keys": [
+      "ecosystem-links"
+    ]
+  },
+  {
+    "pack": "reuse-v1",
+    "project": "straddie-tip-loop-lab",
+    "url": "https://auraofintelligence.github.io/straddie-tip-loop-lab/forms.html",
+    "title": "AI Context Builder",
+    "evidence": "live HTML",
+    "keys": [
+      "field-records"
+    ]
+  },
+  {
+    "pack": "reuse-v1",
+    "project": "straddie-tip-loop-lab",
+    "url": "https://auraofintelligence.github.io/straddie-tip-loop-lab/governance.html",
+    "title": "Pilot Governance",
+    "evidence": "live HTML",
+    "keys": [
+      "governance-evidence"
+    ]
+  },
+  {
+    "pack": "reuse-v1",
+    "project": "straddie-tip-loop-lab",
+    "url": "https://auraofintelligence.github.io/straddie-tip-loop-lab/",
+    "title": "Straddie Tip Loop Lab",
+    "evidence": "live HTML",
+    "keys": [
+      "home-reuse-depot"
+    ]
+  },
+  {
+    "pack": "reuse-v1",
+    "project": "straddie-tip-loop-lab",
+    "url": "https://auraofintelligence.github.io/straddie-tip-loop-lab/loop.html",
+    "title": "Lawful Loop Design",
+    "evidence": "live HTML",
+    "keys": [
+      "lawful-loop-design"
+    ]
+  },
+  {
+    "pack": "reuse-v1",
+    "project": "straddie-tip-loop-lab",
+    "url": "https://auraofintelligence.github.io/straddie-tip-loop-lab/streams.html",
+    "title": "Material Streams",
+    "evidence": "live HTML",
+    "keys": [
+      "material-streams"
+    ]
+  },
+  {
+    "pack": "reuse-v1",
+    "project": "straddie-tip-loop-lab",
+    "url": "https://auraofintelligence.github.io/straddie-tip-loop-lab/microfactory.html",
+    "title": "Microfactory Tools",
+    "evidence": "live HTML",
+    "keys": [
+      "microfactory-tools"
+    ]
+  },
+  {
+    "pack": "reuse-v1",
+    "project": "straddie-tip-loop-lab",
+    "url": "https://auraofintelligence.github.io/straddie-tip-loop-lab/sources.html",
+    "title": "Sources",
+    "evidence": "live HTML",
+    "keys": [
+      "sources-trail"
+    ]
+  },
+  {
+    "pack": "desire-v1",
+    "project": "strange-but-true-desire-atlas",
+    "url": "https://auraofintelligence.github.io/strange-but-true-desire-atlas/consent.html",
+    "title": "Love and Agency · The Desire Atlas",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-boundaries"
+    ]
+  },
+  {
+    "pack": "desire-v1",
+    "project": "strange-but-true-desire-atlas",
+    "url": "https://auraofintelligence.github.io/strange-but-true-desire-atlas/countries.html",
+    "title": "Country Edition Guides · The Desire Atlas",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-boundaries"
+    ]
+  },
+  {
+    "pack": "desire-v1",
+    "project": "strange-but-true-desire-atlas",
+    "url": "https://auraofintelligence.github.io/strange-but-true-desire-atlas/sources.html",
+    "title": "Sources and Method · The Desire Atlas",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-boundaries"
+    ]
+  },
+  {
+    "pack": "desire-v1",
+    "project": "strange-but-true-desire-atlas",
+    "url": "https://auraofintelligence.github.io/strange-but-true-desire-atlas/",
+    "title": "Build the books. Find the people · The Desire Atlas",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-home"
+    ]
+  },
+  {
+    "pack": "desire-v1",
+    "project": "strange-but-true-desire-atlas",
+    "url": "https://auraofintelligence.github.io/strange-but-true-desire-atlas/licence.html",
+    "title": "Licence and Contact · The Desire Atlas",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-home"
+    ]
+  },
+  {
+    "pack": "desire-v1",
+    "project": "strange-but-true-desire-atlas",
+    "url": "https://auraofintelligence.github.io/strange-but-true-desire-atlas/channels.html",
+    "title": "Sales Channels and Targets · The Desire Atlas",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-market"
+    ]
+  },
+  {
+    "pack": "desire-v1",
+    "project": "strange-but-true-desire-atlas",
+    "url": "https://auraofintelligence.github.io/strange-but-true-desire-atlas/market.html",
+    "title": "Market Data · The Desire Atlas",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-market"
+    ]
+  },
+  {
+    "pack": "desire-v1",
+    "project": "strange-but-true-desire-atlas",
+    "url": "https://auraofintelligence.github.io/strange-but-true-desire-atlas/readers.html",
+    "title": "Audience and Reader Insights · The Desire Atlas",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-market"
+    ]
+  },
+  {
+    "pack": "desire-v1",
+    "project": "strange-but-true-desire-atlas",
+    "url": "https://auraofintelligence.github.io/strange-but-true-desire-atlas/storyworld.html",
+    "title": "Future Worlds and Worldview · The Desire Atlas",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-storyworld"
+    ]
+  },
+  {
+    "pack": "desire-v1",
+    "project": "strange-but-true-desire-atlas",
+    "url": "https://auraofintelligence.github.io/strange-but-true-desire-atlas/gatherings.html",
+    "title": "Conferences and Events · The Desire Atlas",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-tribe"
+    ]
+  },
+  {
+    "pack": "desire-v1",
+    "project": "strange-but-true-desire-atlas",
+    "url": "https://auraofintelligence.github.io/strange-but-true-desire-atlas/tribe.html",
+    "title": "Communities and Forums · The Desire Atlas",
+    "evidence": "live HTML",
+    "keys": [
+      "hero-tribe"
+    ]
+  },
+  {
+    "pack": "notice-art-v1",
+    "project": "straddie-noticeboard-cloudflare",
+    "url": "https://snn.readysetco-op.com/training.html",
+    "title": "Media training for an island arts night",
+    "evidence": "live HTML",
+    "keys": [
+      "island-artists-workshop"
+    ]
+  },
+  {
+    "pack": "notice-art-v1",
+    "project": "straddie-noticeboard-cloudflare",
+    "url": "https://snn.readysetco-op.com/",
+    "title": "Straddie Noticeboard Network · North Stradbroke Island",
+    "evidence": "live HTML",
+    "keys": [
+      "pilot-rehearsal"
+    ]
+  },
+  {
+    "pack": "notice-art-v1",
+    "project": "straddie-noticeboard-cloudflare",
+    "url": "https://snn.readysetco-op.com/visitor-volunteer.html",
+    "title": "Visitor and volunteer operations",
+    "evidence": "live HTML",
+    "keys": [
+      "pilot-rehearsal"
+    ]
+  },
+  {
+    "pack": "culture-v1",
+    "project": "ready-set-co-op-cultural-intelligence-node",
+    "url": "https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/cooperative.html",
+    "title": "The cooperative layer around the node",
+    "evidence": "live HTML",
+    "keys": [
+      "cooperative"
+    ]
+  },
+  {
+    "pack": "culture-v1",
+    "project": "ready-set-co-op-cultural-intelligence-node",
+    "url": "https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/culture.html",
+    "title": "Cultural collaboration before cultural data",
+    "evidence": "live HTML",
+    "keys": [
+      "culture"
+    ]
+  },
+  {
+    "pack": "culture-v1",
+    "project": "ready-set-co-op-cultural-intelligence-node",
+    "url": "https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/digital-twin.html",
+    "title": "Place modelling workloads for Dunwich",
+    "evidence": "live HTML",
+    "keys": [
+      "digital-twin"
+    ]
+  },
+  {
+    "pack": "culture-v1",
+    "project": "ready-set-co-op-cultural-intelligence-node",
+    "url": "https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/dunwich.html",
+    "title": "Dunwich through a local cultural compute node",
+    "evidence": "live HTML",
+    "keys": [
+      "dunwich"
+    ]
+  },
+  {
+    "pack": "culture-v1",
+    "project": "ready-set-co-op-cultural-intelligence-node",
+    "url": "https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/sitemap.html",
+    "title": "Complete sitemap",
+    "evidence": "live HTML",
+    "keys": [
+      "sitemap"
+    ]
+  },
+  {
+    "pack": "culture-v1",
+    "project": "ready-set-co-op-cultural-intelligence-node",
+    "url": "https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/uses.html",
+    "title": "Practical uses for a local node",
+    "evidence": "live HTML",
+    "keys": [
+      "uses"
+    ]
+  },
+  {
+    "pack": "jra-v1",
+    "project": "JRA-Product-Engine-Plan",
+    "url": "https://auraofintelligence.github.io/JRA-Product-Engine-Plan/circular-use.html",
+    "title": "Circular use",
+    "evidence": "live HTML",
+    "keys": [
+      "circular-use"
+    ]
+  },
+  {
+    "pack": "jra-v1",
+    "project": "JRA-Product-Engine-Plan",
+    "url": "https://auraofintelligence.github.io/JRA-Product-Engine-Plan/workbench.html",
+    "title": "Product workbench",
+    "evidence": "live HTML",
+    "keys": [
+      "circular-use",
+      "process",
+      "workbench-journey"
+    ]
+  },
+  {
+    "pack": "jra-v1",
+    "project": "JRA-Product-Engine-Plan",
+    "url": "https://auraofintelligence.github.io/JRA-Product-Engine-Plan/",
+    "title": "JRA Product Engine",
+    "evidence": "live HTML",
+    "keys": [
+      "hero"
+    ]
+  },
+  {
+    "pack": "jra-v1",
+    "project": "JRA-Product-Engine-Plan",
+    "url": "https://auraofintelligence.github.io/JRA-Product-Engine-Plan/how-it-works.html",
+    "title": "How the engine works",
+    "evidence": "live HTML",
+    "keys": [
+      "process"
+    ]
+  },
+  {
+    "pack": "map-v1",
+    "project": "ready-set-co-op-trust-hub",
+    "url": "https://readysetco-op.com/map.html",
+    "title": "Community map symbol library",
+    "evidence": "script",
+    "keys": [
+      "business-services",
+      "community-sports",
+      "facilities-public"
+    ]
+  },
+  {
+    "pack": "fishing-v1",
+    "project": "PLFC-members-club",
+    "url": "https://plfc-clubhouse.auraofintelligence.workers.dev/",
+    "title": "Point Lookout Fishing Club · Finnius",
+    "evidence": "script",
+    "keys": [
+      "finnius-cycle-frames",
+      "finnius-full-body-frame-01",
+      "finnius-full-body-frame-02",
+      "finnius-full-body-frame-03",
+      "finnius-full-body-frame-04",
+      "finnius-full-body-frame-05",
+      "finnius-full-body-frame-06",
+      "finnius-full-body-frame-07",
+      "finnius-full-body-frame-08",
+      "finnius-full-body-frame-09",
+      "finnius-full-body-frame-10",
+      "finnius-full-body-frame-11",
+      "finnius-full-body-frame-12",
+      "finnius-full-body-frame-13",
+      "finnius-full-body-frame-14",
+      "finnius-full-body-frame-15",
+      "finnius-full-body-frame-16",
+      "finnius-full-body-frame-17",
+      "finnius-full-body-frame-18",
+      "finnius-full-body-frame-19",
+      "finnius-full-body-frame-20",
+      "finnius-full-body-frame-21",
+      "finnius-full-body-frame-22",
+      "finnius-full-body-frame-23",
+      "finnius-full-body-frame-24",
+      "finnius-full-body-frame-25",
+      "finnius-full-body-frame-26",
+      "finnius-full-body-frame-27",
+      "finnius-full-body-frame-28",
+      "finnius-full-body-frame-29",
+      "finnius-full-body-frame-30",
+      "finnius-full-body-frame-31",
+      "finnius-full-body-frame-32",
+      "finnius-full-body-frame-33",
+      "finnius-full-body-frame-34",
+      "finnius-full-body-frame-35",
+      "finnius-full-body-frame-36",
+      "finnius-full-body-frame-37",
+      "finnius-full-body-frame-38",
+      "finnius-full-body-frame-39",
+      "finnius-full-body-frame-40",
+      "finnius-full-body-frame-41",
+      "finnius-full-body-frame-42",
+      "finnius-full-body-frame-43",
+      "finnius-full-body-frame-44",
+      "finnius-full-body-frame-45",
+      "finnius-full-body-frame-46",
+      "finnius-full-body-frame-47",
+      "finnius-full-body-frame-48",
+      "finnius-guide-frames",
+      "finnius-portrait-frame-01",
+      "finnius-portrait-frame-02",
+      "finnius-portrait-frame-03",
+      "finnius-portrait-frame-04",
+      "finnius-portrait-frame-05",
+      "finnius-portrait-frame-06",
+      "finnius-portrait-frame-07",
+      "finnius-portrait-frame-08",
+      "finnius-portrait-frame-09",
+      "finnius-portrait-frame-10",
+      "finnius-portrait-frame-11",
+      "finnius-portrait-frame-12",
+      "finnius-portrait-frame-13",
+      "finnius-portrait-frame-14",
+      "finnius-portrait-frame-15",
+      "finnius-portrait-frame-16",
+      "finnius-portrait-frame-17",
+      "finnius-portrait-frame-18",
+      "finnius-portrait-frame-19",
+      "finnius-portrait-frame-20",
+      "finnius-portrait-frame-21",
+      "finnius-portrait-frame-22",
+      "finnius-portrait-frame-23",
+      "finnius-portrait-frame-24",
+      "finnius-portrait-frame-25",
+      "finnius-portrait-frame-26",
+      "finnius-portrait-frame-27",
+      "finnius-portrait-frame-28",
+      "finnius-portrait-frame-29",
+      "finnius-portrait-frame-30",
+      "finnius-portrait-frame-31",
+      "finnius-portrait-frame-32",
+      "finnius-portrait-frame-33",
+      "finnius-portrait-frame-34",
+      "finnius-portrait-frame-35",
+      "finnius-portrait-frame-36",
+      "finnius-portrait-frame-37",
+      "finnius-portrait-frame-38",
+      "finnius-portrait-frame-39",
+      "finnius-portrait-frame-40",
+      "finnius-portrait-frame-41",
+      "finnius-portrait-frame-42",
+      "finnius-portrait-frame-43",
+      "finnius-portrait-frame-44",
+      "finnius-portrait-frame-45",
+      "finnius-portrait-frame-46",
+      "finnius-portrait-frame-47",
+      "finnius-portrait-frame-48"
+    ]
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "An independent proposal, open to useful participation",
+    "pack": "resilience-v1",
+    "keys": [
+      "about-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/about.html",
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "Make the next step concrete",
+    "pack": "resilience-v1",
+    "keys": [
+      "build-together-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/build-together.html",
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "C-Hour: reciprocity that strengthens community",
+    "pack": "resilience-v1",
+    "keys": [
+      "c-hours-1536",
+      "de-slop-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/c-hours.html",
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "Connect capability without assuming the outcome",
+    "pack": "resilience-v1",
+    "keys": [
+      "connected-capability-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/connected-capability.html",
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "Keep information and responsibility clear",
+    "pack": "resilience-v1",
+    "keys": [
+      "disruption-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/disruption.html",
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "Readiness grows in ordinary life",
+    "pack": "resilience-v1",
+    "keys": [
+      "everyday-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/everyday.html",
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "Aura of Intelligence for disaster resilience and recovery",
+    "pack": "resilience-v1",
+    "keys": [
+      "build-together-1536",
+      "c-hours-1536",
+      "disruption-1536",
+      "index-1536",
+      "people-work-1536",
+      "preparedness-1536",
+      "recovery-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/",
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "Read the document. Follow the evidence.",
+    "pack": "resilience-v1",
+    "keys": [
+      "library-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/library.html",
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "Authorship, reuse and discovery",
+    "pack": "resilience-v1",
+    "keys": [
+      "licence-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/licence.html",
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "A dependable local doorway",
+    "pack": "resilience-v1",
+    "keys": [
+      "continuity-test-1536",
+      "network-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/network.html",
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "More ways to learn, work and contribute",
+    "pack": "resilience-v1",
+    "keys": [
+      "people-work-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/people-work.html",
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "A personal Aura, beginning with you",
+    "pack": "resilience-v1",
+    "keys": [
+      "personal-aura-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/personal-aura.html",
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "Practise together, then learn from the experience",
+    "pack": "resilience-v1",
+    "keys": [
+      "practice-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/practice.html",
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "Prepare around the life people actually live",
+    "pack": "resilience-v1",
+    "keys": [
+      "preparedness-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/preparedness.html",
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "Recovery continues into a fuller life",
+    "pack": "resilience-v1",
+    "keys": [
+      "memory-place-1536",
+      "recovery-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/recovery.html",
+    "evidence": "live HTML"
+  },
+  {
+    "project": "aura-disaster-resilience",
+    "title": "Find a useful place to begin",
+    "pack": "resilience-v1",
+    "keys": [
+      "site-map-1536"
+    ],
+    "url": "https://auraofintelligence.github.io/aura-disaster-resilience/site-map.html",
+    "evidence": "live HTML"
   }
 ]

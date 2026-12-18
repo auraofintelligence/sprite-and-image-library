@@ -14,6 +14,8 @@ From any sibling checkout, point Python at this repo. The commands below use onl
 
 ```sh
 python -X utf8 ../sprite-and-image-library/tools/library.py search ferry --kind sprite
+python -X utf8 ../sprite-and-image-library/tools/library.py search --latest --kind sheet --sort pages
+python -X utf8 ../sprite-and-image-library/tools/library.py search finnius --kind sprite --sort sheet --json
 python -X utf8 ../sprite-and-image-library/tools/library.py show straddie.island-ferry@1
 python -X utf8 ../sprite-and-image-library/tools/library.py where straddie.island-ferry@1
 python -X utf8 ../sprite-and-image-library/tools/library.py copy straddie.island-ferry@1 assets/shared
@@ -23,6 +25,10 @@ python -X utf8 ../sprite-and-image-library/tools/library.py verify
 
 The copy command writes a versioned file and a matching credit receipt beside it. It refuses to replace changed files. For structured search output add --json. The scan command lists tracked images using the current working files, flags exact duplicates and shows catalogue matches. Keep its output local until reviewed. A matching file alone does not establish public use.
 
+## Batches and sheets
+
+Use one new integer `edition` per intake batch on each new pack. Original packs default to 1. Retain earlier editions and increment `version` separately when pixels change. Latest additions sorts by intake batch. On a sheet with `exports: true` each cell key points to a separately licensed and credited sprite entry in that pack. Its exported dimensions can differ from the sheet rectangle. Use `fps` on sequential animation sheets. Run `python tools/library.py verify` after rebuilding.
+
 ## Refresh sources
 
-Run tools/network.py with a reviewed sibling project-atlas checkout. Review domain overrides. tools/links.py prints candidate public page links for review. tools/usage.py --live reads pinned sibling Git sources for the five HTML adapters and refreshes usage.json. Keep manually reviewed script, CSS and export mappings in placements.json. Run tools/check_links.py --all to find failed public destinations. Review changes before committing any refresh.
+Run tools/network.py with a reviewed sibling project-atlas checkout. Review tools/directory-additions.json and domain overrides. Merge reviewed navigation changes into links.json while preserving still-current sitemap entries. tools/links.py prints candidate public page links for review. tools/usage.py --live reads pinned sibling Git sources for the five HTML adapters and refreshes usage.json. Keep manually reviewed script, CSS and export mappings in placements.json. Run tools/check_links.py --all to find failed public destinations. Review changes before committing any refresh.

@@ -1,0 +1,93 @@
+{
+  "key": "open-mic",
+  "version": 1,
+  "collection": "Headline open mic",
+  "project": "straddie-headline-open-mic",
+  "source": "straddie-headline-open-mic",
+  "commit": "28ab5d05de41df3cc6204d539e32d57706199d15",
+  "webroot": "",
+  "evidence": "README.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on straddie-headline-open-mic by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/straddie-headline-open-mic\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "island",
+    "news",
+    "music"
+  ],
+  "style": "Follow the framing and palette of the Headline open mic collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "hero-archive",
+      "title": "Headline open mic · Archive",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-archive.webp",
+      "sha256": "1b318d21befb6d576c40adf974d7377905e5bbcf7e65803905485286881edd90",
+      "tags": [
+        "hero",
+        "archive"
+      ]
+    },
+    {
+      "key": "hero-headlines",
+      "title": "Headlines",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-headlines.webp",
+      "sha256": "cee869b765a6302afdf68976d9ee631fe993196489856a7b46f267a8cf4600be",
+      "tags": [
+        "hero",
+        "headlines"
+      ]
+    },
+    {
+      "key": "hero-home",
+      "title": "Headline open mic overview",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-home.webp",
+      "sha256": "fe36dfab55f70a67d7e233a1baa9c0319f7e8dd0cd6fc128ebe54aab8b69a45d",
+      "tags": [
+        "hero",
+        "home"
+      ]
+    },
+    {
+      "key": "hero-open-mic",
+      "title": "Open mic",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-open-mic.webp",
+      "sha256": "1d98f4c9451d7e92e88ce2eae18983de8c81dc69944de9638eedbb1d2a28442b",
+      "tags": [
+        "hero",
+        "open",
+        "mic"
+      ]
+    },
+    {
+      "key": "hero-site-map",
+      "title": "Site map",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-site-map.webp",
+      "sha256": "f104fb8ccfe7a0faeb4f44c9e0f6db6567e9cada048032bb4406f6a6cf6d90c7",
+      "tags": [
+        "hero",
+        "site",
+        "map"
+      ]
+    },
+    {
+      "key": "hero-sources",
+      "title": "Headline open mic · Sources",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-sources.webp",
+      "sha256": "904e03ac744fb7f7652977dffa3327db3139c7e633dffa8830d332c4c98fc064",
+      "tags": [
+        "hero",
+        "sources"
+      ]
+    }
+  ],
+  "edition": 2
+}

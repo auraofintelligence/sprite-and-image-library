@@ -1,0 +1,1035 @@
+{
+  "key": "anglers",
+  "version": 1,
+  "collection": "Angler avatars",
+  "project": "PLFC-members-club",
+  "source": "PLFC-members-club",
+  "commit": "aec248539eed50d40ab66a4ad060d05d8eef3de3",
+  "webroot": "public/",
+  "evidence": "README.md",
+  "licence": "LICENSE",
+  "credit": "Based on PLFC-members-club by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/PLFC-members-club\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Character",
+    "Animation"
+  ],
+  "tags": [
+    "fishing",
+    "avatar",
+    "character"
+  ],
+  "style": "Preserve the original aspect ratio, outline weight and transparent margins. Match companion icons in this set.",
+  "items": [
+    {
+      "key": "angler-01-in-motion",
+      "title": "Mint bucket hat · 01 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-01.webp",
+      "sha256": "098dff25682aa9c666dc2f0c0f872f21e6f9756c6165ee6d48ba50e6a42cec6c",
+      "tags": [
+        "angler",
+        "01",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-02-in-motion",
+      "title": "Yellow sun hat · 02 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-02.webp",
+      "sha256": "4a53cfeb8d6104e13b8fe805485c063d45aebfdd689e0bd63d0c1301d89a2f56",
+      "tags": [
+        "angler",
+        "02",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-03-in-motion",
+      "title": "Purple glasses · 03 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-03.webp",
+      "sha256": "12c1d5ece95af676859d56745178930aa55c36be50155caf09f5c8e0fff4e969",
+      "tags": [
+        "angler",
+        "03",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-04-in-motion",
+      "title": "Blue fish cap · 04 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-04.webp",
+      "sha256": "e72e2a2d1a606283a9d793610f083fae1124614ec00ec6ed7dd41fb1eb7af827",
+      "tags": [
+        "angler",
+        "04",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-05-in-motion",
+      "title": "Straw hat · 05 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-05.webp",
+      "sha256": "2f9d1d484f1490439309059794273fe56dc336595bb16864c2f83c9d289be886",
+      "tags": [
+        "angler",
+        "05",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-06-in-motion",
+      "title": "Olive shirt · 06 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-06.webp",
+      "sha256": "85a3e6cbd453f36fcb8cb7cec5d1c85648b3ee7624d652fa58efbca97e87dd13",
+      "tags": [
+        "angler",
+        "06",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-07-in-motion",
+      "title": "Flower in red cap · 07 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-07.webp",
+      "sha256": "4b9a4dd4b93918b8f0dc7d1120978caff509e58e79121736f248ffcc419c4b71",
+      "tags": [
+        "angler",
+        "07",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-08-in-motion",
+      "title": "Blue collar · 08 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-08.webp",
+      "sha256": "4bb522095ecf2a7ee79f6187147853a2bd2d337bf744ae2378903a90ceffa57d",
+      "tags": [
+        "angler",
+        "08",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-09-in-motion",
+      "title": "Blue brim and braid · 09 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-09.webp",
+      "sha256": "fc405f0627a0865f67ebb343a2bbabbee261e6bbde6f23b3a5eb46517737a3f7",
+      "tags": [
+        "angler",
+        "09",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-10-in-motion",
+      "title": "Ranger glasses · 10 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-10.webp",
+      "sha256": "e24f528c5a99036fce18da3bb1f1b9c9f5d5d0ca5d4ceb6c72a81ea18675f9f3",
+      "tags": [
+        "angler",
+        "10",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-11-in-motion",
+      "title": "Pink visor · 11 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-11.webp",
+      "sha256": "06ae56b393a45ef28ffc80c70c3f8c7e92a706336374ec9bc47ff262a0f22f18",
+      "tags": [
+        "angler",
+        "11",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-12-in-motion",
+      "title": "Navy cap · 12 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-12.webp",
+      "sha256": "40c371b33cc5e96f74ec55bcf952282acfb9f4cb9d1032002d233ae1e7a40be1",
+      "tags": [
+        "angler",
+        "12",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-13-in-motion",
+      "title": "Orange visor · 13 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-13.webp",
+      "sha256": "0fca8292d6fb59c8b5f292817ea092c1bdea897649b6ffefb9e1b71af819b68d",
+      "tags": [
+        "angler",
+        "13",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-14-in-motion",
+      "title": "Blue polo · 14 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-14.webp",
+      "sha256": "4c7a265db965a8500cefff509669d6319017c5a2283d65cb85df7d908268fbd3",
+      "tags": [
+        "angler",
+        "14",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-15-in-motion",
+      "title": "Lilac bucket hat · 15 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-15.webp",
+      "sha256": "27ab4035f155ebc15de347379fcedac4ff92085fa7f62764f3caedb82dd5fbcd",
+      "tags": [
+        "angler",
+        "15",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-16-in-motion",
+      "title": "Red neckerchief · 16 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-16.webp",
+      "sha256": "0e1149113d5069967a7e57cb19d9a06e9af7e1e1ab342249c6c17feb90926ace",
+      "tags": [
+        "angler",
+        "16",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-17-in-motion",
+      "title": "Yellow beach hat · 17 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-17.webp",
+      "sha256": "31db83a598b79fac64b084aff580073c39b531e852d29b5074c1b078f17b18c9",
+      "tags": [
+        "angler",
+        "17",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-18-in-motion",
+      "title": "Auburn curls · 18 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-18.webp",
+      "sha256": "6a8dba05af6f803836660c9f7659bfc3fafb8d99f8f66b56a13b53127b1a5f06",
+      "tags": [
+        "angler",
+        "18",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-19-in-motion",
+      "title": "Red quiff · 19 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-19.webp",
+      "sha256": "f5e549a6f86823dea1104bbaaa02563ecd15eb6e3868cd5737a015ee58b242d6",
+      "tags": [
+        "angler",
+        "19",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-20-in-motion",
+      "title": "Sunglasses on head · 20 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-20.webp",
+      "sha256": "5f2aedd48742c5e3c65b4db4b4ccf507b6724457fa90a6f7059a71f5a0f9ba73",
+      "tags": [
+        "angler",
+        "20",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-21-in-motion",
+      "title": "Silver bob · 21 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-21.webp",
+      "sha256": "d6511e8570689123f12d29db1e7da378f032a798a8015b9835b1daceb00887d6",
+      "tags": [
+        "angler",
+        "21",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-22-in-motion",
+      "title": "Khaki bucket hat · 22 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-22.webp",
+      "sha256": "82fe127f1cfb69c51b38f9d595e325fdf43c6093c00889812b716578273334d5",
+      "tags": [
+        "angler",
+        "22",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-23-in-motion",
+      "title": "Teal cap · 23 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-23.webp",
+      "sha256": "9d4aa9cf22cdbbfd64d90771f0a1612d0e23b3f46930f61bcbf26650ab9a6e7a",
+      "tags": [
+        "angler",
+        "23",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-24-in-motion",
+      "title": "Striped beanie · 24 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-24.webp",
+      "sha256": "befdc111fbc25c54bd2434513ccf2f45c7a5cb63010c68410b7694fb39520f86",
+      "tags": [
+        "angler",
+        "24",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-25-in-motion",
+      "title": "Green visor · 25 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-25.webp",
+      "sha256": "e567b9698607abb876754539cbffc29fb3009cbebe742a2f5754233355be5ab7",
+      "tags": [
+        "angler",
+        "25",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-26-in-motion",
+      "title": "Gold polo · 26 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-26.webp",
+      "sha256": "06265cd53425b944f3a8dce3ec759b8c647b72be27888b5edc7d3ac03662a452",
+      "tags": [
+        "angler",
+        "26",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-27-in-motion",
+      "title": "Braided sun hat · 27 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-27.webp",
+      "sha256": "747150dbdf5c2b3d4b71586859fc71952b8e60e99c3b4b633430b7730c521da4",
+      "tags": [
+        "angler",
+        "27",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-28-in-motion",
+      "title": "Teal turban · 28 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-28.webp",
+      "sha256": "16d7019e346601fe286906791f21368633a7c55f4f4d81e6e3a12707a1ea6d86",
+      "tags": [
+        "angler",
+        "28",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-29-in-motion",
+      "title": "Lilac glasses · 29 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-29.webp",
+      "sha256": "d175aaea8da632b139582af9a0c594f2af9fc23a303fcdb569dccec5b2baeda6",
+      "tags": [
+        "angler",
+        "29",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-30-in-motion",
+      "title": "Sand shirt · 30 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-30.webp",
+      "sha256": "536869b73952d4cfb2eff050c40e7ae6d20a1c206d7212ba19f2eb8a49ed3a27",
+      "tags": [
+        "angler",
+        "30",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-31-in-motion",
+      "title": "Red legionnaire cap · 31 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-31.webp",
+      "sha256": "d08be3effb4e55bc05bbf0277b38864502a0c10376b18e4f7aa1e1d382ef934f",
+      "tags": [
+        "angler",
+        "31",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-32-in-motion",
+      "title": "White bob · 32 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-32.webp",
+      "sha256": "e896623325e09f95fd423b79cbef1c13d73d87dd5319235ece06358e417d2477",
+      "tags": [
+        "angler",
+        "32",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-33-in-motion",
+      "title": "Golden camp shirt · 33 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-33.webp",
+      "sha256": "26f206a6b5a02d36c4bd78fe024ea69b2d342ee71c68b30d24f85618f5e10396",
+      "tags": [
+        "angler",
+        "33",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-34-in-motion",
+      "title": "Cream brim · 34 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-34.webp",
+      "sha256": "c6dbc1aac365ca857d1f2f9810f972434c73ba1c0bafd1530dc8a1d35f77024e",
+      "tags": [
+        "angler",
+        "34",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-35-in-motion",
+      "title": "Orange hoodie · 35 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-35.webp",
+      "sha256": "8ccf9b18ab3c60bb4b2e6ca77d6f67db1c88676578dc3a3e59decd8425d0354e",
+      "tags": [
+        "angler",
+        "35",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-36-in-motion",
+      "title": "Mint collar · 36 animated",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/angler-36.webp",
+      "sha256": "9d6e2f063fdc326ae0953933aa12e13ef1f6cfbdef06731156e75a912b51ed12",
+      "tags": [
+        "angler",
+        "36",
+        "animated"
+      ]
+    },
+    {
+      "key": "angler-01-portrait",
+      "title": "Mint bucket hat · 01 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-01.webp",
+      "sha256": "2a77b8bcd4e40e3cd0efab8c334c9ac29899bd3113cfcc64b6a37a44b04d4a65",
+      "tags": [
+        "angler",
+        "01",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-02-portrait",
+      "title": "Yellow sun hat · 02 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-02.webp",
+      "sha256": "830b8806a19c1846a1f0040f7a6291e35123dc5306ad41a655763c4662a716a8",
+      "tags": [
+        "angler",
+        "02",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-03-portrait",
+      "title": "Purple glasses · 03 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-03.webp",
+      "sha256": "c14f1b539f2e0b9bd5315009b0a80c5cd88ea6f83e4a6830a42c3dcabf8d2ebf",
+      "tags": [
+        "angler",
+        "03",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-04-portrait",
+      "title": "Blue fish cap · 04 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-04.webp",
+      "sha256": "376ac7e5f06ae68b4c1dc1c8b204d75b7c7dcf37e9be585a1b6e62ba218f6dd1",
+      "tags": [
+        "angler",
+        "04",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-05-portrait",
+      "title": "Straw hat · 05 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-05.webp",
+      "sha256": "6116cefa94197b6cc3815f28c5efd5a00ab27e98b4243cdb2274a8c38142cdf8",
+      "tags": [
+        "angler",
+        "05",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-06-portrait",
+      "title": "Olive shirt · 06 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-06.webp",
+      "sha256": "170947dd3a301d0b86fa11784b28c10d1191d57955b56e45d61f724ace751eaa",
+      "tags": [
+        "angler",
+        "06",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-07-portrait",
+      "title": "Flower in red cap · 07 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-07.webp",
+      "sha256": "c4077e30a70c23b4146022341e33f0395005f32e103321f59af972bdf86a8e00",
+      "tags": [
+        "angler",
+        "07",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-08-portrait",
+      "title": "Blue collar · 08 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-08.webp",
+      "sha256": "8ed4d67c8c45ea3a11a411beeee8bc1ecb72a8a7cc38503f8a250a53bf56b0bb",
+      "tags": [
+        "angler",
+        "08",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-09-portrait",
+      "title": "Blue brim and braid · 09 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-09.webp",
+      "sha256": "02bc50ddb559b7828f5462fd758c1a3f5b011ab8cd5c4a80ad2c7635ee486172",
+      "tags": [
+        "angler",
+        "09",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-10-portrait",
+      "title": "Ranger glasses · 10 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-10.webp",
+      "sha256": "5cc6d6f5c57fa42a7d347460b4baa0766e115694aeccbf9d7e9ee1b2d1b6bfb2",
+      "tags": [
+        "angler",
+        "10",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-11-portrait",
+      "title": "Pink visor · 11 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-11.webp",
+      "sha256": "049a75935196cdaa7e2bf395cea995c1274c37f2de0b21a79fea61ca4cc4d6a6",
+      "tags": [
+        "angler",
+        "11",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-12-portrait",
+      "title": "Navy cap · 12 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-12.webp",
+      "sha256": "b83a9f908be355a952e423ec307aeb4b3646a2831ccf2265ecca4abf9bfb3785",
+      "tags": [
+        "angler",
+        "12",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-13-portrait",
+      "title": "Orange visor · 13 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-13.webp",
+      "sha256": "26fc64a1b34a769776a8aa0cbf26cbaeb20c9f97882ba4248fb5f0f1ce592891",
+      "tags": [
+        "angler",
+        "13",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-14-portrait",
+      "title": "Blue polo · 14 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-14.webp",
+      "sha256": "89f8f202cc7aee838413cc8d2e92f6ffd2ae4dd4688949633a8f35d1a25aaf8d",
+      "tags": [
+        "angler",
+        "14",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-15-portrait",
+      "title": "Lilac bucket hat · 15 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-15.webp",
+      "sha256": "729af8aa8ef23337a64cea21e8a1415500cc3ec66786bab419fc20112100d43f",
+      "tags": [
+        "angler",
+        "15",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-16-portrait",
+      "title": "Red neckerchief · 16 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-16.webp",
+      "sha256": "9ba5ffb84fd867779916c1619919c5859dc48f433c99bba5644c3465cc6542ae",
+      "tags": [
+        "angler",
+        "16",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-17-portrait",
+      "title": "Yellow beach hat · 17 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-17.webp",
+      "sha256": "f260101b4c58939d66a0335f4ed4a5cf042fc8a75a85cc37d76b62b8fc41e2c7",
+      "tags": [
+        "angler",
+        "17",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-18-portrait",
+      "title": "Auburn curls · 18 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-18.webp",
+      "sha256": "c4ccbf5818ad28e16cab976031af00dffbdf6c02ae565249118f136d1847371a",
+      "tags": [
+        "angler",
+        "18",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-19-portrait",
+      "title": "Red quiff · 19 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-19.webp",
+      "sha256": "2f0f9e33a1685106d90024d5829866cbe0c949b9d952ff35ba52f0448b3bb59a",
+      "tags": [
+        "angler",
+        "19",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-20-portrait",
+      "title": "Sunglasses on head · 20 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-20.webp",
+      "sha256": "cc4d2e10e33972ca41a8b19b8cf9727e6389a9835b09ce7a517fc7865bf74bf4",
+      "tags": [
+        "angler",
+        "20",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-21-portrait",
+      "title": "Silver bob · 21 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-21.webp",
+      "sha256": "cb614899a3af962cc5f4dbbc70944a7c54a2cb4a4a142abcdd27efaf355cca83",
+      "tags": [
+        "angler",
+        "21",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-22-portrait",
+      "title": "Khaki bucket hat · 22 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-22.webp",
+      "sha256": "b4be9b2bee28b72d15c0610d912665ebfb8c0d48bb8b6ee02d68de6cafda6d24",
+      "tags": [
+        "angler",
+        "22",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-23-portrait",
+      "title": "Teal cap · 23 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-23.webp",
+      "sha256": "40dfbb9031947c2391b92d5a430a5c6b9f65beef4ede47df3c75b14bf333b344",
+      "tags": [
+        "angler",
+        "23",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-24-portrait",
+      "title": "Striped beanie · 24 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-24.webp",
+      "sha256": "a4bb69ee3fc88f2e98b1186370a41f7104c13323f7b97a89749f21a3f3f36d34",
+      "tags": [
+        "angler",
+        "24",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-25-portrait",
+      "title": "Green visor · 25 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-25.webp",
+      "sha256": "886fffe19b65f74c8ec4650c7c552a27d2ed759e41f2dd82478d565d708992a9",
+      "tags": [
+        "angler",
+        "25",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-26-portrait",
+      "title": "Gold polo · 26 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-26.webp",
+      "sha256": "c1b1c60597673a5d967478218de4bd84eadb307abffb30af8a14f751e98884bd",
+      "tags": [
+        "angler",
+        "26",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-27-portrait",
+      "title": "Braided sun hat · 27 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-27.webp",
+      "sha256": "29f0b349e29e457c87b7d15132ffe3eef8c9294a273e3e94a485fe9a70bb8b6d",
+      "tags": [
+        "angler",
+        "27",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-28-portrait",
+      "title": "Teal turban · 28 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-28.webp",
+      "sha256": "3fb63a576af62a3d9b2657d5b78c1fa161ca1f3f6363a6b6ffa5ce71107dd424",
+      "tags": [
+        "angler",
+        "28",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-29-portrait",
+      "title": "Lilac glasses · 29 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-29.webp",
+      "sha256": "44b5634b5e0bf3ee643634a36ce6ab7c430d0c14b2f85572f55c5e2f88d834e1",
+      "tags": [
+        "angler",
+        "29",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-30-portrait",
+      "title": "Sand shirt · 30 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-30.webp",
+      "sha256": "83de962c912d4f2db6639f24fa558390b5331294aeed86f941b461702aca12ef",
+      "tags": [
+        "angler",
+        "30",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-31-portrait",
+      "title": "Red legionnaire cap · 31 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-31.webp",
+      "sha256": "1106134cc38815d0f18371a817d74de959e5164339f14f46283b5d4113e4cbc1",
+      "tags": [
+        "angler",
+        "31",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-32-portrait",
+      "title": "White bob · 32 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-32.webp",
+      "sha256": "85183afa3a962b54bacf67ae4b6ba7d56a365cadbd8a81e90b34710e1a6f5b06",
+      "tags": [
+        "angler",
+        "32",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-33-portrait",
+      "title": "Golden camp shirt · 33 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-33.webp",
+      "sha256": "bd79a1015cab71e8b6ecbaada11137a8e02c9a29f0d4b949fc8402927b2161ac",
+      "tags": [
+        "angler",
+        "33",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-34-portrait",
+      "title": "Cream brim · 34 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-34.webp",
+      "sha256": "527ea60565f36c0bcbcd1fc88805121cb28c3376fd9920cebc41314a010ef0ea",
+      "tags": [
+        "angler",
+        "34",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-35-portrait",
+      "title": "Orange hoodie · 35 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-35.webp",
+      "sha256": "0c91c9eded4a34ecb8960948e62ed9dd117420467e3ac1086da4fe585877dc06",
+      "tags": [
+        "angler",
+        "35",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-36-portrait",
+      "title": "Mint collar · 36 still",
+      "kind": "sprite",
+      "sourcePath": "public/assets/avatars/still/angler-36.webp",
+      "sha256": "4d80e5c92efa2d1bfb309278a796b6ccc9170630c0e3be09e9b6ea2b935ef2bb",
+      "tags": [
+        "angler",
+        "36",
+        "still"
+      ]
+    },
+    {
+      "key": "angler-sheet-1",
+      "title": "Angler crew 1",
+      "kind": "sheet",
+      "sourcePath": "public/assets/avatars/angler-sheet-1.webp",
+      "sha256": "0c487ef4e226c2190eea35572530fda553632cf20b573978b1a222a13c024db7",
+      "tags": [
+        "animated",
+        "portrait",
+        "avatar"
+      ],
+      "grid": [
+        6,
+        3
+      ],
+      "cells": [
+        {
+          "key": "angler-01-in-motion"
+        },
+        {
+          "key": "angler-02-in-motion"
+        },
+        {
+          "key": "angler-03-in-motion"
+        },
+        {
+          "key": "angler-04-in-motion"
+        },
+        {
+          "key": "angler-05-in-motion"
+        },
+        {
+          "key": "angler-06-in-motion"
+        },
+        {
+          "key": "angler-07-in-motion"
+        },
+        {
+          "key": "angler-08-in-motion"
+        },
+        {
+          "key": "angler-09-in-motion"
+        },
+        {
+          "key": "angler-10-in-motion"
+        },
+        {
+          "key": "angler-11-in-motion"
+        },
+        {
+          "key": "angler-12-in-motion"
+        },
+        {
+          "key": "angler-13-in-motion"
+        },
+        {
+          "key": "angler-14-in-motion"
+        },
+        {
+          "key": "angler-15-in-motion"
+        },
+        {
+          "key": "angler-16-in-motion"
+        },
+        {
+          "key": "angler-17-in-motion"
+        },
+        {
+          "key": "angler-18-in-motion"
+        }
+      ],
+      "exports": true
+    },
+    {
+      "key": "angler-sheet-2",
+      "title": "Angler crew 2",
+      "kind": "sheet",
+      "sourcePath": "public/assets/avatars/angler-sheet-2.webp",
+      "sha256": "8550b912813afa5cc5528c1a6c83bebf8f700c3e2f40f012b5638c8f17653bc6",
+      "tags": [
+        "animated",
+        "portrait",
+        "avatar"
+      ],
+      "grid": [
+        6,
+        3
+      ],
+      "cells": [
+        {
+          "key": "angler-19-in-motion"
+        },
+        {
+          "key": "angler-20-in-motion"
+        },
+        {
+          "key": "angler-21-in-motion"
+        },
+        {
+          "key": "angler-22-in-motion"
+        },
+        {
+          "key": "angler-23-in-motion"
+        },
+        {
+          "key": "angler-24-in-motion"
+        },
+        {
+          "key": "angler-25-in-motion"
+        },
+        {
+          "key": "angler-26-in-motion"
+        },
+        {
+          "key": "angler-27-in-motion"
+        },
+        {
+          "key": "angler-28-in-motion"
+        },
+        {
+          "key": "angler-29-in-motion"
+        },
+        {
+          "key": "angler-30-in-motion"
+        },
+        {
+          "key": "angler-31-in-motion"
+        },
+        {
+          "key": "angler-32-in-motion"
+        },
+        {
+          "key": "angler-33-in-motion"
+        },
+        {
+          "key": "angler-34-in-motion"
+        },
+        {
+          "key": "angler-35-in-motion"
+        },
+        {
+          "key": "angler-36-in-motion"
+        }
+      ],
+      "exports": true
+    }
+  ],
+  "edition": 2
+}

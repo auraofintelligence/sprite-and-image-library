@@ -1,0 +1,146 @@
+{
+  "key": "ballow",
+  "version": 1,
+  "collection": "Ballow Road",
+  "project": "ballow-road-sand-screen-hub",
+  "source": "ballow-road-sand-screen-hub",
+  "commit": "d5c90ce4d06f091d113e1014299034d4c50f05dc",
+  "webroot": "",
+  "evidence": "sources.html",
+  "licence": "LICENCE.md",
+  "credit": "Based on ballow-road-sand-screen-hub by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/ballow-road-sand-screen-hub\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "island",
+    "sport",
+    "cinema",
+    "Straddie"
+  ],
+  "style": "Follow the framing and palette of the Ballow Road collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "hero-film",
+      "title": "Ballow Road · Film",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-film.webp",
+      "sha256": "074c8073226a7a8e33d2ed005a431e10a8c79f1d04721beaba5eaa8de46a12b9",
+      "tags": [
+        "hero",
+        "film"
+      ],
+      "alt": "Outdoor cinema and local film crew at an evening community gathering"
+    },
+    {
+      "key": "hero-funding",
+      "title": "Funding",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-funding.webp",
+      "sha256": "0281d121b148ff19dad2cc7c458241f7f720450de6a4c9d0bac929dbf7dbab73",
+      "tags": [
+        "hero",
+        "funding"
+      ],
+      "alt": "Community members reviewing grant folders, budget sketches and a site plan at a table"
+    },
+    {
+      "key": "hero-home",
+      "title": "Ballow Road overview",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-home.webp",
+      "sha256": "bc32cc66634bec77202cc050963cb1223769a4f45267760cda785e586a9d27d8",
+      "tags": [
+        "hero",
+        "home"
+      ],
+      "alt": "Evening community hub near the ferry with sand sport, outdoor cinema and all-ages gathering"
+    },
+    {
+      "key": "hero-markets",
+      "title": "Markets",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-markets.webp",
+      "sha256": "cdf5b8c9d9df153c6b7a3532e0291a4cb08736c89c13afc1450fa5edc1989308",
+      "tags": [
+        "hero",
+        "markets"
+      ],
+      "alt": "Night market beside a ferry-gateway community hub with local stalls and seated older locals"
+    },
+    {
+      "key": "hero-nearby",
+      "title": "Nearby",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-nearby.webp",
+      "sha256": "cdec56af374709c59797494de127acd51cb198fa591dce5d19e8d9608fc5e2b0",
+      "tags": [
+        "hero",
+        "nearby"
+      ],
+      "alt": "People reviewing a tabletop island map with ferry, hub, market and sports reserve markers"
+    },
+    {
+      "key": "hero-site",
+      "title": "Ballow Road · Site",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-site.webp",
+      "sha256": "eca578bd044289d5ac000d1b2dff40e406a8082245d550179f6c72c852098591",
+      "tags": [
+        "hero",
+        "site"
+      ]
+    },
+    {
+      "key": "hero-sources",
+      "title": "Ballow Road · Sources",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-sources.webp",
+      "sha256": "9965ee7944bdac70d45a4b55a7f201d3d5cb5718c060a8de5f52c06e1ca2e114",
+      "tags": [
+        "hero",
+        "sources"
+      ],
+      "alt": "People checking source documents, maps and public evidence together"
+    },
+    {
+      "key": "hero-sports",
+      "title": "Sports",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-sports.webp",
+      "sha256": "7c098c225405d7d3ee414ec0aae3658b365b0217d58975519b35e7697e8d4e67",
+      "tags": [
+        "hero",
+        "sports"
+      ],
+      "alt": "Sheltered sand courts with families, elders and young people using modular sport facilities"
+    },
+    {
+      "key": "hero-trust",
+      "title": "Trust",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-trust.webp",
+      "sha256": "e96d913acf864145be8cf79bd3c70abd3d579f6f21ecd1cfd429425ab65946ac",
+      "tags": [
+        "hero",
+        "trust"
+      ],
+      "alt": "All-ages community meeting under shade beside coastal trees"
+    },
+    {
+      "key": "hero-youth-elders",
+      "title": "Youth elders",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-youth-elders.webp",
+      "sha256": "ad801b951f9bb9eaac385113ca8d10a41e62ef630556f97181a9a93afb59f678",
+      "tags": [
+        "hero",
+        "youth",
+        "elders"
+      ],
+      "alt": "Young people helping older residents with phones, media and sport at a community hub"
+    }
+  ],
+  "edition": 2
+}

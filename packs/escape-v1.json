@@ -1,0 +1,203 @@
+{
+  "key": "escape",
+  "version": 1,
+  "collection": "Escape rooms",
+  "project": "escape-room-team-building",
+  "source": "escape-room-team-building",
+  "commit": "d4be97e3a1b47ea83d1ca99a76c8fa697832493c",
+  "webroot": "",
+  "evidence": "RIGHTS.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on escape-room-team-building by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/escape-room-team-building\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "games",
+    "teamwork",
+    "puzzles"
+  ],
+  "style": "Follow the framing and palette of the Escape rooms collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "agent-roles",
+      "title": "Agent roles",
+      "kind": "art",
+      "sourcePath": "assets/heroes/agent-roles.webp",
+      "sha256": "ab8060bcff19ad2cf90a5ab72fefc9e10a49033f69e8b600874321fd0e9eaa2c",
+      "tags": [
+        "agent",
+        "roles"
+      ],
+      "alt": "One founder planning proposed AI-assisted work at a calm desk with blank role cards and abstract screens"
+    },
+    {
+      "key": "deployment",
+      "title": "Deployment",
+      "kind": "art",
+      "sourcePath": "assets/heroes/deployment.webp",
+      "sha256": "f8be9b83a6f7dabc6697b7ca3aafdb123ce465353413216a31730a8ba09856ac",
+      "tags": [
+        "deployment"
+      ],
+      "alt": "Two skilled tradespeople and an apprentice assembling a reusable timber escape-room wall module in a bright Australian workshop."
+    },
+    {
+      "key": "downloads",
+      "title": "Downloads",
+      "kind": "art",
+      "sourcePath": "assets/heroes/downloads.webp",
+      "sha256": "2a687694e57880d4840baabbd07f10542b4008e186381e5a5c231a89ec56ed7e",
+      "tags": [
+        "downloads"
+      ],
+      "alt": "A printed business-plan book and tablet arranged on a clean desk beside simple architectural materials"
+    },
+    {
+      "key": "economics",
+      "title": "Economics",
+      "kind": "art",
+      "sourcePath": "assets/heroes/economics.webp",
+      "sha256": "025aab3a7dc5f0df3194b2eeb62ed80b3cd968d7badf67fd632d8075f8ca01a7",
+      "tags": [
+        "economics"
+      ],
+      "alt": "A tabletop model of modular escape rooms with coloured booking tokens and replaceable room components"
+    },
+    {
+      "key": "finance",
+      "title": "Finance",
+      "kind": "art",
+      "sourcePath": "assets/heroes/finance.webp",
+      "sha256": "ac75675e5373fb8a2bf9a70daceab36305b2b3662d1ee4e9c108b97f1c7723e7",
+      "tags": [
+        "finance"
+      ],
+      "alt": "A careful selection of restored furniture, practical tools and room fittings in a bright reuse warehouse"
+    },
+    {
+      "key": "index",
+      "title": "Escape rooms overview",
+      "kind": "art",
+      "sourcePath": "assets/heroes/index.webp",
+      "sha256": "989b77fd29716b4d0605b4b6bf1b032215ff314f8b8f483097fcefd78c2073c2",
+      "tags": [
+        "index"
+      ],
+      "alt": "A welcoming Australian regional heritage warehouse converted into a beautiful immersive escape room venue."
+    },
+    {
+      "key": "learning",
+      "title": "Learning",
+      "kind": "art",
+      "sourcePath": "assets/heroes/learning.webp",
+      "sha256": "1d5a7c6b6907c1a448acb4ce053911b81e7519f97cd34057d94258daf4cd34f0",
+      "tags": [
+        "learning"
+      ],
+      "alt": "A multigenerational group cooperating around a tactile puzzle in a welcoming immersive room"
+    },
+    {
+      "key": "licence",
+      "title": "Escape rooms · Licence",
+      "kind": "art",
+      "sourcePath": "assets/heroes/licence.webp",
+      "sha256": "091a1c861315ddb48fd1c7e5b9de2341381dec7c13f0f14af2c16c686bd47034",
+      "tags": [
+        "licence"
+      ],
+      "alt": "A brass key beside an open blank agreement and a carved timber puzzle box"
+    },
+    {
+      "key": "market",
+      "title": "Market",
+      "kind": "art",
+      "sourcePath": "assets/heroes/market.webp",
+      "sha256": "bc47989d7e3c8d8f622119e4e3503798179648efd6e9f51a6f1106c79fc29861",
+      "tags": [
+        "market"
+      ],
+      "alt": "A contemporary Australian coastal town visitor precinct on a pleasant afternoon, several small groups of travellers choosing experiences, a charming immersive puzzle attraction among an independent cafe and local craft shop."
+    },
+    {
+      "key": "network-tourism",
+      "title": "Network tourism",
+      "kind": "art",
+      "sourcePath": "assets/heroes/network-tourism.webp",
+      "sha256": "ecad902ba83277f92bc4190b821ef339bda4331101369df34431cd9d0a16ab4c",
+      "tags": [
+        "network",
+        "tourism"
+      ],
+      "alt": "A group of four adult friends on an Australian regional rail and road holiday, stepping from a restored country railway station toward a curious puzzle venue in a former station workshop, bikes and a cafe nearby, rolling hills and eucalyptus, go"
+    },
+    {
+      "key": "partnerships",
+      "title": "Partnerships",
+      "kind": "art",
+      "sourcePath": "assets/heroes/partnerships.webp",
+      "sha256": "7277fec968d92bd81b1fd13f0725d2a2321e056eacba9f3aef9a78d3f186f457",
+      "tags": [
+        "partnerships"
+      ],
+      "alt": "A small visitor group welcomed by local hosts at a regional Australian cafe and visitor centre"
+    },
+    {
+      "key": "presentation",
+      "title": "Presentation",
+      "kind": "art",
+      "sourcePath": "assets/heroes/presentation.webp",
+      "sha256": "ceebf17f6003dddc3d3d5f73aef75c1d5a6449701c6cc512a07a6955685df8b2",
+      "tags": [
+        "presentation"
+      ],
+      "alt": "A small immersive venue presentation with local people viewing room concept artwork on a large screen"
+    },
+    {
+      "key": "renewal",
+      "title": "Renewal",
+      "kind": "art",
+      "sourcePath": "assets/heroes/renewal.webp",
+      "sha256": "a80df28c4c8f5123743b80f3031ca4f83ae5e4afee5cfa16a9f9ba19fed4c3d4",
+      "tags": [
+        "renewal"
+      ],
+      "alt": "Craft workers refurbishing interchangeable scenic panels and puzzle mechanisms for an escape room"
+    },
+    {
+      "key": "roadmap",
+      "title": "Roadmap",
+      "kind": "art",
+      "sourcePath": "assets/heroes/roadmap.webp",
+      "sha256": "ac0f09397540c0cae4f323171b443bf6a65137c54468d878c278191b688b4163",
+      "tags": [
+        "roadmap"
+      ],
+      "alt": "An early escape-room prototype with a full-size door frame and small test mechanisms in a design studio"
+    },
+    {
+      "key": "sitemap",
+      "title": "Escape rooms · Sitemap",
+      "kind": "art",
+      "sourcePath": "assets/heroes/sitemap.webp",
+      "sha256": "c8d0dfa3739070e6330791bf048a8a760f5ef89a7b16fa9e6d407544fd06c1bb",
+      "tags": [
+        "sitemap"
+      ],
+      "alt": "An imaginative miniature Australian coastal and regional landscape linked by winding travel routes"
+    },
+    {
+      "key": "sources",
+      "title": "Escape rooms · Sources",
+      "kind": "art",
+      "sourcePath": "assets/heroes/sources.webp",
+      "sha256": "eab428a528f89f0c1fbe3c7db11627295682c435ee5c81fe87c3deb3e08bce05",
+      "tags": [
+        "sources"
+      ],
+      "alt": "A quiet research library with source books, printed documents and maps arranged for careful reading"
+    }
+  ],
+  "edition": 2
+}

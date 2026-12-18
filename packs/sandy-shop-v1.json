@@ -1,0 +1,243 @@
+{
+  "key": "sandy-shop",
+  "version": 1,
+  "collection": "Sandy store",
+  "project": "Sandy-Sports-Club",
+  "source": "Sandy-Sports-Club",
+  "commit": "ce95ec7db03c1df11f81f32ce0b72e8bc7208aae",
+  "webroot": "",
+  "evidence": "docs/store-demo-image-prompts.json",
+  "licence": "LICENCE.md",
+  "credit": "Based on Sandy Sports Club proposal by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\r\nOriginal project: https://github.com/auraofintelligence/Sandy-Sports-Club\r\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Product",
+    "Story card"
+  ],
+  "tags": [
+    "sport",
+    "club",
+    "products",
+    "merchandise"
+  ],
+  "style": "Keep items centred against the original setting. These are product concepts for a demonstration store.",
+  "items": [
+    {
+      "key": "adult-rash-vest",
+      "title": "Adult rash vest",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/adult-rash-vest.webp",
+      "sha256": "733fe449b22a6102562de83ad78a9991737f0136c2892aeb090fda863cc79ffa",
+      "tags": [
+        "adult",
+        "rash",
+        "vest"
+      ]
+    },
+    {
+      "key": "beach-towel",
+      "title": "Beach towel",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/beach-towel.webp",
+      "sha256": "ab3c501299f61ae16342920eab8dcd894ff45001d27495d6c64f5bbd9efc2c29",
+      "tags": [
+        "beach",
+        "towel"
+      ]
+    },
+    {
+      "key": "bucket-hat",
+      "title": "Bucket hat",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/bucket-hat.webp",
+      "sha256": "3f2fa89eeee5f571244408cd2e5624146cdf68ea2ec1be862f497d7b3c10f5ae",
+      "tags": [
+        "bucket",
+        "hat"
+      ]
+    },
+    {
+      "key": "container-clubhouse-40ft-members",
+      "title": "Container clubhouse 40ft members",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/container-clubhouse-40ft-members.webp",
+      "sha256": "ba9c2d0a1debe5d9e38c4aa950a08043da727ce99729a15633e2e57a2f67e94a",
+      "tags": [
+        "container",
+        "clubhouse",
+        "40ft",
+        "members"
+      ]
+    },
+    {
+      "key": "court-visor",
+      "title": "Court visor",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/court-visor.webp",
+      "sha256": "c6800bd21faa2bd0e4e6cf79e6c7c864b95775167c27e7b4121effa14e2ecde9",
+      "tags": [
+        "court",
+        "visor"
+      ]
+    },
+    {
+      "key": "courts-fund",
+      "title": "Courts fund",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/courts-fund.webp",
+      "sha256": "686dc2436a263970af72ec6d71b38d0a97d2a6bb57b94e2069d8205cb7c86549",
+      "tags": [
+        "courts",
+        "fund"
+      ]
+    },
+    {
+      "key": "drink-bottle",
+      "title": "Drink bottle",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/drink-bottle.webp",
+      "sha256": "77089324b3944a6d363e05fd87af7be22910a5a41ce236c20b00cc33b2bd58d6",
+      "tags": [
+        "drink",
+        "bottle"
+      ]
+    },
+    {
+      "key": "enamel-pin-set",
+      "title": "Enamel pin set",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/enamel-pin-set.webp",
+      "sha256": "98bd2a8bc59ed0c89aa76dc34e133a1010c1ff6bda5eac46a14451a0b71cd10c",
+      "tags": [
+        "enamel",
+        "pin",
+        "set"
+      ]
+    },
+    {
+      "key": "film-club-tee",
+      "title": "Film club tee",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/film-club-tee.webp",
+      "sha256": "668f03b8cfd7c710959018b716815b17252bf04fb549aec421487e8ae5cd753d",
+      "tags": [
+        "film",
+        "club",
+        "tee"
+      ]
+    },
+    {
+      "key": "film-club-tote",
+      "title": "Film club tote",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/film-club-tote.webp",
+      "sha256": "af06ff700fe534f5f2785d885a1bfec9a6be6b1a2905411e20a178b75aa8e76e",
+      "tags": [
+        "film",
+        "club",
+        "tote"
+      ]
+    },
+    {
+      "key": "founding-tee",
+      "title": "Founding tee",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/founding-tee.webp",
+      "sha256": "8a5c45b16949218a70832910adb802fa5f36e62ed7533374bf8e58031309b1c5",
+      "tags": [
+        "founding",
+        "tee"
+      ]
+    },
+    {
+      "key": "kids-rash-vest",
+      "title": "Kids rash vest",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/kids-rash-vest.webp",
+      "sha256": "d82c3347c48b7fd0cb7fb1d9f51cff34865bd89b3f743fec57974a541050d452",
+      "tags": [
+        "kids",
+        "rash",
+        "vest"
+      ]
+    },
+    {
+      "key": "mozzie-tee",
+      "title": "Mozzie tee",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/mozzie-tee.webp",
+      "sha256": "a2fd08681054b1e62a1d04a4b6cc44eeb3b81314957b14621ecacd4edafb8962",
+      "tags": [
+        "mozzie",
+        "tee"
+      ]
+    },
+    {
+      "key": "sandy-hoodie",
+      "title": "Sandy hoodie",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/sandy-hoodie.webp",
+      "sha256": "a17f1662b51fbf21075d159119a424e20120d92a1d143f5f18ad0db3817f56be",
+      "tags": [
+        "sandy",
+        "hoodie"
+      ]
+    },
+    {
+      "key": "screen-fund",
+      "title": "Screen fund",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/screen-fund.webp",
+      "sha256": "b9b858813215a08978336ace0036d884c8578ed143dd07174eb89000f26c637c",
+      "tags": [
+        "screen",
+        "fund"
+      ]
+    },
+    {
+      "key": "sticker-pack",
+      "title": "Sticker pack",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/sticker-pack.webp",
+      "sha256": "14c44057495a576fe170b48c47244c14e99bb3dfd0b2dd63a3604fd1c7ad8bcc",
+      "tags": [
+        "sticker",
+        "pack"
+      ]
+    },
+    {
+      "key": "three-towns-postcards",
+      "title": "Three towns postcards",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/three-towns-postcards.webp",
+      "sha256": "e0799f10f2f074f7d739bb8c572a886a1977dbb482d825c5652b57ed6fd6856a",
+      "tags": [
+        "three",
+        "towns",
+        "postcards"
+      ]
+    },
+    {
+      "key": "training-singlet",
+      "title": "Training singlet",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/training-singlet.webp",
+      "sha256": "5db5e65628989fd8d2c4ecfadef6afe8cc85b89e094c6e13bd5b00a329bede4a",
+      "tags": [
+        "training",
+        "singlet"
+      ]
+    },
+    {
+      "key": "trucker-cap",
+      "title": "Trucker cap",
+      "kind": "art",
+      "sourcePath": "assets/store-demo/trucker-cap.webp",
+      "sha256": "5bb3098b0068410023d9e5b336f28b5cde0823d8a6883935a4aa14e9404a35f7",
+      "tags": [
+        "trucker",
+        "cap"
+      ]
+    }
+  ],
+  "edition": 2
+}

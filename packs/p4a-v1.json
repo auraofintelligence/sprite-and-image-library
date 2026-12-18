@@ -1,0 +1,631 @@
+{
+  "key": "p4a",
+  "version": 1,
+  "collection": "P4A civic tools",
+  "project": "p4a-membership",
+  "source": "p4a-membership",
+  "commit": "dbdd088abbae447a6003761808a4247dcc9b3147",
+  "webroot": "public/",
+  "evidence": "public/civic-icons.css",
+  "licence": "LICENCE.md",
+  "credit": "Based on p4a-membership by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/p4a-membership\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Navigation",
+    "Illustration"
+  ],
+  "tags": [
+    "democracy",
+    "civic",
+    "navigation"
+  ],
+  "style": "Preserve the original aspect ratio, outline weight and transparent margins. Match companion icons in this set.",
+  "items": [
+    {
+      "key": "aura-genesis-geode",
+      "title": "Aura genesis geode",
+      "kind": "sprite",
+      "sourcePath": "public/artwork/aura-genesis-geode.png",
+      "sha256": "71ec19a8736b9a0ae70345d4df00729e49158b70202c583880616997fe06fdc6",
+      "tags": [
+        "aura",
+        "genesis",
+        "geode"
+      ]
+    },
+    {
+      "key": "campaign-command-centre",
+      "title": "Campaign command centre",
+      "kind": "sprite",
+      "sourcePath": "public/artwork/campaign-command-centre.png",
+      "sha256": "79194c882f870585e8c88f3c9c4b95faf9e2416336ec1a3be59a4f8557ba4135",
+      "tags": [
+        "campaign",
+        "command",
+        "centre"
+      ]
+    },
+    {
+      "key": "civic-training",
+      "title": "Civic training",
+      "kind": "sprite",
+      "sourcePath": "public/artwork/civic-training.png",
+      "sha256": "29aaec064f2aa10881cb519f7ade3cb914a6ccff0469f7afd05f22d2068f9191",
+      "tags": [
+        "civic",
+        "training"
+      ]
+    },
+    {
+      "key": "connected-ideas-icons",
+      "title": "Connected ideas icons",
+      "kind": "sheet",
+      "sourcePath": "public/artwork/connected-ideas-icons.png",
+      "sha256": "e1351397ce73a14c2330a67d842c266cba0da9c0eec3a86459a54c6d1b722589",
+      "tags": [
+        "connected",
+        "ideas",
+        "icons"
+      ],
+      "grid": [
+        3,
+        2
+      ],
+      "cells": [
+        {
+          "key": "personal-relevance",
+          "title": "Personal relevance",
+          "tags": [
+            "personal",
+            "relevance"
+          ]
+        },
+        {
+          "key": "committee-table",
+          "title": "Committee table",
+          "tags": [
+            "committee",
+            "table"
+          ]
+        },
+        {
+          "key": "twin-islands",
+          "title": "Twin islands",
+          "tags": [
+            "twin",
+            "islands"
+          ]
+        },
+        {
+          "key": "redlands-civic-hall",
+          "title": "Redlands civic hall",
+          "tags": [
+            "redlands",
+            "civic",
+            "hall"
+          ]
+        },
+        {
+          "key": "mobile-scan",
+          "title": "Mobile scan",
+          "tags": [
+            "mobile",
+            "scan"
+          ]
+        },
+        {
+          "key": "crystal-geode",
+          "title": "Crystal geode",
+          "tags": [
+            "crystal",
+            "geode"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electoral-readiness",
+      "title": "Electoral readiness",
+      "kind": "sprite",
+      "sourcePath": "public/artwork/electoral-readiness.png",
+      "sha256": "d1514e46b803dbd2eb4ba1f40ffa2c657fffebfea35b8ba3bbe49d33eb6dd74f",
+      "tags": [
+        "electoral",
+        "readiness"
+      ]
+    },
+    {
+      "key": "p4a-civic-icons-v1",
+      "title": "Civic icons",
+      "kind": "sheet",
+      "sourcePath": "public/artwork/p4a-civic-icons-v1.png",
+      "sha256": "36cf57b4d5bfe0fdc0704df323d0c1413dc3a7840a2269d81cad3bbbc7a849fe",
+      "tags": [
+        "p4a",
+        "civic",
+        "icons",
+        "v1"
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "cells": [
+        {
+          "key": "home-base",
+          "title": "Home base",
+          "tags": [
+            "home",
+            "base"
+          ],
+          "rect": [
+            80,
+            96,
+            200,
+            200
+          ]
+        },
+        {
+          "key": "project-blocks",
+          "title": "Project blocks",
+          "tags": [
+            "project",
+            "blocks"
+          ],
+          "rect": [
+            384,
+            99,
+            200,
+            200
+          ]
+        },
+        {
+          "key": "priority-compass",
+          "title": "Priority compass",
+          "tags": [
+            "priority",
+            "compass"
+          ],
+          "rect": [
+            674,
+            93,
+            200,
+            200
+          ]
+        },
+        {
+          "key": "people-talking",
+          "title": "People talking",
+          "tags": [
+            "people",
+            "talking"
+          ],
+          "rect": [
+            962,
+            97,
+            200,
+            200
+          ]
+        },
+        {
+          "key": "neighbourhood-groups",
+          "title": "Neighbourhood groups",
+          "tags": [
+            "neighbourhood",
+            "groups"
+          ],
+          "rect": [
+            78,
+            388,
+            200,
+            200
+          ]
+        },
+        {
+          "key": "time-contributions",
+          "title": "Time contributions",
+          "tags": [
+            "time",
+            "contributions"
+          ],
+          "rect": [
+            372,
+            386,
+            200,
+            200
+          ]
+        },
+        {
+          "key": "transparency-ledger",
+          "title": "Transparency ledger",
+          "tags": [
+            "transparency",
+            "ledger"
+          ],
+          "rect": [
+            681,
+            386,
+            200,
+            200
+          ]
+        },
+        {
+          "key": "connected-ideas",
+          "title": "Connected ideas",
+          "tags": [
+            "connected",
+            "ideas"
+          ],
+          "rect": [
+            962,
+            384,
+            200,
+            200
+          ]
+        },
+        {
+          "key": "constitution-scroll",
+          "title": "Constitution scroll",
+          "tags": [
+            "constitution",
+            "scroll"
+          ],
+          "rect": [
+            88,
+            676,
+            200,
+            200
+          ]
+        },
+        {
+          "key": "membership-pass",
+          "title": "Membership pass",
+          "tags": [
+            "membership",
+            "pass"
+          ],
+          "rect": [
+            380,
+            671,
+            200,
+            200
+          ]
+        },
+        {
+          "key": "island-workshop",
+          "title": "Island workshop",
+          "tags": [
+            "island",
+            "workshop"
+          ],
+          "rect": [
+            672,
+            672,
+            200,
+            200
+          ]
+        },
+        {
+          "key": "growing-abundance",
+          "title": "Growing abundance",
+          "tags": [
+            "growing",
+            "abundance"
+          ],
+          "rect": [
+            962,
+            670,
+            200,
+            200
+          ]
+        },
+        {
+          "key": "local-computing",
+          "title": "Local computing",
+          "tags": [
+            "local",
+            "computing"
+          ],
+          "rect": [
+            89,
+            962,
+            200,
+            200
+          ]
+        },
+        {
+          "key": "verse-box-booth",
+          "title": "Verse Box booth",
+          "tags": [
+            "verse",
+            "box",
+            "booth"
+          ],
+          "rect": [
+            385,
+            960,
+            200,
+            200
+          ]
+        },
+        {
+          "key": "legal-scales",
+          "title": "Legal scales",
+          "tags": [
+            "legal",
+            "scales"
+          ],
+          "rect": [
+            670,
+            961,
+            200,
+            200
+          ]
+        },
+        {
+          "key": "household-bills",
+          "title": "Household bills",
+          "tags": [
+            "household",
+            "bills"
+          ],
+          "rect": [
+            964,
+            962,
+            200,
+            200
+          ]
+        }
+      ]
+    },
+    {
+      "key": "p4a-membership",
+      "title": "Membership",
+      "kind": "sprite",
+      "sourcePath": "public/artwork/p4a-membership.png",
+      "sha256": "d10241cfc99a588796184b80f2d5ae069b6be0583ecfb8ef66f3ed92c10550ed",
+      "tags": [
+        "p4a",
+        "membership"
+      ]
+    },
+    {
+      "key": "p4a-workspace-tools-v1",
+      "title": "Workspace tools",
+      "kind": "sheet",
+      "sourcePath": "public/artwork/p4a-workspace-tools-v1.png",
+      "sha256": "c794957bf435934060ffa5077695592c0a102837b4046a7aec1f7aecf21242b0",
+      "tags": [
+        "p4a",
+        "workspace",
+        "tools",
+        "v1"
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "cells": [
+        {
+          "key": "toolbox",
+          "title": "Toolbox",
+          "tags": [
+            "toolbox"
+          ],
+          "rect": [
+            9,
+            27,
+            320,
+            320
+          ]
+        },
+        {
+          "key": "site-settings",
+          "title": "Site settings",
+          "tags": [
+            "site",
+            "settings"
+          ],
+          "rect": [
+            310,
+            28,
+            320,
+            320
+          ]
+        },
+        {
+          "key": "meeting-calendar",
+          "title": "Meeting calendar",
+          "tags": [
+            "meeting",
+            "calendar"
+          ],
+          "rect": [
+            620,
+            29,
+            320,
+            320
+          ]
+        },
+        {
+          "key": "duties-checklist",
+          "title": "Duties checklist",
+          "tags": [
+            "duties",
+            "checklist"
+          ],
+          "rect": [
+            934,
+            15,
+            320,
+            320
+          ]
+        },
+        {
+          "key": "inbox",
+          "title": "Inbox",
+          "tags": [
+            "inbox"
+          ],
+          "rect": [
+            6,
+            324,
+            320,
+            320
+          ]
+        },
+        {
+          "key": "document-folder",
+          "title": "Document folder",
+          "tags": [
+            "document",
+            "folder"
+          ],
+          "rect": [
+            313,
+            315,
+            320,
+            320
+          ]
+        },
+        {
+          "key": "newsletter",
+          "title": "Newsletter",
+          "tags": [
+            "newsletter"
+          ],
+          "rect": [
+            616,
+            327,
+            320,
+            320
+          ]
+        },
+        {
+          "key": "partnership-handshake",
+          "title": "Partnership handshake",
+          "tags": [
+            "partnership",
+            "handshake"
+          ],
+          "rect": [
+            926,
+            330,
+            320,
+            320
+          ]
+        },
+        {
+          "key": "office-chair",
+          "title": "Office chair",
+          "tags": [
+            "office",
+            "chair"
+          ],
+          "rect": [
+            6,
+            619,
+            320,
+            320
+          ]
+        },
+        {
+          "key": "treasury-ledger",
+          "title": "Treasury ledger",
+          "tags": [
+            "treasury",
+            "ledger"
+          ],
+          "rect": [
+            309,
+            619,
+            320,
+            320
+          ]
+        },
+        {
+          "key": "team-games",
+          "title": "Team games",
+          "tags": [
+            "team",
+            "games"
+          ],
+          "rect": [
+            613,
+            622,
+            320,
+            320
+          ]
+        },
+        {
+          "key": "membership-calculator",
+          "title": "Membership calculator",
+          "tags": [
+            "membership",
+            "calculator"
+          ],
+          "rect": [
+            925,
+            622,
+            320,
+            320
+          ]
+        },
+        {
+          "key": "budget-planner",
+          "title": "Budget planner",
+          "tags": [
+            "budget",
+            "planner"
+          ],
+          "rect": [
+            5,
+            932,
+            320,
+            320
+          ]
+        },
+        {
+          "key": "giving",
+          "title": "Giving",
+          "tags": [
+            "giving"
+          ],
+          "rect": [
+            306,
+            929,
+            320,
+            320
+          ]
+        },
+        {
+          "key": "compare-funding",
+          "title": "Compare funding",
+          "tags": [
+            "compare",
+            "funding"
+          ],
+          "rect": [
+            616,
+            927,
+            320,
+            320
+          ]
+        },
+        {
+          "key": "merchandise",
+          "title": "Merchandise",
+          "tags": [
+            "merchandise"
+          ],
+          "rect": [
+            927,
+            921,
+            320,
+            320
+          ]
+        }
+      ]
+    }
+  ],
+  "edition": 2
+}

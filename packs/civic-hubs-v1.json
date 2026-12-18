@@ -1,0 +1,55 @@
+{
+  "key": "civic-hubs",
+  "version": 1,
+  "collection": "Civic hubs",
+  "project": "aura-civic-establishment",
+  "source": "aura-civic-establishment",
+  "commit": "16f306d3e1ac33163f3515f5861129255b71baf3",
+  "webroot": "",
+  "evidence": "RIGHTS.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on aura-civic-establishment by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/aura-civic-establishment\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "civic",
+    "learning",
+    "community"
+  ],
+  "style": "Follow the framing and palette of the Civic hubs collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "generated-civic-hub-concept-1536",
+      "title": "Generated civic hub concept",
+      "kind": "art",
+      "sourcePath": "assets/images/generated-civic-hub-concept-1536.webp",
+      "sha256": "9e390e9a11f62323385304cc6a267907dd980c931b1267a1153c34cc1fa64e2a",
+      "tags": [
+        "generated",
+        "civic",
+        "hub",
+        "concept",
+        "1536"
+      ],
+      "alt": "Adults share a welcoming civic interior with desks, glass meeting rooms and warm evening light."
+    },
+    {
+      "key": "generated-night-learning-concept-1536",
+      "title": "Generated night learning concept",
+      "kind": "art",
+      "sourcePath": "assets/images/generated-night-learning-concept-1536.webp",
+      "sha256": "c5075155a64079b875e88d04b2fae3c27e6fefbcbfce0e54c696aecc1515e806",
+      "tags": [
+        "generated",
+        "night",
+        "learning",
+        "concept",
+        "1536"
+      ],
+      "alt": "Adults work together at a technical learning bench beside illuminated shared rooms at night."
+    }
+  ],
+  "edition": 2
+}

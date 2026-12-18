@@ -1,0 +1,269 @@
+{
+  "key": "abundance",
+  "version": 1,
+  "collection": "Joyful Responsible Abundance",
+  "project": "joyful-responsible-abundance",
+  "source": "joyful-responsible-abundance",
+  "commit": "0fde9d0e025b2f95801bada4076c395023bb6a50",
+  "webroot": "",
+  "evidence": "assets/images/image-credits.json",
+  "licence": "LICENCE.md",
+  "credit": "Based on Joyful Responsible Abundance by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/joyful-responsible-abundance\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "community",
+    "economics",
+    "cooperation"
+  ],
+  "style": "Follow the framing and palette of the Joyful Responsible Abundance collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "authority-agency-hero-1536",
+      "title": "Authority agency hero",
+      "kind": "art",
+      "sourcePath": "assets/images/authority-agency-hero-1536.webp",
+      "sha256": "7b45c3e5352d0b8e5f369675aa8a8d6f8bbe07dfe79397796005ddcb9304376e",
+      "tags": [
+        "authority",
+        "agency",
+        "hero",
+        "1536"
+      ],
+      "alt": "Two operators in an imagined Australian port control room review physical controls, including a prominent red stop button and key-operated control, with cargo machinery visible through the window."
+    },
+    {
+      "key": "choice-hero-1536",
+      "title": "Choice hero",
+      "kind": "art",
+      "sourcePath": "assets/images/choice-hero-1536.webp",
+      "sha256": "235a51e36a591e34af7e65099d0279dd87c73a83c3c35a390cffe096a551cdeb",
+      "tags": [
+        "choice",
+        "hero",
+        "1536"
+      ],
+      "alt": "People look across an imagined Australian coastal city at blue hour, with a vast computing and power precinct beyond a warmly lit community workshop and garden."
+    },
+    {
+      "key": "explore-hero-1536",
+      "title": "Explore hero",
+      "kind": "art",
+      "sourcePath": "assets/images/explore-hero-1536.webp",
+      "sha256": "de3beb87307d8354d99934da020a782c793b55a755e71f253b80948b967e1085",
+      "tags": [
+        "explore",
+        "hero",
+        "1536"
+      ],
+      "alt": "An imagined urban precinct connects housing, a tram stop, civic learning, healthcare and workshops."
+    },
+    {
+      "key": "five-horizons-hero-1536",
+      "title": "Five horizons hero",
+      "kind": "art",
+      "sourcePath": "assets/images/five-horizons-hero-1536.webp",
+      "sha256": "dfacbb1a2ee805d98140197de23660a768ec93e8c7aeb39dbec10ae6e219c54c",
+      "tags": [
+        "five",
+        "horizons",
+        "hero",
+        "1536"
+      ],
+      "alt": "Engineers compare physical models of possible infrastructure stages in a design office overlooking urban construction."
+    },
+    {
+      "key": "global-festival-1536",
+      "title": "Global festival",
+      "kind": "art",
+      "sourcePath": "assets/images/global-festival-1536.webp",
+      "sha256": "59b8d99290080adedbaac5db3c77120070096988d66249a4eccd1b69345d18a7",
+      "tags": [
+        "global",
+        "festival",
+        "1536"
+      ],
+      "alt": "An imagined coastal festival brings people together for music, art and conversation."
+    },
+    {
+      "key": "glossary-hero-1536",
+      "title": "Glossary hero",
+      "kind": "art",
+      "sourcePath": "assets/images/glossary-hero-1536.webp",
+      "sha256": "b9efdf4ef702011492552cf6b68ed05f49bf66882b78f9783d8142da3752b524",
+      "tags": [
+        "glossary",
+        "hero",
+        "1536"
+      ],
+      "alt": "An instructor explains computing concepts to adult learners using physical components and notebooks."
+    },
+    {
+      "key": "industrial-feedback-hero-1536",
+      "title": "Industrial feedback hero",
+      "kind": "art",
+      "sourcePath": "assets/images/industrial-feedback-hero-1536.webp",
+      "sha256": "79cf66343a2e01363adae664fc9c99435bed7a884a59dfd152e41baa71caa457",
+      "tags": [
+        "industrial",
+        "feedback",
+        "hero",
+        "1536"
+      ],
+      "alt": "An imagined orbital manufacturing spacecraft uses a robotic arm beside cargo pallets, truss structures, cylindrical modules and solar arrays above Earth's curved blue horizon."
+    },
+    {
+      "key": "intelligence-infrastructure-hero-1536",
+      "title": "Intelligence infrastructure hero",
+      "kind": "art",
+      "sourcePath": "assets/images/intelligence-infrastructure-hero-1536.webp",
+      "sha256": "f14bbea8dad775e036011ec028e24b60864910efe99f1d84cc897210561a08a1",
+      "tags": [
+        "intelligence",
+        "infrastructure",
+        "hero",
+        "1536"
+      ],
+      "alt": "Two technicians inspect a server cabinet in an imagined large data centre with overhead cables, chilled-water pipes and cooling equipment."
+    },
+    {
+      "key": "library-hero-1536",
+      "title": "Library hero",
+      "kind": "art",
+      "sourcePath": "assets/images/library-hero-1536.webp",
+      "sha256": "fd4c50a1efa72ef331653a1343300c82389144683c21031fd39e78ed04b56fe8",
+      "tags": [
+        "library",
+        "hero",
+        "1536"
+      ],
+      "alt": "A librarian compares printed sources with documents at a computer workstation in a modern civic archive."
+    },
+    {
+      "key": "local-compute-1536",
+      "title": "Local compute",
+      "kind": "art",
+      "sourcePath": "assets/images/local-compute-1536.webp",
+      "sha256": "9a3f8afda4b3467f6f892136ef95d4ad9255260e4d24f5732f520edbd66dae46",
+      "tags": [
+        "local",
+        "compute",
+        "1536"
+      ],
+      "alt": "A community group learns computer hardware beside a secure local computing cabinet and open courtyard."
+    },
+    {
+      "key": "ownership-production-hero-1536",
+      "title": "Ownership production hero",
+      "kind": "art",
+      "sourcePath": "assets/images/ownership-production-hero-1536.webp",
+      "sha256": "da08984e456cc7aa886a3a74431b30f56d677ae87d6c0cbcc5975f73a881d747",
+      "tags": [
+        "ownership",
+        "production",
+        "hero",
+        "1536"
+      ],
+      "alt": "Two adult engineers review an imagined guarded automotive assembly line, with substantial robot arms, vehicle body shells and production equipment."
+    },
+    {
+      "key": "people-practice-hero-1536",
+      "title": "People practice hero",
+      "kind": "art",
+      "sourcePath": "assets/images/people-practice-hero-1536.webp",
+      "sha256": "2887cef9067a664586e59e0fcf746120d48d82e7918af1c4e3e189e0bd2ffce1",
+      "tags": [
+        "people",
+        "practice",
+        "hero",
+        "1536"
+      ],
+      "alt": "A learner and mentor build a practical object together in an urban Australian library studio."
+    },
+    {
+      "key": "projects-hero-1536",
+      "title": "Projects hero",
+      "kind": "art",
+      "sourcePath": "assets/images/projects-hero-1536.webp",
+      "sha256": "b283729a9646865c8c48c2538486c942a105441d3aecef0911cd563f8d937a68",
+      "tags": [
+        "projects",
+        "hero",
+        "1536"
+      ],
+      "alt": "Adults collaborate on electronics, accessible equipment and prototypes in an urban engineering studio."
+    },
+    {
+      "key": "public-decisions-hero-1536",
+      "title": "Public decisions hero",
+      "kind": "art",
+      "sourcePath": "assets/images/public-decisions-hero-1536.webp",
+      "sha256": "4e916fa9477fe8ff2d73b252a51f6733207aca54ff1815cbe0053989af674bea",
+      "tags": [
+        "public",
+        "decisions",
+        "hero",
+        "1536"
+      ],
+      "alt": "Residents, including a wheelchair user, examine evidence and question officials around a civic meeting table."
+    },
+    {
+      "key": "sovereign-capacity-hero-1536",
+      "title": "Sovereign capacity hero",
+      "kind": "art",
+      "sourcePath": "assets/images/sovereign-capacity-hero-1536.webp",
+      "sha256": "455a29350c8cdb706c27a8cd56620b8e1e8b92e8f795c16b2e4e9f270ba89842",
+      "tags": [
+        "sovereign",
+        "capacity",
+        "hero",
+        "1536"
+      ],
+      "alt": "Researchers and technicians examine locally controlled computing hardware in an Australian AI development laboratory."
+    },
+    {
+      "key": "sovereignty-race-hero-1536",
+      "title": "Sovereignty race hero",
+      "kind": "art",
+      "sourcePath": "assets/images/sovereignty-race-hero-1536.webp",
+      "sha256": "d6b433f323c03431866647a917c0a62b94f529d249d39c0f5849d4e637f890b9",
+      "tags": [
+        "sovereignty",
+        "race",
+        "hero",
+        "1536"
+      ],
+      "alt": "An imagined Australian AI campus at night combines large data-centre buildings, cooling plant, a transformer yard, communications equipment and a working urban port."
+    },
+    {
+      "key": "start-here-hero-1536",
+      "title": "Start here hero",
+      "kind": "art",
+      "sourcePath": "assets/images/start-here-hero-1536.webp",
+      "sha256": "2a52448edd45e0a0962436d72694f83f406ea01bf64b3ae59c965ba12de0bad7",
+      "tags": [
+        "start",
+        "here",
+        "hero",
+        "1536"
+      ],
+      "alt": "An adult reviews a household document and laptop in an Australian city apartment at night."
+    },
+    {
+      "key": "tools-hero-1536",
+      "title": "Tools hero",
+      "kind": "art",
+      "sourcePath": "assets/images/tools-hero-1536.webp",
+      "sha256": "5a468eb933645ceba533ffbc6e39b58b591f5ef7775eee5cc290940b51467410",
+      "tags": [
+        "tools",
+        "hero",
+        "1536"
+      ],
+      "alt": "A skilled hand checks electrical measurements at a workbench with computer parts and an energy meter."
+    }
+  ],
+  "edition": 2
+}

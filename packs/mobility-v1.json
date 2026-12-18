@@ -1,0 +1,135 @@
+{
+  "key": "mobility",
+  "version": 1,
+  "collection": "Moreton Bay mobility",
+  "project": "moreton-bay-autonomous-mobility",
+  "source": "moreton-bay-autonomous-mobility",
+  "commit": "75aa7fd60fc539e5f8a7c56c1a7738e2ccbcf143",
+  "webroot": "",
+  "evidence": "assets/images/IMAGE-PROMPTS.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on Moreton Bay Autonomous Mobility by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/moreton-bay-autonomous-mobility\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "transport",
+    "autonomous",
+    "coast"
+  ],
+  "style": "Follow the framing and palette of the Moreton Bay mobility collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "everyday-journeys",
+      "title": "Everyday journeys",
+      "kind": "art",
+      "sourcePath": "assets/images/heroes/everyday-journeys.webp",
+      "sha256": "876fdf129304a0c6e9417a90440ce2a67c34fca9cfdd728057873bb6815459f9",
+      "tags": [
+        "everyday",
+        "journeys"
+      ],
+      "alt": "An autonomous vehicle helping an older passenger reach a community health service beside Moreton Bay"
+    },
+    {
+      "key": "global-trajectory",
+      "title": "Global trajectory",
+      "kind": "art",
+      "sourcePath": "assets/images/heroes/global-trajectory.webp",
+      "sha256": "ddd80dc0d9c92035ee080c0e484634f3fcf7deb03d96c5dc9f82c6941e0ef097",
+      "tags": [
+        "global",
+        "trajectory"
+      ],
+      "alt": "A mixed group of current robotaxi forms at a coastal charging hub"
+    },
+    {
+      "key": "home",
+      "title": "Moreton Bay mobility overview",
+      "kind": "art",
+      "sourcePath": "assets/images/heroes/home.webp",
+      "sha256": "d9f4c32b029ea9c43bef0192b8dfc3105c38ddd547c47680ad8f7ce0f0d8184f",
+      "tags": [
+        "home"
+      ],
+      "alt": "An autonomous passenger vehicle and delivery aircraft moving through a Moreton Bay coastal neighbourhood"
+    },
+    {
+      "key": "how-it-works",
+      "title": "How it works",
+      "kind": "art",
+      "sourcePath": "assets/images/heroes/how-it-works.webp",
+      "sha256": "6e34b575011d73fffaefb2d11adf6ae2d52c69b017f5c39392a3d012d4019813",
+      "tags": [
+        "how",
+        "it",
+        "works"
+      ],
+      "alt": "An autonomous passenger vehicle at an accessible Moreton Bay neighbourhood stop with a delivery aircraft overhead"
+    },
+    {
+      "key": "pilot-plan",
+      "title": "Pilot plan",
+      "kind": "art",
+      "sourcePath": "assets/images/heroes/pilot-plan.webp",
+      "sha256": "9689cd15c235e78a4fecf5622e2ebc6d2b28c3dc78ca158173421020e17525ed",
+      "tags": [
+        "pilot",
+        "plan"
+      ],
+      "alt": "Tesla Cybercab, Waymo Jaguar I-PACE and Baidu Apollo RT6-style robotaxis beside a Moreton Bay ferry terminal charging hub"
+    },
+    {
+      "key": "safety-and-trust",
+      "title": "Safety and trust",
+      "kind": "art",
+      "sourcePath": "assets/images/heroes/safety-and-trust.webp",
+      "sha256": "fb71983fcb22c96a72c11cbcb4a9e97fdbcd526f2ddea40e99efb8d9425015b4",
+      "tags": [
+        "safety",
+        "and",
+        "trust"
+      ],
+      "alt": "A wheelchair user and workers reviewing an autonomous passenger vehicle and delivery operation"
+    },
+    {
+      "key": "site-map",
+      "title": "Site map",
+      "kind": "art",
+      "sourcePath": "assets/images/heroes/site-map.webp",
+      "sha256": "919e332084083e5710b6ba3954a306ac7c30d0eb0d82d32681f24fb0efe9775a",
+      "tags": [
+        "site",
+        "map"
+      ],
+      "alt": "Community members mapping Moreton Bay ferry routes beside autonomous passenger vehicles"
+    },
+    {
+      "key": "take-part",
+      "title": "Take part",
+      "kind": "art",
+      "sourcePath": "assets/images/heroes/take-part.webp",
+      "sha256": "e8ce8d5a2a1852b575ebe01e0864e880a1699e2ce394636e77a7282ee0c3083c",
+      "tags": [
+        "take",
+        "part"
+      ],
+      "alt": "Local people reviewing a Moreton Bay route map with autonomous vehicle and delivery aircraft models"
+    },
+    {
+      "key": "why-moreton-bay",
+      "title": "Why moreton bay",
+      "kind": "art",
+      "sourcePath": "assets/images/heroes/why-moreton-bay.webp",
+      "sha256": "d0e95b36ef90c78341e1b2495f772dd29fbe847d52c3a421bcff3251df3298a5",
+      "tags": [
+        "why",
+        "moreton",
+        "bay"
+      ],
+      "alt": "Tesla Cybercab, Waymo Jaguar I-PACE and Baidu Apollo RT6-style robotaxis at an island ferry terminal beside Moreton Bay"
+    }
+  ],
+  "edition": 2
+}

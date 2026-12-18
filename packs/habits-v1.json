@@ -1,0 +1,206 @@
+{
+  "key": "habits",
+  "version": 1,
+  "collection": "Rough as Guts",
+  "project": "rough-as-guts",
+  "source": "rough-as-guts",
+  "commit": "2f2a4506d1933d2058420a553ed862215e1f768c",
+  "webroot": "",
+  "evidence": "data/generated-art.json",
+  "licence": "LICENCE.md",
+  "credit": "Based on strange-but-true by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\r\nOriginal project: https://github.com/auraofintelligence/strange-but-true\r\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "health",
+    "habits",
+    "wellbeing"
+  ],
+  "style": "Follow the framing and palette of the Rough as Guts collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "concept-gardening-habits",
+      "title": "Concept gardening habits",
+      "kind": "art",
+      "sourcePath": "assets/generated/concept-gardening-habits.webp",
+      "sha256": "2a91997fde91f6c8389b80c9888b9ab50c56e1272ec0aafa610a4f1805ec35d2",
+      "tags": [
+        "concept",
+        "gardening",
+        "habits"
+      ],
+      "alt": "A woman and teen check their impulse-bought plants against a garden plan, put suitable plants in suitable places and enjoy the yard together."
+    },
+    {
+      "key": "concept-men-care-v2",
+      "title": "Concept men care",
+      "kind": "art",
+      "sourcePath": "assets/generated/concept-men-care-v2.webp",
+      "sha256": "98cfb1dcd159552f604c25ef8fdba2d94f448f3db088bb0d099641f584a927c6",
+      "tags": [
+        "concept",
+        "men",
+        "care",
+        "v2"
+      ],
+      "alt": "A borrower notices the missing charger, returns the complete drill kit and enjoys a cuppa with his mate."
+    },
+    {
+      "key": "concept-women-care-v2",
+      "title": "Concept women care",
+      "kind": "art",
+      "sourcePath": "assets/generated/concept-women-care-v2.webp",
+      "sha256": "bb6f2a2bdcbef1a1a52458b191e7fead604a3ee30f434024f26b85849a42cca0",
+      "tags": [
+        "concept",
+        "women",
+        "care",
+        "v2"
+      ],
+      "alt": "The clothes pile is noticed, the owner joins in sorting and storing the clothes, and both friends enjoy the cleared chairs."
+    },
+    {
+      "key": "concept-youth-care-v2",
+      "title": "Concept youth care",
+      "kind": "art",
+      "sourcePath": "assets/generated/concept-youth-care-v2.webp",
+      "sha256": "848934b35a875f44861812d659b4bb66037e5ecc905f60adef23706e7a388ce1",
+      "tags": [
+        "concept",
+        "youth",
+        "care",
+        "v2"
+      ],
+      "alt": "A teen notices the forgotten lunch, packs it using picture reminders and leaves relaxed with a friend."
+    },
+    {
+      "key": "hero-habits",
+      "title": "Habits",
+      "kind": "art",
+      "sourcePath": "assets/generated/hero-habits.webp",
+      "sha256": "e39eb4034a9cdbce3a7bb2f477264aaac90d9c809c15fc7cbf7ca3b9cc4980c3",
+      "tags": [
+        "hero",
+        "habits"
+      ],
+      "alt": "Adults and a teenager share practical jobs in an Australian yard, returning tools, planning suitable planting and checking household emergency supplies."
+    },
+    {
+      "key": "hero-home",
+      "title": "Rough as Guts overview",
+      "kind": "art",
+      "sourcePath": "assets/generated/hero-home.webp",
+      "sha256": "c5ac243f6d90eebc9a81da3c918f9e66c8d2a6f05588b8706e687fe7af6c2d4a",
+      "tags": [
+        "hero",
+        "home"
+      ],
+      "alt": "Friends share an illustrated guide at an Australian bowls club table, enjoying a laugh together."
+    },
+    {
+      "key": "hero-library",
+      "title": "Rough as Guts · Library",
+      "kind": "art",
+      "sourcePath": "assets/generated/hero-library.webp",
+      "sha256": "b9760fbbe43ab6a10fd7dbe6682f3b4037a5b6675cd85fad122b4cfaa97d20a8",
+      "tags": [
+        "hero",
+        "library"
+      ],
+      "alt": "A visual archive of original Rough as Guts illustrated pages arranged as a browsable collection, with varied subjects and layouts."
+    },
+    {
+      "key": "hero-men-care-v2",
+      "title": "Men care",
+      "kind": "art",
+      "sourcePath": "assets/generated/hero-men-care-v2.webp",
+      "sha256": "39c99c923d31646e7e04e1daa114201ec887d5b8b5fc789be65c9cae160a43ff",
+      "tags": [
+        "hero",
+        "men",
+        "care",
+        "v2"
+      ],
+      "alt": "An adult man washes dishes and clears a tall collection of mugs while another adult sets out a shared meal."
+    },
+    {
+      "key": "hero-pipeline",
+      "title": "Pipeline",
+      "kind": "art",
+      "sourcePath": "assets/generated/hero-pipeline.webp",
+      "sha256": "c1754759966abf408561d6139a76b43b0d65a1dd55d42de77a96aa69ff0f2b2f",
+      "tags": [
+        "hero",
+        "pipeline"
+      ],
+      "alt": "Four fictional adults develop and display wordless galah comic books, posters, storyboards, stickers, a cap and T-shirts at a country-show creative stall."
+    },
+    {
+      "key": "hero-sitemap",
+      "title": "Rough as Guts · Sitemap",
+      "kind": "art",
+      "sourcePath": "assets/generated/hero-sitemap.webp",
+      "sha256": "a1c72642f5fa0a6c8edbca0a439589fcb3ce9ea6f4a172a49247b73852c8c41d",
+      "tags": [
+        "hero",
+        "sitemap"
+      ],
+      "alt": "A playful illustrated signpost pointing toward adult guides, Young Crew, workplace material and the source library."
+    },
+    {
+      "key": "hero-systems",
+      "title": "Systems",
+      "kind": "art",
+      "sourcePath": "assets/generated/hero-systems.webp",
+      "sha256": "362b9bccb12d8637ad8bb8f51fa50b619c494987e808126c3f773a35d0db68f4",
+      "tags": [
+        "hero",
+        "systems"
+      ],
+      "alt": "An illustrated workbench with an everyday observation, alternate gag sketches, a clear image brief and a finished comic panel."
+    },
+    {
+      "key": "hero-women-care-v2",
+      "title": "Women care",
+      "kind": "art",
+      "sourcePath": "assets/generated/hero-women-care-v2.webp",
+      "sha256": "10cecd2482b174c24139c380ac54f15f78b748dea1232afde26346b08790b306",
+      "tags": [
+        "hero",
+        "women",
+        "care",
+        "v2"
+      ],
+      "alt": "Two adult women wash and dry people plates while a hopeful dog and its separate bowl remain outside the kitchen behind a closed low gate."
+    },
+    {
+      "key": "hero-workplace-care-v2",
+      "title": "Workplace care",
+      "kind": "art",
+      "sourcePath": "assets/generated/hero-workplace-care-v2.webp",
+      "sha256": "60073a57381f125ff2ea97ba16834e36e8329d218a88a703e0f0b6ed29d6b162",
+      "tags": [
+        "hero",
+        "workplace",
+        "care",
+        "v2"
+      ],
+      "alt": "Three adults in an idle workshop put away hand tools, store a crate and check a pictorial list together beside a clear walking route."
+    },
+    {
+      "key": "hero-youth",
+      "title": "Youth",
+      "kind": "art",
+      "sourcePath": "assets/generated/hero-youth.webp",
+      "sha256": "cadc7502da8465899d44ab871fb28d406c20208c69daea5235854bb84dad8e11",
+      "tags": [
+        "hero",
+        "youth"
+      ],
+      "alt": "A varied group of fictional teenagers help one another prepare for the day, clean up their shared activity and practise an unfamiliar task with a supportive adult."
+    }
+  ],
+  "edition": 2
+}

@@ -1,0 +1,243 @@
+{
+  "key": "resilience",
+  "version": 1,
+  "collection": "Disaster resilience",
+  "project": "aura-disaster-resilience",
+  "source": "aura-disaster-resilience",
+  "commit": "a7ec31fa9e8b0a7d5c7daee85a451b308f8fd22a",
+  "webroot": "site/",
+  "evidence": "site/assets/image-provenance.json",
+  "licence": "LICENCE.md",
+  "credit": "Based on aura-disaster-resilience by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/aura-disaster-resilience\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "island",
+    "preparedness",
+    "kiosks"
+  ],
+  "style": "Follow the framing and palette of the Disaster resilience collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "about-1536",
+      "title": "Disaster resilience · About",
+      "kind": "art",
+      "sourcePath": "site/assets/images/about-1536.webp",
+      "sha256": "db50144f3f4e7d751b34b4320c0b47ac43779f0313ea1ef529d3f503f4a66371",
+      "tags": [
+        "about",
+        "1536"
+      ]
+    },
+    {
+      "key": "build-together-1536",
+      "title": "Build together",
+      "kind": "art",
+      "sourcePath": "site/assets/images/build-together-1536.webp",
+      "sha256": "449d977ee3551feb84ba4d40b274f76e8083c787bf14ebad00042aa47fce0e7e",
+      "tags": [
+        "build",
+        "together",
+        "1536"
+      ]
+    },
+    {
+      "key": "c-hours-1536",
+      "title": "C hours",
+      "kind": "art",
+      "sourcePath": "site/assets/images/c-hours-1536.webp",
+      "sha256": "b98c5346270b8aa8681341692283d0b1aede50a4d300447b0fdc4bc81a2a5b8f",
+      "tags": [
+        "c",
+        "hours",
+        "1536"
+      ]
+    },
+    {
+      "key": "connected-capability-1536",
+      "title": "Connected capability",
+      "kind": "art",
+      "sourcePath": "site/assets/images/connected-capability-1536.webp",
+      "sha256": "6644f3c70d68956ec07ac99f510b20861b260726615b53c7a8376d68728aa4ed",
+      "tags": [
+        "connected",
+        "capability",
+        "1536"
+      ]
+    },
+    {
+      "key": "continuity-test-1536",
+      "title": "Continuity test",
+      "kind": "art",
+      "sourcePath": "site/assets/images/continuity-test-1536.webp",
+      "sha256": "0781b058c5bb82740aecc642ac15ea4c52e0ce78a81b1da501e66905528f064e",
+      "tags": [
+        "continuity",
+        "test",
+        "1536"
+      ]
+    },
+    {
+      "key": "de-slop-1536",
+      "title": "De slop",
+      "kind": "art",
+      "sourcePath": "site/assets/images/de-slop-1536.webp",
+      "sha256": "ac6d56488f086f6beb94c50db65ece64752966f01cc1affbaf11e04d0e72549f",
+      "tags": [
+        "de",
+        "slop",
+        "1536"
+      ]
+    },
+    {
+      "key": "disruption-1536",
+      "title": "Disruption",
+      "kind": "art",
+      "sourcePath": "site/assets/images/disruption-1536.webp",
+      "sha256": "18fa2ee8f41b7876dc1e9bdcd85d62214ef647d8bd7092c0d7cb12b6d2240a8b",
+      "tags": [
+        "disruption",
+        "1536"
+      ]
+    },
+    {
+      "key": "everyday-1536",
+      "title": "Everyday",
+      "kind": "art",
+      "sourcePath": "site/assets/images/everyday-1536.webp",
+      "sha256": "1ac8f7da66f06c24327857aece92df8681e3bdf2bfbcd9b7e4adf73271bc0fba",
+      "tags": [
+        "everyday",
+        "1536"
+      ]
+    },
+    {
+      "key": "index-1536",
+      "title": "Disaster resilience overview",
+      "kind": "art",
+      "sourcePath": "site/assets/images/index-1536.webp",
+      "sha256": "f2d534ad904b668b90a7c863a27751dc10f160041f8da5e599fe03e7a8389adf",
+      "tags": [
+        "index",
+        "1536"
+      ]
+    },
+    {
+      "key": "library-1536",
+      "title": "Disaster resilience · Library",
+      "kind": "art",
+      "sourcePath": "site/assets/images/library-1536.webp",
+      "sha256": "4ca231b5afe82b50bef1b761aaf4eeb38080ebb023993c16816a1dde94c18087",
+      "tags": [
+        "library",
+        "1536"
+      ]
+    },
+    {
+      "key": "licence-1536",
+      "title": "Disaster resilience · Licence",
+      "kind": "art",
+      "sourcePath": "site/assets/images/licence-1536.webp",
+      "sha256": "3736fdf9d132a229bb07d78cf8b30869e7b96673b93165e41b028250595993ae",
+      "tags": [
+        "licence",
+        "1536"
+      ]
+    },
+    {
+      "key": "memory-place-1536",
+      "title": "Memory place",
+      "kind": "art",
+      "sourcePath": "site/assets/images/memory-place-1536.webp",
+      "sha256": "a7eccd9408deb67b32b1bbcf41dd5011963bcb09046741c6ef696aa56436f9df",
+      "tags": [
+        "memory",
+        "place",
+        "1536"
+      ]
+    },
+    {
+      "key": "network-1536",
+      "title": "Network",
+      "kind": "art",
+      "sourcePath": "site/assets/images/network-1536.webp",
+      "sha256": "75f8aec8c409de1654a8b1e5c34f49cf1254f369c5434c0aa9a2272cb33366dd",
+      "tags": [
+        "network",
+        "1536"
+      ]
+    },
+    {
+      "key": "people-work-1536",
+      "title": "People work",
+      "kind": "art",
+      "sourcePath": "site/assets/images/people-work-1536.webp",
+      "sha256": "956438736c16ba15b67fc05dd9673468f3479ace2d461abf2c5dedc0f53e3cf0",
+      "tags": [
+        "people",
+        "work",
+        "1536"
+      ]
+    },
+    {
+      "key": "personal-aura-1536",
+      "title": "Personal aura",
+      "kind": "art",
+      "sourcePath": "site/assets/images/personal-aura-1536.webp",
+      "sha256": "3688fea32e472fb114121d45f7f61882c8b4fa7fd2fbbbb9e5bbfa7458c19d9d",
+      "tags": [
+        "personal",
+        "aura",
+        "1536"
+      ]
+    },
+    {
+      "key": "practice-1536",
+      "title": "Practice",
+      "kind": "art",
+      "sourcePath": "site/assets/images/practice-1536.webp",
+      "sha256": "0daf8e25d63dadbb1d01aa5305e8725c82a5b8b3aca56ceb3c063c72245522fd",
+      "tags": [
+        "practice",
+        "1536"
+      ]
+    },
+    {
+      "key": "preparedness-1536",
+      "title": "Preparedness",
+      "kind": "art",
+      "sourcePath": "site/assets/images/preparedness-1536.webp",
+      "sha256": "3e0ea45f18cf1203b453524c8f86d35053ecd3b4a067ef20fc79c1b33ac9b64d",
+      "tags": [
+        "preparedness",
+        "1536"
+      ]
+    },
+    {
+      "key": "recovery-1536",
+      "title": "Recovery",
+      "kind": "art",
+      "sourcePath": "site/assets/images/recovery-1536.webp",
+      "sha256": "4c0c5202929d91a4e25dff6fede3506d02fead41c05ec215056138d6e0af263d",
+      "tags": [
+        "recovery",
+        "1536"
+      ]
+    },
+    {
+      "key": "site-map-1536",
+      "title": "Site map",
+      "kind": "art",
+      "sourcePath": "site/assets/images/site-map-1536.webp",
+      "sha256": "1a96e1148c5ed5d6e2d9e9bff53d3a397d444966b8e1e1d09d4cf12fa5594ec7",
+      "tags": [
+        "site",
+        "map",
+        "1536"
+      ]
+    }
+  ],
+  "edition": 2
+}

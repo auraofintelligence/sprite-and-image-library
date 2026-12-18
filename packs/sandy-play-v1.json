@@ -1,0 +1,1335 @@
+{
+  "key": "sandy-play",
+  "version": 1,
+  "collection": "Sandy sports and activities",
+  "project": "Sandy-Sports-Club",
+  "source": "Sandy-Sports-Club",
+  "commit": "ce95ec7db03c1df11f81f32ce0b72e8bc7208aae",
+  "webroot": "",
+  "evidence": "image-gallery.html",
+  "licence": "LICENCE.md",
+  "credit": "Based on Sandy Sports Club proposal by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\r\nOriginal project: https://github.com/auraofintelligence/Sandy-Sports-Club\r\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "sports",
+    "beach",
+    "Straddie"
+  ],
+  "style": "Follow the framing and palette of the Sandy sports and activities collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "balanced-01-adult-mixed-volleyball",
+      "title": "Adult mixed volleyball",
+      "kind": "art",
+      "sourcePath": "assets/balanced-01-adult-mixed-volleyball.webp",
+      "sha256": "884532fb1270556b0b20ebb2a184fc259bf66db1d3759426f3d0e78abe5317c7",
+      "tags": [
+        "balanced",
+        "01",
+        "adult",
+        "mixed",
+        "volleyball"
+      ],
+      "alt": "Concept image of adult mixed beach volleyball doubles at golden hour, families watching"
+    },
+    {
+      "key": "balanced-02-teen-volleyball-squad",
+      "title": "Teen volleyball squad",
+      "kind": "art",
+      "sourcePath": "assets/balanced-02-teen-volleyball-squad.webp",
+      "sha256": "84fd84abaf32856de9336e4f629d878fb809e6f5c4215002af0e2879634e1af3",
+      "tags": [
+        "balanced",
+        "02",
+        "teen",
+        "volleyball",
+        "squad"
+      ],
+      "alt": "Concept image of teen beach volleyball squad passing drill with a female coach"
+    },
+    {
+      "key": "balanced-04-family-beach-cricket",
+      "title": "Family beach cricket",
+      "kind": "art",
+      "sourcePath": "assets/balanced-04-family-beach-cricket.webp",
+      "sha256": "3c1c3c7506c3c14ecedc29f6e308dbef9d3d7cbe690e84e9c2145355c1cb14a2",
+      "tags": [
+        "balanced",
+        "04",
+        "family",
+        "beach",
+        "cricket"
+      ],
+      "alt": "Concept image of three generations playing beach cricket by the clubhouse"
+    },
+    {
+      "key": "balanced-05-seniors-airbadminton",
+      "title": "Seniors airbadminton",
+      "kind": "art",
+      "sourcePath": "assets/balanced-05-seniors-airbadminton.webp",
+      "sha256": "1d09bda351a2997bdef7689ae63b85a781364c210a0218cb3876a550d6abe80d",
+      "tags": [
+        "balanced",
+        "05",
+        "seniors",
+        "airbadminton"
+      ]
+    },
+    {
+      "key": "balanced-06-junior-airbadminton-lesson",
+      "title": "Junior airbadminton lesson",
+      "kind": "art",
+      "sourcePath": "assets/balanced-06-junior-airbadminton-lesson.webp",
+      "sha256": "2b20bbab2d73d2e0349644978ba52d15a68a962c46bd9c52ea8f4810ce51d718",
+      "tags": [
+        "balanced",
+        "06",
+        "junior",
+        "airbadminton",
+        "lesson"
+      ],
+      "alt": "Concept image of two juniors tracking an airborne shuttle during an AirBadminton rally on sand"
+    },
+    {
+      "key": "balanced-07-teen-beach-football-training",
+      "title": "Teen beach football training",
+      "kind": "art",
+      "sourcePath": "assets/balanced-07-teen-beach-football-training.webp",
+      "sha256": "7845dc32f8e1fa36e80d4b1c7de3a5f71f918cd209d30d9576b50f04c3be1c76",
+      "tags": [
+        "balanced",
+        "07",
+        "teen",
+        "beach",
+        "football",
+        "training"
+      ],
+      "alt": "Concept image of teen beach football squad dribbling drill with a coach"
+    },
+    {
+      "key": "balanced-08-adult-womens-beach-football",
+      "title": "Adult womens beach football",
+      "kind": "art",
+      "sourcePath": "assets/balanced-08-adult-womens-beach-football.webp",
+      "sha256": "e330ca7574d7a07fa0eefb2b33bd95ce51a9608e0265243827a5352b9ae92bf2",
+      "tags": [
+        "balanced",
+        "08",
+        "adult",
+        "womens",
+        "beach",
+        "football"
+      ],
+      "alt": "Concept image of adult women"
+    },
+    {
+      "key": "balanced-09-teen-girls-beach-handball",
+      "title": "Teen girls beach handball",
+      "kind": "art",
+      "sourcePath": "assets/balanced-09-teen-girls-beach-handball.webp",
+      "sha256": "bf574b9c54fc3a4851d861d12d085b6f10645ed873d6938d998f9e591fd858e5",
+      "tags": [
+        "balanced",
+        "09",
+        "teen",
+        "girls",
+        "beach",
+        "handball"
+      ],
+      "alt": "Concept image of teen girls beach handball shooting drill with a female coach"
+    },
+    {
+      "key": "balanced-10-adult-beach-handball",
+      "title": "Adult beach handball",
+      "kind": "art",
+      "sourcePath": "assets/balanced-10-adult-beach-handball.webp",
+      "sha256": "45c9bf7386be20ee13924ae47eeb6e0610535514f6984a9fdbe647172cc7e513",
+      "tags": [
+        "balanced",
+        "10",
+        "adult",
+        "beach",
+        "handball"
+      ],
+      "alt": "Concept image of adult mixed beach handball spin shot in front of a crowd"
+    },
+    {
+      "key": "balanced-11-junior-tag-rugby-league",
+      "title": "Junior tag rugby league",
+      "kind": "art",
+      "sourcePath": "assets/balanced-11-junior-tag-rugby-league.webp",
+      "sha256": "f18dabc1b986eeadc59bc5f206c3a6dba472c6db1232a1242dd5f504c62ddf31",
+      "tags": [
+        "balanced",
+        "11",
+        "junior",
+        "tag",
+        "rugby",
+        "league"
+      ],
+      "alt": "Concept image of junior tag rugby league game with a referee and parent volunteer"
+    },
+    {
+      "key": "balanced-12-adult-beach-5s-rugby",
+      "title": "Adult beach 5s rugby",
+      "kind": "art",
+      "sourcePath": "assets/balanced-12-adult-beach-5s-rugby.webp",
+      "sha256": "998fbfdf6cbde80d09435c1dabc2c7c0f1891617adef4eca2fbf0af69c4077f7",
+      "tags": [
+        "balanced",
+        "12",
+        "adult",
+        "beach",
+        "5s",
+        "rugby"
+      ],
+      "alt": "Concept image of adult mixed beach fives rugby tournament"
+    },
+    {
+      "key": "balanced-13-teen-beach-ultimate",
+      "title": "Teen beach ultimate",
+      "kind": "art",
+      "sourcePath": "assets/balanced-13-teen-beach-ultimate.webp",
+      "sha256": "52c1faa2929d038105eb17dd9faf0bf3dd7ac8885db3cb0ae2a746e286f4473a",
+      "tags": [
+        "balanced",
+        "13",
+        "teen",
+        "beach",
+        "ultimate"
+      ],
+      "alt": "Concept image of teen mixed beach ultimate catch with a coach on the sideline"
+    },
+    {
+      "key": "balanced-14-adult-beach-tennis",
+      "title": "Adult beach tennis",
+      "kind": "art",
+      "sourcePath": "assets/balanced-14-adult-beach-tennis.webp",
+      "sha256": "3aa79583ba7c9636fd9d3d291cc3446c590f7ad597b262bd18651779f6ffdc80",
+      "tags": [
+        "balanced",
+        "14",
+        "adult",
+        "beach",
+        "tennis"
+      ],
+      "alt": "Concept image of adult beach tennis doubles volley at sunset"
+    },
+    {
+      "key": "balanced-16-mothers-daughters-netball",
+      "title": "Mothers daughters netball",
+      "kind": "art",
+      "sourcePath": "assets/balanced-16-mothers-daughters-netball.webp",
+      "sha256": "63253e772783d5bd11ff3a975df3760a1d236056661e8babe1eb4a9419eb28f4",
+      "tags": [
+        "balanced",
+        "16",
+        "mothers",
+        "daughters",
+        "netball"
+      ],
+      "alt": "Concept image of mothers and teen daughters playing netball on sand"
+    },
+    {
+      "key": "balanced-17-junior-football-kicking-clinic",
+      "title": "Junior football kicking clinic",
+      "kind": "art",
+      "sourcePath": "assets/balanced-17-junior-football-kicking-clinic.webp",
+      "sha256": "07efd0c8fb4c9b8675ac2cdd2991724370e3b023519e0fca7156f54a20e6f41f",
+      "tags": [
+        "balanced",
+        "17",
+        "junior",
+        "football",
+        "kicking",
+        "clinic"
+      ],
+      "alt": "Concept image of junior Australian football kicking clinic with volunteer coaches"
+    },
+    {
+      "key": "balanced-18-adult-afl-marking",
+      "title": "Adult afl marking",
+      "kind": "art",
+      "sourcePath": "assets/balanced-18-adult-afl-marking.webp",
+      "sha256": "9a05dfa1b19df6577b7d6bba95629b6ea5a819bf6997f9185988c0eeb8fcf8f5",
+      "tags": [
+        "balanced",
+        "18",
+        "adult",
+        "afl",
+        "marking"
+      ],
+      "alt": "Concept image of adult club marking drill on sand"
+    },
+    {
+      "key": "balanced-21-family-roundnet",
+      "title": "Family roundnet",
+      "kind": "art",
+      "sourcePath": "assets/balanced-21-family-roundnet.webp",
+      "sha256": "f835a5fc1344fc8c70450e5af0968f7ac43e10db8ec4c470f6160f5029ec4b59",
+      "tags": [
+        "balanced",
+        "21",
+        "family",
+        "roundnet"
+      ],
+      "alt": "Concept image of a family playing roundnet on the sand"
+    },
+    {
+      "key": "balanced-22-all-ages-club-day",
+      "title": "All ages club day",
+      "kind": "art",
+      "sourcePath": "assets/balanced-22-all-ages-club-day.webp",
+      "sha256": "a8542d8c832af56928083f8f91317c787589127b32d15696e62b20da4de20992",
+      "tags": [
+        "balanced",
+        "22",
+        "all",
+        "ages",
+        "club",
+        "day"
+      ],
+      "alt": "Concept image of all ages crowd watching a junior final on club day"
+    },
+    {
+      "key": "balanced-23-adult-social-flag-pull",
+      "title": "Adult social flag pull",
+      "kind": "art",
+      "sourcePath": "assets/balanced-23-adult-social-flag-pull.webp",
+      "sha256": "be00eaa4ef48241ba2b90fe6ce7aaafb9770c243d28c7226a017d8f111f0d5f4",
+      "tags": [
+        "balanced",
+        "23",
+        "adult",
+        "social",
+        "flag",
+        "pull"
+      ],
+      "alt": "Concept image of adult mixed social flag football with a clear flag pull"
+    },
+    {
+      "key": "balanced-24-teen-flag-squad",
+      "title": "Teen flag squad",
+      "kind": "art",
+      "sourcePath": "assets/balanced-24-teen-flag-squad.webp",
+      "sha256": "929c26535a238ccb8aac52e0e2e7bc62b694e385ad8b2c8b9fbe9402f9ebc4fd",
+      "tags": [
+        "balanced",
+        "24",
+        "teen",
+        "flag",
+        "squad"
+      ],
+      "alt": "Concept image of teen flag football squad training with two coaches"
+    },
+    {
+      "key": "balanced-25-families-clubhouse-deck",
+      "title": "Families clubhouse deck",
+      "kind": "art",
+      "sourcePath": "assets/balanced-25-families-clubhouse-deck.webp",
+      "sha256": "2f135b5fee7e5498e1d4f25aa8b5bba539beb422955ca88b927a6b409cdb507d",
+      "tags": [
+        "balanced",
+        "25",
+        "families",
+        "clubhouse",
+        "deck"
+      ],
+      "alt": "Concept image of families of all ages on the clubhouse deck at sunset, no alcohol"
+    },
+    {
+      "key": "balanced-27-adult-open-tournament",
+      "title": "Adult open tournament",
+      "kind": "art",
+      "sourcePath": "assets/balanced-27-adult-open-tournament.webp",
+      "sha256": "e7e1f5125faa6cda27c5d060af9d45045c73734a94960df6cb884fc128f99378",
+      "tags": [
+        "balanced",
+        "27",
+        "adult",
+        "open",
+        "tournament"
+      ],
+      "alt": "Concept image of open adult tournament across the multi-court campus"
+    },
+    {
+      "key": "balanced-28-masters-volleyball",
+      "title": "Masters volleyball",
+      "kind": "art",
+      "sourcePath": "assets/balanced-28-masters-volleyball.webp",
+      "sha256": "dfc33788fb82092903bf407f370fcc039eb6eff964e8ce3c0dba63632975360d",
+      "tags": [
+        "balanced",
+        "28",
+        "masters",
+        "volleyball"
+      ],
+      "alt": "Concept image of masters (over 50) beach volleyball doubles"
+    },
+    {
+      "key": "balanced-30-holiday-come-and-try-day",
+      "title": "Holiday come and try day",
+      "kind": "art",
+      "sourcePath": "assets/balanced-30-holiday-come-and-try-day.webp",
+      "sha256": "74f0cc05c6ed8df9232926baa8ecc8be46eee717da2d6c54ac6dddb9b00ecb4e",
+      "tags": [
+        "balanced",
+        "30",
+        "holiday",
+        "come",
+        "and",
+        "try",
+        "day"
+      ],
+      "alt": "Concept image of school holiday come and try day with coaches and grandparents watching"
+    },
+    {
+      "key": "card-csport-crossover",
+      "title": "Crossover",
+      "kind": "art",
+      "sourcePath": "assets/card-csport-crossover.webp",
+      "sha256": "be2edb6c7cb464aaaac616860dc2b4abff77e95f29ad2ce34129f1d035130128",
+      "tags": [
+        "card",
+        "csport",
+        "crossover"
+      ],
+      "alt": "Concept image of netball players trying sand for the first time"
+    },
+    {
+      "key": "card-csport-league-equal",
+      "title": "League equal",
+      "kind": "art",
+      "sourcePath": "assets/card-csport-league-equal.webp",
+      "sha256": "b812ee08b988889dc7f9452701960a5cdef7ef0e6fc63ac9d22f4b5abe8ec7f0",
+      "tags": [
+        "card",
+        "csport",
+        "league",
+        "equal"
+      ],
+      "alt": "Concept image of a mixed sport subcommittee arranging a tournament bracket"
+    },
+    {
+      "key": "card-csport-surface",
+      "title": "Surface",
+      "kind": "art",
+      "sourcePath": "assets/card-csport-surface.webp",
+      "sha256": "d1f143ce5450321be2492c4f6dcb5267995b4a25b243036fe6e67b6e3a7b84ca",
+      "tags": [
+        "card",
+        "csport",
+        "surface"
+      ],
+      "alt": "Concept image of a groundskeeper measuring sand depth and court lines"
+    },
+    {
+      "key": "card-film-broadcast-straddie",
+      "title": "Broadcast straddie",
+      "kind": "art",
+      "sourcePath": "assets/card-film-broadcast-straddie.webp",
+      "sha256": "8502d3ca4889c031bbae7a4f03a944092eadc74b0c6eecb709e7bfcba09fb86e",
+      "tags": [
+        "card",
+        "film",
+        "broadcast",
+        "straddie"
+      ],
+      "alt": "Concept image of a camera operator filming a community match"
+    },
+    {
+      "key": "card-film-festival",
+      "title": "Festival",
+      "kind": "art",
+      "sourcePath": "assets/card-film-festival.webp",
+      "sha256": "dd7ef90ea690da18bca134fdabd42695384ba28a266e09672293bd7f3aef6ee3",
+      "tags": [
+        "card",
+        "film",
+        "festival"
+      ],
+      "alt": "Concept image of an outdoor film night on a large LED screen"
+    },
+    {
+      "key": "card-film-mediahub",
+      "title": "Mediahub",
+      "kind": "art",
+      "sourcePath": "assets/card-film-mediahub.webp",
+      "sha256": "3cf99ff8b199badf99d58934318c7bb2d97676194f68fb7c96c32b25ba7c4b93",
+      "tags": [
+        "card",
+        "film",
+        "mediahub"
+      ],
+      "alt": "Concept image of young filmmakers learning in a media room"
+    },
+    {
+      "key": "card-prog-cinema",
+      "title": "Cinema",
+      "kind": "art",
+      "sourcePath": "assets/card-prog-cinema.webp",
+      "sha256": "f0347fcb7a8cab1d10168d0b5a1ed21253afa6cac04b06b522339665dc1632f5",
+      "tags": [
+        "card",
+        "prog",
+        "cinema"
+      ],
+      "alt": "Concept image of an outdoor cinema night on a premium LED wall"
+    },
+    {
+      "key": "card-prog-expo-straddie",
+      "title": "Expo straddie",
+      "kind": "art",
+      "sourcePath": "assets/card-prog-expo-straddie.webp",
+      "sha256": "58524151d9168c853956f39f6e77f26e88f14f967b83a3e936c684a533bb801a",
+      "tags": [
+        "card",
+        "prog",
+        "expo",
+        "straddie"
+      ],
+      "alt": "Concept image of a small sand sport expo in the bush with a stage and workshops"
+    },
+    {
+      "key": "card-prog-markets",
+      "title": "Markets",
+      "kind": "art",
+      "sourcePath": "assets/card-prog-markets.webp",
+      "sha256": "41114a8731e6918411c1241e5f7d909e5e9a12a4cfd102bf6dcfdcea458b7df0",
+      "tags": [
+        "card",
+        "prog",
+        "markets"
+      ],
+      "alt": "Concept image of island makers and food stalls at a sport day"
+    },
+    {
+      "key": "card-prog-youth",
+      "title": "Youth",
+      "kind": "art",
+      "sourcePath": "assets/card-prog-youth.webp",
+      "sha256": "4ad00ddc8a6176226c736c6bcc76a3e00ae83907da239f4811e4b52b20ca0f4f",
+      "tags": [
+        "card",
+        "prog",
+        "youth"
+      ],
+      "alt": "Concept image of young people learning event and media skills"
+    },
+    {
+      "key": "card-sport-beach-5s-rugby",
+      "title": "Beach 5s rugby",
+      "kind": "art",
+      "sourcePath": "assets/card-sport-beach-5s-rugby.webp",
+      "sha256": "5c903a37b4c226fc7f927dd6eb8bc50dd7d3e4e7313fd125c03f555431d7aa30",
+      "tags": [
+        "card",
+        "sport",
+        "beach",
+        "5s",
+        "rugby"
+      ],
+      "alt": "Concept image of a fast beach 5s rugby game"
+    },
+    {
+      "key": "card-sport-beach-bocce",
+      "title": "Beach bocce",
+      "kind": "art",
+      "sourcePath": "assets/card-sport-beach-bocce.webp",
+      "sha256": "732609fc4c8a0a46a19b722ec5c5df53af0a344a485fe885246eb4c3f90ccd38",
+      "tags": [
+        "card",
+        "sport",
+        "beach",
+        "bocce"
+      ],
+      "alt": "Concept image of a family rolling bocce balls towards a white pallino on the beach"
+    },
+    {
+      "key": "card-sport-beach-cricket-family",
+      "title": "Beach cricket family",
+      "kind": "art",
+      "sourcePath": "assets/card-sport-beach-cricket-family.webp",
+      "sha256": "e9a02b8dbce6e575e163c23f31e1231f0734e8e75b8bfdaad6b387e86303ca80",
+      "tags": [
+        "card",
+        "sport",
+        "beach",
+        "cricket",
+        "family"
+      ],
+      "alt": "Concept image of three generations playing family beach cricket"
+    },
+    {
+      "key": "card-sport-beach-flags-and-sprints",
+      "title": "Beach flags and sprints",
+      "kind": "art",
+      "sourcePath": "assets/card-sport-beach-flags-and-sprints.webp",
+      "sha256": "ae306c491cf41aa2079840acfd60909942157f1ed6ee7f92ee8fbbb6fe6fe229",
+      "tags": [
+        "card",
+        "sport",
+        "beach",
+        "flags",
+        "and",
+        "sprints"
+      ],
+      "alt": "Concept image of young runners diving for short batons in the sand during beach flags"
+    },
+    {
+      "key": "card-sport-beach-rugby-league-mixed",
+      "title": "Beach rugby league mixed",
+      "kind": "art",
+      "sourcePath": "assets/card-sport-beach-rugby-league-mixed.webp",
+      "sha256": "2ef57f313f2d86883a3c751a913f72e8d9f781f2118950cbe9de2bee4948ec5d",
+      "tags": [
+        "card",
+        "sport",
+        "beach",
+        "rugby",
+        "league",
+        "mixed"
+      ],
+      "alt": "Concept image of mixed beach rugby league with a woman referee"
+    },
+    {
+      "key": "card-sport-beach-tennis-and-net-games",
+      "title": "Beach tennis and net games",
+      "kind": "art",
+      "sourcePath": "assets/card-sport-beach-tennis-and-net-games.webp",
+      "sha256": "126c375acfb7d1c5aa0e436ac3b7b1f39d9b08920267f5de04c2bad3af19813b",
+      "tags": [
+        "card",
+        "sport",
+        "beach",
+        "tennis",
+        "and",
+        "net",
+        "games"
+      ],
+      "alt": "Concept image of a beach tennis doubles point on sand"
+    },
+    {
+      "key": "card-sport-flag-football",
+      "title": "Flag football",
+      "kind": "art",
+      "sourcePath": "assets/card-sport-flag-football.webp",
+      "sha256": "e930d2936c895a43cee7d8215e246898a7b15efedea9ff16562e38cabe8419c6",
+      "tags": [
+        "card",
+        "sport",
+        "flag",
+        "football"
+      ],
+      "alt": "Concept image of a flag football pull on a sand field"
+    },
+    {
+      "key": "card-sport-netball-crossover",
+      "title": "Netball crossover",
+      "kind": "art",
+      "sourcePath": "assets/card-sport-netball-crossover.webp",
+      "sha256": "3d54e2cf5fded0b94d545e4bcce712e54b9cc1e19a8c989d12a406499e4a582f",
+      "tags": [
+        "card",
+        "sport",
+        "netball",
+        "crossover"
+      ],
+      "alt": "Concept image of netball players passing on a sand court"
+    },
+    {
+      "key": "card-sport-pickleball",
+      "title": "Pickleball",
+      "kind": "art",
+      "sourcePath": "assets/card-sport-pickleball.webp",
+      "sha256": "0952f71cd7456bef2617161477e729789714a9ff9ef948def2b7e16eded90115",
+      "tags": [
+        "card",
+        "sport",
+        "pickleball"
+      ],
+      "alt": "Concept image of two players volleying with pickleball paddles across a portable net on sand"
+    },
+    {
+      "key": "card-sport-roundnet",
+      "title": "Roundnet",
+      "kind": "art",
+      "sourcePath": "assets/card-sport-roundnet.webp",
+      "sha256": "08a7931aced412124b4a997be284b121b7a55ecdf8b441b68a69af54ea48594f",
+      "tags": [
+        "card",
+        "sport",
+        "roundnet"
+      ],
+      "alt": "Concept image of two pairs playing roundnet around a small round net on the beach"
+    },
+    {
+      "key": "card-sport-sand-trap-chip-a-thon",
+      "title": "Sand trap chip a thon",
+      "kind": "art",
+      "sourcePath": "assets/card-sport-sand-trap-chip-a-thon.webp",
+      "sha256": "6bc0460a35c3dc5dcf21ae7b8de6b7fa803650e19c08a2bb474482e840592c5e",
+      "tags": [
+        "card",
+        "sport",
+        "sand",
+        "trap",
+        "chip",
+        "a",
+        "thon"
+      ],
+      "alt": "Concept image of a young golfer chipping a ball from sand towards a target hoop"
+    },
+    {
+      "key": "card-sport-sumo-and-beach-wrestling",
+      "title": "Sumo and beach wrestling",
+      "kind": "art",
+      "sourcePath": "assets/card-sport-sumo-and-beach-wrestling.webp",
+      "sha256": "c95d4d8098bdd4429a06f7b57612800c79ba49fb1fc306e35e246903e8e7978a",
+      "tags": [
+        "card",
+        "sport",
+        "sumo",
+        "and",
+        "beach",
+        "wrestling"
+      ],
+      "alt": "Concept image of two players in inflatable sumo suits bumping inside a rope circle on the beach"
+    },
+    {
+      "key": "card-sport-touch-football",
+      "title": "Touch football",
+      "kind": "art",
+      "sourcePath": "assets/card-sport-touch-football.webp",
+      "sha256": "d9cb6a16d07d76dd4fdb4587c9403481a4491197889b0482ab4153fd7828534a",
+      "tags": [
+        "card",
+        "sport",
+        "touch",
+        "football"
+      ],
+      "alt": "Concept image of a player reaching to touch an opponent carrying the ball on the beach"
+    },
+    {
+      "key": "card-sport-tug-of-war",
+      "title": "Tug of war",
+      "kind": "art",
+      "sourcePath": "assets/card-sport-tug-of-war.webp",
+      "sha256": "1dd735b3689680e3d38439feaf328e89f8a24950ed03f96a898b643e535c3605",
+      "tags": [
+        "card",
+        "sport",
+        "tug",
+        "of",
+        "war"
+      ],
+      "alt": "Concept image of a mixed team pulling a rope together on the beach"
+    },
+    {
+      "key": "card-sport-ultimate-and-flying-disc",
+      "title": "Ultimate and flying disc",
+      "kind": "art",
+      "sourcePath": "assets/card-sport-ultimate-and-flying-disc.webp",
+      "sha256": "f067f21974f6ec4edfc33dacc691804a46f5797b40211c9ba27f2ae842e4c835",
+      "tags": [
+        "card",
+        "sport",
+        "ultimate",
+        "and",
+        "flying",
+        "disc"
+      ],
+      "alt": "Concept image of a beach ultimate catch in the end zone"
+    },
+    {
+      "key": "card-survey-afl-crossover-mixed",
+      "title": "Afl crossover mixed survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-afl-crossover-mixed.webp",
+      "sha256": "dd17b47da854c96c41daab171c2419a6dd6991ddc19a382140b020077ca98ff1",
+      "tags": [
+        "card",
+        "survey",
+        "afl",
+        "crossover",
+        "mixed"
+      ],
+      "alt": "Concept image of Australian football players of mixed ages answering a survey on a phone"
+    },
+    {
+      "key": "card-survey-beach-5s-rugby",
+      "title": "Beach 5s rugby survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-beach-5s-rugby.webp",
+      "sha256": "8f601b7dbeb0df45004ddfec3fb15ae8cb992792a16e3af0c49a55be1e72a3e5",
+      "tags": [
+        "card",
+        "survey",
+        "beach",
+        "5s",
+        "rugby"
+      ],
+      "alt": "Concept image of a beach rugby team stacking hands for a cheer"
+    },
+    {
+      "key": "card-survey-beach-bocce",
+      "title": "Beach bocce survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-beach-bocce.webp",
+      "sha256": "757b030a500a1114d1b51703042f0c1e567457ce563d803c15dc993b9be450e8",
+      "tags": [
+        "card",
+        "survey",
+        "beach",
+        "bocce"
+      ],
+      "alt": "Concept image of a player checking a phone beside a bocce ball and pallino on sand"
+    },
+    {
+      "key": "card-survey-beach-cricket",
+      "title": "Beach cricket survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-beach-cricket.webp",
+      "sha256": "067ed2d713bc660e23097f4bd70d5aed81d0b326e0e71b74d70ce3a57c22d9b1",
+      "tags": [
+        "card",
+        "survey",
+        "beach",
+        "cricket"
+      ],
+      "alt": "Concept image of a family by a beach cricket pitch answering on a phone"
+    },
+    {
+      "key": "card-survey-beach-flags-and-sprints",
+      "title": "Beach flags and sprints survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-beach-flags-and-sprints.webp",
+      "sha256": "b0fd331d4e8451f9b840f9e51cae4d6f11404b091cc74af0efeb2d0049c7824d",
+      "tags": [
+        "card",
+        "survey",
+        "beach",
+        "flags",
+        "and",
+        "sprints"
+      ],
+      "alt": "Concept image of a runner checking a phone beside a row of beach flag batons"
+    },
+    {
+      "key": "card-survey-beach-football",
+      "title": "Beach football survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-beach-football.webp",
+      "sha256": "d78081487cca0dfa4aa5a09d0e398689737a3b0c26b6068d2ec0c750ef25167d",
+      "tags": [
+        "card",
+        "survey",
+        "beach",
+        "football"
+      ],
+      "alt": "Concept image of beach football players on a goal frame answering on a phone"
+    },
+    {
+      "key": "card-survey-beach-handball-mixed",
+      "title": "Beach handball mixed survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-beach-handball-mixed.webp",
+      "sha256": "9bd42249f067638c5129e3c03db91523ec0c8a156bd16a4168290ec000b824ef",
+      "tags": [
+        "card",
+        "survey",
+        "beach",
+        "handball",
+        "mixed"
+      ],
+      "alt": "Concept image of beach handball players of mixed ages answering the survey on a bench"
+    },
+    {
+      "key": "card-survey-beach-rugby-league-mixed",
+      "title": "Beach rugby league mixed survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-beach-rugby-league-mixed.webp",
+      "sha256": "9986cb0a9833b4f3e2faadfe2e0cb9ad2542dc4169877cdce562757e70027336",
+      "tags": [
+        "card",
+        "survey",
+        "beach",
+        "rugby",
+        "league",
+        "mixed"
+      ],
+      "alt": "Concept image of beach rugby league players answering a club poll at sunset"
+    },
+    {
+      "key": "card-survey-beach-tennis-and-net-games",
+      "title": "Beach tennis and net games survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-beach-tennis-and-net-games.webp",
+      "sha256": "9762e5aa9c6fdff6f54ad5759cdcdf8262bf4b62acfe38cd3db74cc77bbd1130",
+      "tags": [
+        "card",
+        "survey",
+        "beach",
+        "tennis",
+        "and",
+        "net",
+        "games"
+      ],
+      "alt": "Concept image of beach tennis players comparing answers on their phones"
+    },
+    {
+      "key": "card-survey-flag-football",
+      "title": "Flag football survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-flag-football.webp",
+      "sha256": "9f73018ec99fc6fba0cc86e54bf92fbc899b6018219bbc0e86730ebcbad50471",
+      "tags": [
+        "card",
+        "survey",
+        "flag",
+        "football"
+      ],
+      "alt": "Concept image of a flag football group raising hands in a huddle"
+    },
+    {
+      "key": "card-survey-home",
+      "title": "Home survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-home.webp",
+      "sha256": "53ed5a1a2c1e8c775137dbf880e9617e5e7f3aa16a5f35fd7063d4850798e14c",
+      "tags": [
+        "card",
+        "survey",
+        "home"
+      ],
+      "alt": "Concept image of island locals voting for sports with tokens in jars"
+    },
+    {
+      "key": "card-survey-island-made-formats",
+      "title": "Island made formats survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-island-made-formats.webp",
+      "sha256": "75f0d82b957a62c7fce124f7cb3c31fba58a38f4b531ec91e08ade84dacdc481",
+      "tags": [
+        "card",
+        "survey",
+        "island",
+        "made",
+        "formats"
+      ],
+      "alt": "Concept image of island locals sketching a new sand game"
+    },
+    {
+      "key": "card-survey-mixed-beach-volleyball",
+      "title": "Mixed beach volleyball survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-mixed-beach-volleyball.webp",
+      "sha256": "d1096e685b70d4da437a98f7c1197b9e333a2b7f4c5d452e1315c097b3cfaba6",
+      "tags": [
+        "card",
+        "survey",
+        "mixed",
+        "beach",
+        "volleyball"
+      ],
+      "alt": "Concept image of two beach volleyball players answering a survey on a phone"
+    },
+    {
+      "key": "card-survey-netball-crossover",
+      "title": "Netball crossover survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-netball-crossover.webp",
+      "sha256": "6f076d2bb9a924bd3c0d88d82fb9e6c142b38acb0297aca94ead30288ce149e8",
+      "tags": [
+        "card",
+        "survey",
+        "netball",
+        "crossover"
+      ],
+      "alt": "Concept image of a mother and daughter netballer answering on a phone"
+    },
+    {
+      "key": "card-survey-pickleball",
+      "title": "Pickleball survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-pickleball.webp",
+      "sha256": "39596523f960a439fc4aa9228709ca3e7a8136899800a9b1772f54c24472a8ae",
+      "tags": [
+        "card",
+        "survey",
+        "pickleball"
+      ],
+      "alt": "Concept image of a player checking a phone beside a pickleball paddle and sand court"
+    },
+    {
+      "key": "card-survey-roundnet",
+      "title": "Roundnet survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-roundnet.webp",
+      "sha256": "6149eed93a622f0715989a1b0318b2db0106f6606082d89cbea3e83c1a688c07",
+      "tags": [
+        "card",
+        "survey",
+        "roundnet"
+      ],
+      "alt": "Concept image of a player checking a phone beside a roundnet set on sand"
+    },
+    {
+      "key": "card-survey-sand-trap-chip-a-thon",
+      "title": "Sand trap chip a thon survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-sand-trap-chip-a-thon.webp",
+      "sha256": "a9526c0757f916339fa10cc91b0c3e1d8773ddaab8f900856ffa4d81c075a57a",
+      "tags": [
+        "card",
+        "survey",
+        "sand",
+        "trap",
+        "chip",
+        "a",
+        "thon"
+      ],
+      "alt": "Concept image of a golfer checking a phone beside a chipping target in the sand"
+    },
+    {
+      "key": "card-survey-sumo-and-beach-wrestling",
+      "title": "Sumo and beach wrestling survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-sumo-and-beach-wrestling.webp",
+      "sha256": "2cee42ab8656f31afbdf517eb0813176d270e8c2f77b26de6e9fd8bd7381d917",
+      "tags": [
+        "card",
+        "survey",
+        "sumo",
+        "and",
+        "beach",
+        "wrestling"
+      ],
+      "alt": "Concept image of a player checking a phone beside an inflatable sumo suit on sand"
+    },
+    {
+      "key": "card-survey-touch-football",
+      "title": "Touch football survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-touch-football.webp",
+      "sha256": "1697a9a969060be2d427210f12784d015c1e988c88c7421889c0009c5156dbea",
+      "tags": [
+        "card",
+        "survey",
+        "touch",
+        "football"
+      ],
+      "alt": "Concept image of a player checking a phone beside a touch football and cones on sand"
+    },
+    {
+      "key": "card-survey-tug-of-war",
+      "title": "Tug of war survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-tug-of-war.webp",
+      "sha256": "30dc25eb1cd1ab0fdebe8984ec40d830c6e91b57b9dd5782a0c79e263a8540db",
+      "tags": [
+        "card",
+        "survey",
+        "tug",
+        "of",
+        "war"
+      ],
+      "alt": "Concept image of a player checking a phone beside a coiled tug of war rope on sand"
+    },
+    {
+      "key": "card-survey-ultimate-and-flying-disc",
+      "title": "Ultimate and flying disc survey",
+      "kind": "art",
+      "sourcePath": "assets/card-survey-ultimate-and-flying-disc.webp",
+      "sha256": "a3d2beb031730a1acaff6e4a29382204d137c78ac0d47a53326d36c96b9ef3c1",
+      "tags": [
+        "card",
+        "survey",
+        "ultimate",
+        "and",
+        "flying",
+        "disc"
+      ],
+      "alt": "Concept image of an ultimate group in a spirit circle looking at a poll"
+    },
+    {
+      "key": "equip-afl-crossover",
+      "title": "Afl crossover equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-afl-crossover.webp",
+      "sha256": "475ef29bc12269927e4ed816529e356df899d92d545e61f856af3196127c75e0",
+      "tags": [
+        "equip",
+        "afl",
+        "crossover"
+      ],
+      "alt": "Concept image of Australian football equipment laid out on sand: footballs and cones"
+    },
+    {
+      "key": "equip-beach-5s-rugby",
+      "title": "Beach 5s rugby equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-beach-5s-rugby.webp",
+      "sha256": "e16e092e558653d092e1036834a1a3f4bfddb0269d5ff91e600f4cfe761371a3",
+      "tags": [
+        "equip",
+        "beach",
+        "5s",
+        "rugby"
+      ],
+      "alt": "Concept image of beach rugby equipment laid out on sand: size 4 ball, flags and bibs"
+    },
+    {
+      "key": "equip-beach-bocce",
+      "title": "Beach bocce equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-beach-bocce.webp",
+      "sha256": "6a15aa03648165b40da9651104812da82717fd81c274b0faaa2f96ec7d36cc8e",
+      "tags": [
+        "equip",
+        "beach",
+        "bocce"
+      ],
+      "alt": "Concept image of two colours of bocce balls, a white pallino and a measuring tape on sand"
+    },
+    {
+      "key": "equip-beach-cricket",
+      "title": "Beach cricket equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-beach-cricket.webp",
+      "sha256": "fff0f02a5d52be2b156cd097589dd3d05e29c8d7ec79232b513b13683689ee08",
+      "tags": [
+        "equip",
+        "beach",
+        "cricket"
+      ],
+      "alt": "Concept image of beach cricket equipment laid out on sand: bat, soft ball and stumps"
+    },
+    {
+      "key": "equip-beach-flags-and-sprints",
+      "title": "Beach flags and sprints equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-beach-flags-and-sprints.webp",
+      "sha256": "5d9fbb6f74b9311d4eb2de95376e1d2fc105188d521b551e8b7bcb5a870ac177",
+      "tags": [
+        "equip",
+        "beach",
+        "flags",
+        "and",
+        "sprints"
+      ],
+      "alt": "Concept image of short hose batons, a starting line rope, relay batons and cones on sand"
+    },
+    {
+      "key": "equip-beach-football",
+      "title": "Beach football equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-beach-football.webp",
+      "sha256": "49ad7d024934201e385d1c42a70a9df4c2fbfe7f2f410ea832f7aaec9d686564",
+      "tags": [
+        "equip",
+        "beach",
+        "football"
+      ],
+      "alt": "Concept image of beach football equipment laid out on sand: ball, gloves and bibs"
+    },
+    {
+      "key": "equip-beach-handball",
+      "title": "Beach handball equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-beach-handball.webp",
+      "sha256": "f89f879878995766be25f3cd2932fd8c90c5aeb520723cfaefe9d5b640a02dc9",
+      "tags": [
+        "equip",
+        "beach",
+        "handball"
+      ],
+      "alt": "Concept image of beach handball equipment laid out on sand: balls and bibs"
+    },
+    {
+      "key": "equip-beach-rugby-league",
+      "title": "Beach rugby league equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-beach-rugby-league.webp",
+      "sha256": "bc00e40f98c67a758fac5eb2ae3b22c5442f63304c93b451ef62789ac0f68681",
+      "tags": [
+        "equip",
+        "beach",
+        "rugby",
+        "league"
+      ],
+      "alt": "Concept image of rugby league equipment laid out on sand: ball, tags and corner posts"
+    },
+    {
+      "key": "equip-beach-tennis-and-net-games",
+      "title": "Beach tennis and net games equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-beach-tennis-and-net-games.webp",
+      "sha256": "493de593bf60486706f31d7bad1c8514067cd023e881b11158615c863d6d6dd0",
+      "tags": [
+        "equip",
+        "beach",
+        "tennis",
+        "and",
+        "net",
+        "games"
+      ],
+      "alt": "Concept image of beach tennis equipment laid out on sand: paddles and balls"
+    },
+    {
+      "key": "equip-flag-football",
+      "title": "Flag football equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-flag-football.webp",
+      "sha256": "99452ca6b27aa712602fda62f92b46c97a892bffd9260219d93fa4e556ec4012",
+      "tags": [
+        "equip",
+        "flag",
+        "football"
+      ],
+      "alt": "Concept image of flag football equipment laid out on sand: football, flag belts and cones"
+    },
+    {
+      "key": "equip-island-made-formats",
+      "title": "Island made formats equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-island-made-formats.webp",
+      "sha256": "af7447a397d74f3cdb52a4ff1bc51cd95eacf2df5127bb366f40bab41165f5e4",
+      "tags": [
+        "equip",
+        "island",
+        "made",
+        "formats"
+      ],
+      "alt": "Concept image of equipment for new sand games laid out on sand: roundnet set and balls"
+    },
+    {
+      "key": "equip-mixed-beach-volleyball",
+      "title": "Mixed beach volleyball equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-mixed-beach-volleyball.webp",
+      "sha256": "5a1a335c0ddf1b43675913c08af64a43e8c69f64f5652cb26e8d9ded917993ac",
+      "tags": [
+        "equip",
+        "mixed",
+        "beach",
+        "volleyball"
+      ],
+      "alt": "Concept image of beach volleyball equipment laid out on sand: ball, net, antennae and boundary tape"
+    },
+    {
+      "key": "equip-netball-crossover",
+      "title": "Netball crossover equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-netball-crossover.webp",
+      "sha256": "a39a420778916bba5e16c8428c8ae3b5dbedc2875712f596ed44ffb251b9808d",
+      "tags": [
+        "equip",
+        "netball",
+        "crossover"
+      ],
+      "alt": "Concept image of netball equipment laid out on sand: ball and position bibs"
+    },
+    {
+      "key": "equip-pickleball",
+      "title": "Pickleball equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-pickleball.webp",
+      "sha256": "cccaaa9d01cd285b7f03fb0ab3ab7d7441ba2e496bf411454bc47ff62e4d1a4e",
+      "tags": [
+        "equip",
+        "pickleball"
+      ],
+      "alt": "Concept image of solid pickleball paddles and perforated balls beside a low net on sand"
+    },
+    {
+      "key": "equip-roundnet",
+      "title": "Roundnet equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-roundnet.webp",
+      "sha256": "a13ba02ee1a9fbfe5bd6a12c615a2dd3b560e2424dd885d8bddb0c07c4e53107",
+      "tags": [
+        "equip",
+        "roundnet"
+      ],
+      "alt": "Concept image of a roundnet set with its round frame, legs, net and small yellow balls on sand"
+    },
+    {
+      "key": "equip-sand-trap-chip-a-thon",
+      "title": "Sand trap chip a thon equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-sand-trap-chip-a-thon.webp",
+      "sha256": "81398b866118db1d5d86cbba169a825afe5c8b19fdade69cecfcaf6ca6ec29df",
+      "tags": [
+        "equip",
+        "sand",
+        "trap",
+        "chip",
+        "a",
+        "thon"
+      ],
+      "alt": "Concept image of golf wedges, practice balls, a target hoop, flag and rake on sand"
+    },
+    {
+      "key": "equip-sumo-and-beach-wrestling",
+      "title": "Sumo and beach wrestling equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-sumo-and-beach-wrestling.webp",
+      "sha256": "7ffa242a0da9e5fbdc4f0a8a268aaae61168a9332359015b49047525c294cd30",
+      "tags": [
+        "equip",
+        "sumo",
+        "and",
+        "beach",
+        "wrestling"
+      ],
+      "alt": "Concept image of inflatable sumo suits with padded helmets, a rope circle and an air pump on sand"
+    },
+    {
+      "key": "equip-touch-football",
+      "title": "Touch football equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-touch-football.webp",
+      "sha256": "8059ad0e4f5f98de566517e028f1a2779612b2ac798fbd83d9e071cec5e32a1f",
+      "tags": [
+        "equip",
+        "touch",
+        "football"
+      ],
+      "alt": "Concept image of touch footballs, cones and coloured bibs on sand"
+    },
+    {
+      "key": "equip-tug-of-war",
+      "title": "Tug of war equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-tug-of-war.webp",
+      "sha256": "e7e55d3074437b3cdbdb68d230a8dc01fc7cf78091aa6367bf02af7626c7dfb1",
+      "tags": [
+        "equip",
+        "tug",
+        "of",
+        "war"
+      ],
+      "alt": "Concept image of a thick tug of war rope with centre markings, marker flags and gloves on sand"
+    },
+    {
+      "key": "equip-ultimate-and-flying-disc",
+      "title": "Ultimate and flying disc equipment",
+      "kind": "art",
+      "sourcePath": "assets/equip-ultimate-and-flying-disc.webp",
+      "sha256": "e378250995a5af7919c8298557f40beb028360332de8d59dde91a6ae12fa28fa",
+      "tags": [
+        "equip",
+        "ultimate",
+        "and",
+        "flying",
+        "disc"
+      ],
+      "alt": "Concept image of beach ultimate equipment laid out on sand: discs and cones"
+    }
+  ],
+  "edition": 2
+}

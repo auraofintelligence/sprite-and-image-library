@@ -1,0 +1,68 @@
+{
+  "key": "observer",
+  "version": 1,
+  "collection": "Observer studio",
+  "project": "aura-genesis-observer-studio",
+  "source": "aura-genesis-observer-studio",
+  "commit": "a4450a5a2c1c7a60bd860dfa389e7944d06c4883",
+  "webroot": "docs/",
+  "evidence": "docs/image-credits.html",
+  "licence": "LICENCE.md",
+  "credit": "Based on Aura Genesis Observer Studio by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://auraofintelligence.github.io/aura-genesis-observer-studio/\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "geode",
+    "workspace",
+    "technology"
+  ],
+  "style": "Follow the framing and palette of the Observer studio collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "aura-pattern-programming-hero-v1",
+      "title": "Aura pattern programming hero v1",
+      "kind": "art",
+      "sourcePath": "docs/assets/aura-pattern-programming-hero-v1.webp",
+      "sha256": "522133184da400766a901b782a35eeb04fde57d0367314ded7c56a3766958c43",
+      "tags": [
+        "aura",
+        "pattern",
+        "programming",
+        "hero",
+        "v1"
+      ],
+      "alt": "Generated concept showing a maker selecting Aura facets and pattern stacks, computing document and website outputs, then feeding corrections back."
+    },
+    {
+      "key": "geode-workspace-hero-v2",
+      "title": "Geode workspace hero",
+      "kind": "art",
+      "sourcePath": "docs/assets/geode-workspace-hero-v2.webp",
+      "sha256": "bb6419532ca33b1ae5091e4b66e4cf89a7b9df3e5176711bd509324460f1e62c",
+      "tags": [
+        "geode",
+        "workspace",
+        "hero",
+        "v2"
+      ],
+      "alt": "Refreshed concept of the seated HBOT Geode, with side experience display, XR dock, sensors and a separate external AI workstation."
+    },
+    {
+      "key": "verse-box-community-v2",
+      "title": "Verse box community",
+      "kind": "art",
+      "sourcePath": "docs/assets/verse-box-community-v2.webp",
+      "sha256": "3de61c16fc92d51420dc92b7726d2d11e30079148b85ebfa2975d3b246c196b8",
+      "tags": [
+        "verse",
+        "box",
+        "community",
+        "v2"
+      ],
+      "alt": "Refreshed Verse Box concept with plywood and felt structure, seated Aura workstation, curtain and outward public display."
+    }
+  ],
+  "edition": 2
+}

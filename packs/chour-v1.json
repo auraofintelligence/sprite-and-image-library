@@ -1,0 +1,234 @@
+{
+  "key": "chour",
+  "version": 1,
+  "collection": "C-Hour",
+  "project": "C-Hour-introduction",
+  "source": "C-Hour-introduction",
+  "commit": "722725e442a3c62311bdd3ba43dd4616f35fbd0c",
+  "webroot": "",
+  "evidence": "data/artwork-chapters.json",
+  "licence": "LICENSE.md",
+  "credit": "Based on C-Hour Introduction by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/C-Hour-introduction\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "time",
+    "community",
+    "participation"
+  ],
+  "style": "Follow the framing and palette of the C-Hour collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "choose-an-adventure",
+      "title": "Choose an adventure",
+      "kind": "art",
+      "sourcePath": "assets/images/choose-an-adventure.webp",
+      "sha256": "d39cc90ee16cf8bc6fcdfe6bc30d919844444863b27720003f52a7637f350940",
+      "tags": [
+        "choose",
+        "an",
+        "adventure"
+      ],
+      "alt": "Making, learning and discovery"
+    },
+    {
+      "key": "civic-ai",
+      "title": "Civic AI",
+      "kind": "art",
+      "sourcePath": "assets/images/civic-ai.webp",
+      "sha256": "dd37c2f81eb2b7e5247b34d30718deed90b3d54d573ef37ce7aafc1b4997027c",
+      "tags": [
+        "civic",
+        "ai"
+      ],
+      "alt": "Concept artwork for GAJRA Earth"
+    },
+    {
+      "key": "community-hours",
+      "title": "Community hours",
+      "kind": "art",
+      "sourcePath": "assets/images/community-hours.webp",
+      "sha256": "99c6115f87c5858a06da6f29d3066e399cdd31a43ca91f62f117e7f2e667f13d",
+      "tags": [
+        "community",
+        "hours"
+      ],
+      "alt": "Concept illustration of care, learning and shared human contribution"
+    },
+    {
+      "key": "corrections",
+      "title": "Corrections",
+      "kind": "art",
+      "sourcePath": "assets/images/corrections.webp",
+      "sha256": "48ed77e3950e3910cc7cde317e74d7599ac0c4f2f896f3454c1b866a710112bf",
+      "tags": [
+        "corrections"
+      ],
+      "alt": "Imagined community future: Read the archive.Keep the meaning clear."
+    },
+    {
+      "key": "food-and-wellbeing",
+      "title": "Food and wellbeing",
+      "kind": "art",
+      "sourcePath": "assets/images/food-and-wellbeing.webp",
+      "sha256": "f950772e290a855205979dd25c843083e4b7e662ba1617f68957438a131a6bb5",
+      "tags": [
+        "food",
+        "and",
+        "wellbeing"
+      ],
+      "alt": "Concept artwork for Oceania Healthy De-Slop Co-ops"
+    },
+    {
+      "key": "growing-together",
+      "title": "Growing together",
+      "kind": "art",
+      "sourcePath": "assets/images/growing-together.webp",
+      "sha256": "fda51215738d71c275f49f9c7ad240d0cd02bd06b2f285a9a41d8254ac306f44",
+      "tags": [
+        "growing",
+        "together"
+      ],
+      "alt": "GenAI concept illustration of the connections explored in this chapter"
+    },
+    {
+      "key": "home",
+      "title": "C-Hour overview",
+      "kind": "art",
+      "sourcePath": "assets/images/home.webp",
+      "sha256": "f2f336d4c5d336da9314d532385a579420afcc4c37bdd01b85880ac55c4a7553",
+      "tags": [
+        "home"
+      ],
+      "alt": "GenAI concept illustration of the connections explored in this chapter"
+    },
+    {
+      "key": "licence",
+      "title": "C-Hour · Licence",
+      "kind": "art",
+      "sourcePath": "assets/images/licence.webp",
+      "sha256": "9c4c92cf355f2564bb3a6e3c636e17925ee01edfd849c297aa53126210a07760",
+      "tags": [
+        "licence"
+      ],
+      "alt": "Imagined community future: Share the ideas.Credit their source."
+    },
+    {
+      "key": "mutual-futures",
+      "title": "Mutual futures",
+      "kind": "art",
+      "sourcePath": "assets/images/mutual-futures.webp",
+      "sha256": "f1612ac6781e62dea056785d7d2ccf098b99d934feb68d5b5975ddda83016606",
+      "tags": [
+        "mutual",
+        "futures"
+      ],
+      "alt": "Concept artwork for Moreton Bay Community Wealth and Mutuals"
+    },
+    {
+      "key": "people-and-purpose",
+      "title": "People and purpose",
+      "kind": "art",
+      "sourcePath": "assets/images/people-and-purpose.webp",
+      "sha256": "4b472016186e8766dbdc96229179b29efdf8610f9d8b97d7a1eaa5d36b55c0de",
+      "tags": [
+        "people",
+        "and",
+        "purpose"
+      ],
+      "alt": "GenAI concept illustration of the connections explored in this chapter"
+    },
+    {
+      "key": "pilot",
+      "title": "C-Hour · Pilot",
+      "kind": "art",
+      "sourcePath": "assets/images/pilot.webp",
+      "sha256": "e6ca56810623a1aa7504ce8afbcc8e9cef0a47140b32e7f06bba33cfc4362b66",
+      "tags": [
+        "pilot"
+      ],
+      "alt": "Imagined community future: Begin on Minjerribah"
+    },
+    {
+      "key": "projects",
+      "title": "C-Hour · Projects",
+      "kind": "art",
+      "sourcePath": "assets/images/projects.webp",
+      "sha256": "b2cb508d17c4ab72e988862d0afeaabc4a4f65a500329a3af5bacfacce88b533",
+      "tags": [
+        "projects"
+      ],
+      "alt": "Concept artwork for Strange But True Field Library"
+    },
+    {
+      "key": "reciprocity",
+      "title": "Reciprocity",
+      "kind": "art",
+      "sourcePath": "assets/images/reciprocity.webp",
+      "sha256": "8f23c6ad708511629460b837774ccb9dfaef868a6cd72bf85fb8f5cd8246f6dc",
+      "tags": [
+        "reciprocity"
+      ],
+      "alt": "Imagined community future: Reciprocity and community thanks"
+    },
+    {
+      "key": "sensorium",
+      "title": "Sensorium",
+      "kind": "art",
+      "sourcePath": "assets/images/sensorium.webp",
+      "sha256": "4047f145c4e5e9ffd2c9711a773d1c4d113e8c1e8c349fff3a54fd295a2146da",
+      "tags": [
+        "sensorium"
+      ],
+      "alt": "GenAI concept illustration of the connections explored in this chapter"
+    },
+    {
+      "key": "sitemap",
+      "title": "C-Hour · Sitemap",
+      "kind": "art",
+      "sourcePath": "assets/images/sitemap.webp",
+      "sha256": "cee91a5a01974b1eb666c6640006d8ab7c35aef0ce9f3921a3b521953f37ad1b",
+      "tags": [
+        "sitemap"
+      ],
+      "alt": "Imagined community future: Every pathin one place."
+    },
+    {
+      "key": "software",
+      "title": "Software",
+      "kind": "art",
+      "sourcePath": "assets/images/software.webp",
+      "sha256": "cb8e64ea5fd9fd7314170937bc8f0d7138a7053f6db4cebe84f918482ef782fe",
+      "tags": [
+        "software"
+      ],
+      "alt": "Imagined community future: Build the connected software"
+    },
+    {
+      "key": "stories",
+      "title": "C-Hour · Stories",
+      "kind": "art",
+      "sourcePath": "assets/images/stories.webp",
+      "sha256": "aff445e29732f3b3a6b7558eb924beca06b5775de12c405769c598823040dc6e",
+      "tags": [
+        "stories"
+      ],
+      "alt": "Imagined community future: Stories that help people join"
+    },
+    {
+      "key": "why-now",
+      "title": "Why now",
+      "kind": "art",
+      "sourcePath": "assets/images/why-now.webp",
+      "sha256": "f60cd4d4f4c86a316a7c936972c1e1acb4b18e1810172d490e0b5ffd742821c9",
+      "tags": [
+        "why",
+        "now"
+      ],
+      "alt": "Imagined community future: Why begin now"
+    }
+  ],
+  "edition": 2
+}

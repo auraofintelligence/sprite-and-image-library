@@ -1,0 +1,352 @@
+{
+  "key": "oceania",
+  "version": 1,
+  "collection": "Oceania co-ops",
+  "project": "Oceania-healthy-de-slop-co-ops",
+  "source": "Oceania-healthy-de-slop-co-ops",
+  "commit": "d2717429db6128c69c1992fd0cf1cba7dc801879",
+  "webroot": "",
+  "evidence": "docs/image-prompts.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on Oceania Healthy De-Slop Co-ops by Luke Nathan Hayes / Strange But True / Aura of Intelligence.  \nOriginal project: https://github.com/auraofintelligence/Oceania-healthy-de-slop-co-ops  \nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "wellbeing",
+    "cooperation",
+    "health"
+  ],
+  "style": "Follow the framing and palette of the Oceania co-ops collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "geode-local-twin",
+      "title": "Geode local twin",
+      "kind": "art",
+      "sourcePath": "assets/images/geode-local-twin.webp",
+      "sha256": "e38444946680d87c08a8d6441e1c99d8f4c7f5d4e25a88dec27516a13bf4a1af",
+      "tags": [
+        "geode",
+        "local",
+        "twin"
+      ],
+      "alt": "Concept artwork of a person reflecting at an owner-held computer after a chamber session, with a visual personal digital twin on screen."
+    },
+    {
+      "key": "geode-plasma-wound-research",
+      "title": "Geode plasma wound research",
+      "kind": "art",
+      "sourcePath": "assets/images/geode-plasma-wound-research.webp",
+      "sha256": "fe0df1864dddde585fb38b32089627d32e181df049adec07003bed551fdeec95",
+      "tags": [
+        "geode",
+        "plasma",
+        "wound",
+        "research"
+      ],
+      "alt": "Concept biomedical artwork of oxygen carried in blood plasma toward a healing patch of skin."
+    },
+    {
+      "key": "geode-prototype-mineral-session",
+      "title": "Geode prototype mineral session",
+      "kind": "art",
+      "sourcePath": "assets/images/geode-prototype-mineral-session.webp",
+      "sha256": "449437679e0698b09c856dcc6dfe91fa22144627cec82676b4d6e7c9e0f1e128",
+      "tags": [
+        "geode",
+        "prototype",
+        "mineral",
+        "session"
+      ],
+      "alt": "Concept design of a person inside a mineral-composite chamber using an integrated personal screen."
+    },
+    {
+      "key": "geode-prototype-modular-exit",
+      "title": "Geode prototype modular exit",
+      "kind": "art",
+      "sourcePath": "assets/images/geode-prototype-modular-exit.webp",
+      "sha256": "85378f99e5f6e0256bbf03b3414d63ebe56f79dd17b60cb417cb42140391210e",
+      "tags": [
+        "geode",
+        "prototype",
+        "modular",
+        "exit"
+      ],
+      "alt": "Concept design of an adult stepping out of a modular transparent chamber while a professional reviews the external monitoring screen."
+    },
+    {
+      "key": "geode-prototype-steel-entry",
+      "title": "Geode prototype steel entry",
+      "kind": "art",
+      "sourcePath": "assets/images/geode-prototype-steel-entry.webp",
+      "sha256": "3bf0bfee129b33d8f769d48e4f8053cde75aa9c260540007d11d8c37a627f6a2",
+      "tags": [
+        "geode",
+        "prototype",
+        "steel",
+        "entry"
+      ]
+    },
+    {
+      "key": "geode-telomere-research",
+      "title": "Geode telomere research",
+      "kind": "art",
+      "sourcePath": "assets/images/geode-telomere-research.webp",
+      "sha256": "47947a4d47de339aea3f8a65197ad3bbc9b2dca4068d994cc008fa5fc43c9a32",
+      "tags": [
+        "geode",
+        "telomere",
+        "research"
+      ],
+      "alt": "Concept laboratory artwork of chromosome ends and a blood sample used to explore telomere research."
+    },
+    {
+      "key": "hero-a-protopian-gambit",
+      "title": "A protopian gambit",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-a-protopian-gambit.webp",
+      "sha256": "88d3e833d778245b413d2f9f997a0d5d8a18fb19cc31ee6fa69728c3966f1476",
+      "tags": [
+        "hero",
+        "a",
+        "protopian",
+        "gambit"
+      ],
+      "alt": "Imagined music chamber with three tall portrait phone portals showing digital birth, golden self-repair and concentric chamber rings."
+    },
+    {
+      "key": "hero-about",
+      "title": "Oceania co-ops · About",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-about.webp",
+      "sha256": "8611b35daddd01db3a22db849e928367af44fbbf03b0265f4a5dbcfa12d8d8ef",
+      "tags": [
+        "hero",
+        "about"
+      ],
+      "alt": "Imagined ocean observatory where an unmarked opal book sits beneath a constellation of distinct public project worlds."
+    },
+    {
+      "key": "hero-aura-geode",
+      "title": "Aura geode",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-aura-geode.webp",
+      "sha256": "f797e783d615ce716126fe4f2e5b4fe745a7d7bd6534ae9d8d3403e0e1e8d1ee",
+      "tags": [
+        "hero",
+        "aura",
+        "geode"
+      ],
+      "alt": "Imagined architectural artwork of an unoccupied translucent Geode chamber being studied by a small research team beside the ocean at night."
+    },
+    {
+      "key": "hero-co-operative-paths-v2",
+      "title": "Co operative paths",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-co-operative-paths-v2.webp",
+      "sha256": "e01699c941fbf7a6ecf9d9d2c31d375e0b3574f7d1c1a59f21147d6f517e6131",
+      "tags": [
+        "hero",
+        "co",
+        "operative",
+        "paths",
+        "v2"
+      ],
+      "alt": "Concept artwork of people making plans together in a peaceful modern coastal wellbeing centre with a sauna and seated chamber."
+    },
+    {
+      "key": "hero-co-operative-paths",
+      "title": "Co operative paths",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-co-operative-paths.webp",
+      "sha256": "b9c74eebf5fe6231a1538019f4fc9a14b9cb497492b37b98fd2d210156f71ee2",
+      "tags": [
+        "hero",
+        "co",
+        "operative",
+        "paths"
+      ]
+    },
+    {
+      "key": "hero-evidence",
+      "title": "Evidence",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-evidence.webp",
+      "sha256": "b0424c8f8041f8c07b90f6bc57a78f370785ebf5a05a8e609528de62aef20da4",
+      "tags": [
+        "hero",
+        "evidence"
+      ],
+      "alt": "Concept artwork representing curiosity and careful research"
+    },
+    {
+      "key": "hero-home-v2",
+      "title": "Oceania co-ops overview",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-home-v2.webp",
+      "sha256": "5ed89b77f6e5d9c2f1ac6ca2018dcbe2daa0812f07059868e69968518413fb41",
+      "tags": [
+        "hero",
+        "home",
+        "v2"
+      ],
+      "alt": "Concept artwork of a radiant person overlooking equal jewel-like community spaces across an Oceania archipelago at dawn."
+    },
+    {
+      "key": "hero-home",
+      "title": "Oceania co-ops overview",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-home.webp",
+      "sha256": "58157a1fcb19eaac7e29e6f49f8361613eac64a1e10e80317fb2756cf11de69b",
+      "tags": [
+        "hero",
+        "home"
+      ]
+    },
+    {
+      "key": "hero-oceania",
+      "title": "Oceania",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-oceania.webp",
+      "sha256": "e00d2af29ad6aa835e259904bcca439401b5394ca029cc9fe0caf131ec227e9b",
+      "tags": [
+        "hero",
+        "oceania"
+      ],
+      "alt": "Imagined night landscape joining distinct island, coastal, city and inland places through soft currents of light without borders."
+    },
+    {
+      "key": "hero-public-value",
+      "title": "Public value",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-public-value.webp",
+      "sha256": "762ee404be19b082c9709bb3ce7adab56d3898fd5efbc0d318f2a26bc4d5bb26",
+      "tags": [
+        "hero",
+        "public",
+        "value"
+      ],
+      "alt": "Imagined civic landscape where several coloured resource currents meet in a transparent shared reservoir and flow toward distinct community spaces."
+    },
+    {
+      "key": "hero-shared-wellbeing",
+      "title": "Shared wellbeing",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-shared-wellbeing.webp",
+      "sha256": "eff4a37f8a9d910c574ab5acd32dc2e028b3d21a572794e76d913da9450575d9",
+      "tags": [
+        "hero",
+        "shared",
+        "wellbeing"
+      ],
+      "alt": "Concept artwork of an ocean-side community wellbeing sanctuary with a sauna, quiet garden and separate consultation room."
+    },
+    {
+      "key": "hero-site-map",
+      "title": "Site map",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-site-map.webp",
+      "sha256": "0d3e2cc0b9ef320198b4d65b19f7c6b091101093afd2600e9a69170bcc89e44a",
+      "tags": [
+        "hero",
+        "site",
+        "map"
+      ],
+      "alt": "Concept artwork of eleven equal jewel-like worlds joined by luminous paths above an ocean horizon."
+    },
+    {
+      "key": "hero-your-digital-self",
+      "title": "Your digital self",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-your-digital-self.webp",
+      "sha256": "0fe67fb07b8b9bbb946160a9094eaa236648490fcc23e424be7a14fe9e12a460",
+      "tags": [
+        "hero",
+        "your",
+        "digital",
+        "self"
+      ],
+      "alt": "Concept artwork of a person meeting an equal radiant digital reflection beside a small owner-held computing device in an opal observatory."
+    },
+    {
+      "key": "sovereign-modern-wellbeing",
+      "title": "Sovereign modern wellbeing",
+      "kind": "art",
+      "sourcePath": "assets/images/sovereign-modern-wellbeing.webp",
+      "sha256": "0d8e384585ee4c5b33395a2676a403369d8f83d4b514895ecb761b03ce37e254",
+      "tags": [
+        "sovereign",
+        "modern",
+        "wellbeing"
+      ],
+      "alt": "Concept artwork of a person using their own local computer in a contemporary wellbeing setting"
+    },
+    {
+      "key": "track-60-days",
+      "title": "Track 60 days",
+      "kind": "art",
+      "sourcePath": "assets/images/track-60-days.webp",
+      "sha256": "6eb8395f8763685d69ed05be6215bd53d66db87cd38298bc883b51a462dbf91c",
+      "tags": [
+        "track",
+        "60",
+        "days"
+      ],
+      "alt": "Concept artwork of a seated person inside a hyperbaric chamber"
+    },
+    {
+      "key": "track-kintsugi-protocol",
+      "title": "Track kintsugi protocol",
+      "kind": "art",
+      "sourcePath": "assets/images/track-kintsugi-protocol.webp",
+      "sha256": "1b9400c1f73f0f0e3f46d6a71307d6d61da8fb62281b007380c2b94968e151b1",
+      "tags": [
+        "track",
+        "kintsugi",
+        "protocol"
+      ],
+      "alt": "Concept artwork of a person reflecting on renewal and golden seams"
+    },
+    {
+      "key": "track-primordial-consent",
+      "title": "Track primordial consent",
+      "kind": "art",
+      "sourcePath": "assets/images/track-primordial-consent.webp",
+      "sha256": "2ff87d6f2575b3761e8ceb3ab2c3e0a69a7122ff83ffd2643446b52eaac6354e",
+      "tags": [
+        "track",
+        "primordial",
+        "consent"
+      ],
+      "alt": "Concept artwork of a new digital reflection forming"
+    },
+    {
+      "key": "wellbeing-clinical-concept",
+      "title": "Wellbeing clinical concept",
+      "kind": "art",
+      "sourcePath": "assets/images/wellbeing-clinical-concept.webp",
+      "sha256": "cd9530c5f722046494ac1e04661f812def08d1b64a3f63e366930acbf005a039",
+      "tags": [
+        "wellbeing",
+        "clinical",
+        "concept"
+      ],
+      "alt": "Concept artwork of a contemporary consultation beside a seated hyperbaric chamber"
+    },
+    {
+      "key": "wellbeing-sauna-concept",
+      "title": "Wellbeing sauna concept",
+      "kind": "art",
+      "sourcePath": "assets/images/wellbeing-sauna-concept.webp",
+      "sha256": "9bc5d35182f83525c2c6e853c8f37d3bb73a271050035c71592c649f84922050",
+      "tags": [
+        "wellbeing",
+        "sauna",
+        "concept"
+      ],
+      "alt": "Concept artwork of a modern coastal sauna and quiet recovery room"
+    }
+  ],
+  "edition": 2
+}

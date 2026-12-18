@@ -1,0 +1,234 @@
+{
+  "key": "network",
+  "version": 1,
+  "collection": "Minjerribah sites",
+  "project": "multi-site-Minjerribah-network",
+  "source": "multi-site-Minjerribah-network",
+  "commit": "1cea256622f721a8f9c0c1f8719ce3054fdd2e2d",
+  "webroot": "",
+  "evidence": "sources.html",
+  "licence": "LICENCE.md",
+  "credit": "Based on Minjerribah Site and Service Ideas by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\n> Original project: https://github.com/auraofintelligence/multi-site-Minjerribah-network  \n> Used under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "island",
+    "planning",
+    "infrastructure"
+  ],
+  "style": "Follow the framing and palette of the Minjerribah sites collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "ageing-longevity-hero",
+      "title": "Ageing longevity",
+      "kind": "art",
+      "sourcePath": "assets/heroes/ageing-longevity-hero.webp",
+      "sha256": "bbde7d09dbce45e95752556b76bc1d2854f0e3d2c8728242dc458bdd8caa6c39",
+      "tags": [
+        "ageing",
+        "longevity",
+        "hero"
+      ],
+      "alt": "Generated concept of Elders, gardens, movement and quiet longevity research spaces in a modern inland island setting"
+    },
+    {
+      "key": "ballow-hero",
+      "title": "Ballow",
+      "kind": "art",
+      "sourcePath": "assets/heroes/ballow-hero.webp",
+      "sha256": "272d3a8805c6e07e072729ea78b0f8ea67679b4fe70655b882d1a131f5668487",
+      "tags": [
+        "ballow",
+        "hero"
+      ],
+      "alt": "Generated concept of a modern indoor and outdoor community technology, media and training hub in Dunwich bushland"
+    },
+    {
+      "key": "claytons-hero",
+      "title": "Claytons",
+      "kind": "art",
+      "sourcePath": "assets/heroes/claytons-hero.webp",
+      "sha256": "e3e8609733e6d2c91167212743acd58dc1bae3fbb2663b9ef21d560022755cc3",
+      "tags": [
+        "claytons",
+        "hero"
+      ],
+      "alt": "Generated concept of a restrained longevity, research and public learning place within dense Amity bush"
+    },
+    {
+      "key": "connections-hero",
+      "title": "Minjerribah sites · Connections",
+      "kind": "art",
+      "sourcePath": "assets/heroes/connections-hero.webp",
+      "sha256": "c4eeb334e19e386f3e3569829480863af84e099ba505a727b9f724dd01e09576",
+      "tags": [
+        "connections",
+        "hero"
+      ],
+      "alt": "Generated concept workbench connecting island places, media, making, technology and public projects"
+    },
+    {
+      "key": "documents-hero",
+      "title": "Minjerribah sites · Documents",
+      "kind": "art",
+      "sourcePath": "assets/heroes/documents-hero.webp",
+      "sha256": "04a16fb9c572eaa63facfa4b50cd86bab5d8fb584c6bfcdc5ed53cddea6f195f",
+      "tags": [
+        "documents",
+        "hero"
+      ],
+      "alt": "Generated concept of working reports, notebooks and maps arranged on a table in an open inland island learning space"
+    },
+    {
+      "key": "home-hero",
+      "title": "Minjerribah sites overview",
+      "kind": "art",
+      "sourcePath": "assets/heroes/home-hero.webp",
+      "sha256": "2b15c259a8e50e9ccefcf3f91dc87f676b54808ba76390558f20fcbef47b46be",
+      "tags": [
+        "home",
+        "hero"
+      ],
+      "alt": "Generated concept view of an adaptable inland community within retained Minjerribah coastal scrub"
+    },
+    {
+      "key": "housing-hero",
+      "title": "Housing",
+      "kind": "art",
+      "sourcePath": "assets/heroes/housing-hero.webp",
+      "sha256": "fc0c43d6b873f49f7a106f7cbef3c5d6baf4dd4179c98091ce69b6f11f4d8d4e",
+      "tags": [
+        "housing",
+        "hero"
+      ],
+      "alt": "Generated concept of adaptable homes, accessible sandy paths and shared gardens within retained island bush"
+    },
+    {
+      "key": "mens-recovery-hero",
+      "title": "Mens recovery",
+      "kind": "art",
+      "sourcePath": "assets/heroes/mens-recovery-hero.webp",
+      "sha256": "ea90e52de21c298e7c9ecd684b439b2970e966d5c504de29d48380278f493f25",
+      "tags": [
+        "mens",
+        "recovery",
+        "hero"
+      ],
+      "alt": "Generated concept of a calm men"
+    },
+    {
+      "key": "not-found-hero",
+      "title": "Not found",
+      "kind": "art",
+      "sourcePath": "assets/heroes/not-found-hero.webp",
+      "sha256": "d63df59945f25a8ea44d7903aaca36e826c023ffd82fad269a22ecc7b57ea642",
+      "tags": [
+        "not",
+        "found",
+        "hero"
+      ]
+    },
+    {
+      "key": "organisation-builder-hero",
+      "title": "Organisation builder",
+      "kind": "art",
+      "sourcePath": "assets/heroes/organisation-builder-hero.webp",
+      "sha256": "3b81da613f8ee5cc5afecc9c1c93845eeae33e39da8cf1358315819a07e1144f",
+      "tags": [
+        "organisation",
+        "builder",
+        "hero"
+      ],
+      "alt": "Generated concept of separate community planning tables connected by sandy paths in inland Minjerribah bush"
+    },
+    {
+      "key": "places-hero",
+      "title": "Places",
+      "kind": "art",
+      "sourcePath": "assets/heroes/places-hero.webp",
+      "sha256": "5779e8ee101e12f341aec4aca6a5ca25aea5138d0430765ce6d0e050594ae90b",
+      "tags": [
+        "places",
+        "hero"
+      ]
+    },
+    {
+      "key": "sand-screen-hero",
+      "title": "Sand screen",
+      "kind": "art",
+      "sourcePath": "assets/heroes/sand-screen-hero.webp",
+      "sha256": "f80382ef41a3e3c45b8e9b360fc53ca1f3ad34c2845df55a77fc4078565cd9bb",
+      "tags": [
+        "sand",
+        "screen",
+        "hero"
+      ],
+      "alt": "Generated concept of all-ages sand sport and an outdoor screen on pale silica sand within retained coastal scrub"
+    },
+    {
+      "key": "seven-mile-hero",
+      "title": "Seven mile",
+      "kind": "art",
+      "sourcePath": "assets/heroes/seven-mile-hero.webp",
+      "sha256": "2d5318fd86d361fc59d801fdffab25ecffaa764c75a602f3cf6a7671fcba4d77",
+      "tags": [
+        "seven",
+        "mile",
+        "hero"
+      ],
+      "alt": "Generated concept view of modern modular spaces arranged around gardens and a central ceremony and yarning circle on pale sand within retained coastal scrub"
+    },
+    {
+      "key": "sitemap-hero",
+      "title": "Minjerribah sites · Sitemap",
+      "kind": "art",
+      "sourcePath": "assets/heroes/sitemap-hero.webp",
+      "sha256": "e9ede7b6e591fce33db6d7420cb7b673f70fa4ce33f61cf13b95461546743bba",
+      "tags": [
+        "sitemap",
+        "hero"
+      ],
+      "alt": "Generated concept of glass and metal place markers on pale silica sand within island bush"
+    },
+    {
+      "key": "sources-hero",
+      "title": "Minjerribah sites · Sources",
+      "kind": "art",
+      "sourcePath": "assets/heroes/sources-hero.webp",
+      "sha256": "91367e9aac01e33edb2eebadda483f0ab1939e9c32963611295958dde991ed05",
+      "tags": [
+        "sources",
+        "hero"
+      ],
+      "alt": "Generated documentary still life of maps, notebooks, measuring tools and organised source folders on a coastal table"
+    },
+    {
+      "key": "structure-hero",
+      "title": "Structure",
+      "kind": "art",
+      "sourcePath": "assets/heroes/structure-hero.webp",
+      "sha256": "7b7711c5acbcc2d74cd7c64b0505151127c8d91f8dcb8e4274104ed28461e716",
+      "tags": [
+        "structure",
+        "hero"
+      ],
+      "alt": "Generated concept model showing distinct community places with practical links across a shared natural base"
+    },
+    {
+      "key": "women-children-hero",
+      "title": "Women children",
+      "kind": "art",
+      "sourcePath": "assets/heroes/women-children-hero.webp",
+      "sha256": "659a88a970d3235dc9acde484bd665688925a2fe1c9a2958717af6bcce6605d9",
+      "tags": [
+        "women",
+        "children",
+        "hero"
+      ],
+      "alt": "Generated concept of a private and welcoming safe place with modern cottages, gardens and shared space in island bush"
+    }
+  ],
+  "edition": 2
+}

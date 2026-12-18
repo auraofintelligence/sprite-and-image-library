@@ -1,0 +1,465 @@
+{
+  "key": "map",
+  "version": 1,
+  "collection": "Ready SET map symbols",
+  "project": "ready-set-co-op-trust-hub",
+  "source": "ready-set-co-op-trust-hub",
+  "commit": "2af7ba6148958be855345af7c16a31969972dce7",
+  "webroot": "",
+  "evidence": "assets/map-icons/catalog.json",
+  "licence": "LICENCE.md",
+  "credit": "Based on ready-set-co-op-trust-hub by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/ready-set-co-op-trust-hub\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Navigation",
+    "Map"
+  ],
+  "tags": [
+    "location",
+    "navigation",
+    "maps",
+    "wayfinding"
+  ],
+  "style": "Preserve the original aspect ratio, outline weight and transparent margins. Match companion icons in this set.",
+  "items": [
+    {
+      "key": "business-services",
+      "title": "Business and services",
+      "kind": "sheet",
+      "sourcePath": "assets/map-icons/business-services.png",
+      "sha256": "15a3f65990eab92bdd5c75a6fca02d176818525e7ff11015fc148cecca5df9d5",
+      "tags": [
+        "business",
+        "services"
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "cells": [
+        {
+          "key": "business",
+          "title": "Business",
+          "tags": [
+            "business"
+          ]
+        },
+        {
+          "key": "cafe",
+          "title": "Café",
+          "tags": [
+            "café"
+          ]
+        },
+        {
+          "key": "restaurant",
+          "title": "Restaurant",
+          "tags": [
+            "restaurant"
+          ]
+        },
+        {
+          "key": "accommodation",
+          "title": "Accommodation",
+          "tags": [
+            "accommodation"
+          ]
+        },
+        {
+          "key": "groceries",
+          "title": "Groceries",
+          "tags": [
+            "groceries"
+          ]
+        },
+        {
+          "key": "shop-retail",
+          "title": "Shop / retail",
+          "tags": [
+            "shop",
+            "/",
+            "retail"
+          ]
+        },
+        {
+          "key": "trades-repairs",
+          "title": "Trades / repairs",
+          "tags": [
+            "trades",
+            "/",
+            "repairs"
+          ]
+        },
+        {
+          "key": "office-professional-service",
+          "title": "Office / professional service",
+          "tags": [
+            "office",
+            "/",
+            "professional",
+            "service"
+          ]
+        },
+        {
+          "key": "market",
+          "title": "Market",
+          "tags": [
+            "market"
+          ]
+        },
+        {
+          "key": "tour-visitor-experience",
+          "title": "Tour / visitor experience",
+          "tags": [
+            "tour",
+            "/",
+            "visitor",
+            "experience"
+          ]
+        },
+        {
+          "key": "cinema-screening",
+          "title": "Cinema / screening",
+          "tags": [
+            "cinema",
+            "/",
+            "screening"
+          ]
+        },
+        {
+          "key": "health-service",
+          "title": "Health service",
+          "tags": [
+            "health",
+            "service"
+          ]
+        },
+        {
+          "key": "pharmacy",
+          "title": "Pharmacy",
+          "tags": [
+            "pharmacy"
+          ]
+        },
+        {
+          "key": "childcare",
+          "title": "Childcare",
+          "tags": [
+            "childcare"
+          ]
+        },
+        {
+          "key": "workshop-maker-space",
+          "title": "Workshop / maker space",
+          "tags": [
+            "workshop",
+            "/",
+            "maker",
+            "space"
+          ]
+        },
+        {
+          "key": "community-garden",
+          "title": "Community garden",
+          "tags": [
+            "community",
+            "garden"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "community-sports",
+      "title": "Community and sport",
+      "kind": "sheet",
+      "sourcePath": "assets/map-icons/community-sports.png",
+      "sha256": "d0dd996126fb0590e45c5b27cba22eeabc4e7ba3add4d256997d6c23babf20cb",
+      "tags": [
+        "community",
+        "sports"
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "cells": [
+        {
+          "key": "community-club",
+          "title": "Community club",
+          "tags": [
+            "community",
+            "club"
+          ]
+        },
+        {
+          "key": "sports-club",
+          "title": "Sports club",
+          "tags": [
+            "sports",
+            "club"
+          ]
+        },
+        {
+          "key": "rugby-football-club",
+          "title": "Rugby / football club",
+          "tags": [
+            "rugby",
+            "/",
+            "football",
+            "club"
+          ]
+        },
+        {
+          "key": "soccer",
+          "title": "Soccer",
+          "tags": [
+            "soccer"
+          ]
+        },
+        {
+          "key": "cricket",
+          "title": "Cricket",
+          "tags": [
+            "cricket"
+          ]
+        },
+        {
+          "key": "tennis",
+          "title": "Tennis",
+          "tags": [
+            "tennis"
+          ]
+        },
+        {
+          "key": "lawn-bowls",
+          "title": "Lawn bowls",
+          "tags": [
+            "lawn",
+            "bowls"
+          ]
+        },
+        {
+          "key": "golf",
+          "title": "Golf",
+          "tags": [
+            "golf"
+          ]
+        },
+        {
+          "key": "surf-lifesaving",
+          "title": "Surf lifesaving",
+          "tags": [
+            "surf",
+            "lifesaving"
+          ]
+        },
+        {
+          "key": "swimming",
+          "title": "Swimming",
+          "tags": [
+            "swimming"
+          ]
+        },
+        {
+          "key": "sailing",
+          "title": "Sailing",
+          "tags": [
+            "sailing"
+          ]
+        },
+        {
+          "key": "arts-theatre",
+          "title": "Arts / theatre",
+          "tags": [
+            "arts",
+            "/",
+            "theatre"
+          ]
+        },
+        {
+          "key": "music",
+          "title": "Music",
+          "tags": [
+            "music"
+          ]
+        },
+        {
+          "key": "festival-gathering",
+          "title": "Festival / gathering",
+          "tags": [
+            "festival",
+            "/",
+            "gathering"
+          ]
+        },
+        {
+          "key": "indigenous-culture-community-place",
+          "title": "Indigenous culture / community place",
+          "tags": [
+            "indigenous",
+            "culture",
+            "/",
+            "community",
+            "place"
+          ]
+        },
+        {
+          "key": "education-learning",
+          "title": "Education / learning",
+          "tags": [
+            "education",
+            "/",
+            "learning"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "facilities-public",
+      "title": "Public facilities",
+      "kind": "sheet",
+      "sourcePath": "assets/map-icons/facilities-public.png",
+      "sha256": "57e0468aeb47fc7923fadc1416a0da2b5e0ad69db2139e139290384c888de2bc",
+      "tags": [
+        "facilities",
+        "public"
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "cells": [
+        {
+          "key": "bus-stop-shelter",
+          "title": "Bus stop / shelter",
+          "tags": [
+            "bus",
+            "stop",
+            "/",
+            "shelter"
+          ]
+        },
+        {
+          "key": "ferry-terminal",
+          "title": "Ferry terminal",
+          "tags": [
+            "ferry",
+            "terminal"
+          ]
+        },
+        {
+          "key": "picnic-place",
+          "title": "Picnic place",
+          "tags": [
+            "picnic",
+            "place"
+          ]
+        },
+        {
+          "key": "seat-bench",
+          "title": "Seat / bench",
+          "tags": [
+            "seat",
+            "/",
+            "bench"
+          ]
+        },
+        {
+          "key": "toilet",
+          "title": "Toilet",
+          "tags": [
+            "toilet"
+          ]
+        },
+        {
+          "key": "drinking-water",
+          "title": "Drinking water",
+          "tags": [
+            "drinking",
+            "water"
+          ]
+        },
+        {
+          "key": "beach-beach-access",
+          "title": "Beach / beach access",
+          "tags": [
+            "beach",
+            "/",
+            "beach",
+            "access"
+          ]
+        },
+        {
+          "key": "parking",
+          "title": "Parking",
+          "tags": [
+            "parking"
+          ]
+        },
+        {
+          "key": "accessible-facility",
+          "title": "Accessible facility",
+          "tags": [
+            "accessible",
+            "facility"
+          ]
+        },
+        {
+          "key": "public-service",
+          "title": "Public service",
+          "tags": [
+            "public",
+            "service"
+          ]
+        },
+        {
+          "key": "police",
+          "title": "Police",
+          "tags": [
+            "police"
+          ]
+        },
+        {
+          "key": "fire-service",
+          "title": "Fire service",
+          "tags": [
+            "fire",
+            "service"
+          ]
+        },
+        {
+          "key": "ambulance",
+          "title": "Ambulance",
+          "tags": [
+            "ambulance"
+          ]
+        },
+        {
+          "key": "waste-recycling",
+          "title": "Waste / recycling",
+          "tags": [
+            "waste",
+            "/",
+            "recycling"
+          ]
+        },
+        {
+          "key": "information",
+          "title": "Information",
+          "tags": [
+            "information"
+          ]
+        },
+        {
+          "key": "another-useful-place",
+          "title": "Another useful place",
+          "tags": [
+            "another",
+            "useful",
+            "place"
+          ]
+        }
+      ]
+    }
+  ],
+  "edition": 2
+}

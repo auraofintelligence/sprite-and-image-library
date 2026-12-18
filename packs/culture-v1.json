@@ -1,0 +1,103 @@
+{
+  "key": "culture",
+  "version": 1,
+  "collection": "Cultural intelligence node",
+  "project": "ready-set-co-op-cultural-intelligence-node",
+  "source": "ready-set-co-op-cultural-intelligence-node",
+  "commit": "8ea8dcdce82773ccc9bb236a9057cc7b13dbf5e6",
+  "webroot": "",
+  "evidence": "IMAGE-PROMPTS.md",
+  "licence": "LICENSE",
+  "credit": "Based on Ready S.E.T. Co-op Cultural Intelligence Node by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/ready-set-co-op-cultural-intelligence-node\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "community",
+    "Dunwich",
+    "cooperative"
+  ],
+  "style": "Follow the framing and palette of the Cultural intelligence node collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "cooperative",
+      "title": "Cooperative",
+      "kind": "art",
+      "sourcePath": "assets/heroes/cooperative.webp",
+      "sha256": "4e925ce13c2add2c4a1adc2db49d58c6567907c06f52cc69e9df213449902047",
+      "tags": [
+        "cooperative"
+      ],
+      "alt": "Concept image of an intergenerational group sharing media and technical equipment in a warm cooperative workspace"
+    },
+    {
+      "key": "culture",
+      "title": "Culture",
+      "kind": "art",
+      "sourcePath": "assets/heroes/culture.webp",
+      "sha256": "b57a3f20e2bd39036de220771b9e24522201bc808d5c73f1e271aef9beb0b613",
+      "tags": [
+        "culture"
+      ],
+      "alt": "Concept image of a creative group working together in a contemporary media studio with a separate archive room"
+    },
+    {
+      "key": "digital-twin",
+      "title": "Digital twin",
+      "kind": "art",
+      "sourcePath": "assets/heroes/digital-twin.webp",
+      "sha256": "70318172a352cd22ab3ba4a4f9b6c098a19eff291fb44eb27ec28404383bc55f",
+      "tags": [
+        "digital",
+        "twin"
+      ],
+      "alt": "Concept image of a moonlit island model formed from colourful transparent data layers above a circular table"
+    },
+    {
+      "key": "dunwich",
+      "title": "Dunwich",
+      "kind": "art",
+      "sourcePath": "assets/heroes/dunwich.webp",
+      "sha256": "e3af99747565772468312ca5132c51693a128878bf45ab2fbdc2274f0a1f45ad",
+      "tags": [
+        "dunwich"
+      ],
+      "alt": "Concept image of a colourful contemporary community workshop near a coastal ferry landing after rain"
+    },
+    {
+      "key": "not-found",
+      "title": "Not found",
+      "kind": "art",
+      "sourcePath": "assets/heroes/not-found.webp",
+      "sha256": "36b6d019a93a36dfd4d7981a6895ee2f0f5bb78ff43700dab451b7c14c6fe57f",
+      "tags": [
+        "not",
+        "found"
+      ]
+    },
+    {
+      "key": "sitemap",
+      "title": "Cultural intelligence node · Sitemap",
+      "kind": "art",
+      "sourcePath": "assets/heroes/sitemap.webp",
+      "sha256": "25d670b7134daa0495bf87f03339050c614e4ce422bad14ad43848e62571c3fa",
+      "tags": [
+        "sitemap"
+      ],
+      "alt": "Concept image of luminous portals distributed across a colourful night-time island archipelago"
+    },
+    {
+      "key": "uses",
+      "title": "Cultural intelligence node · Uses",
+      "kind": "art",
+      "sourcePath": "assets/heroes/uses.webp",
+      "sha256": "c022da23fcae604573b6d8e0f038e425dd0ab6e54f5162683edef41131477c4f",
+      "tags": [
+        "uses"
+      ],
+      "alt": "Concept image of a lively coastal workbench combining media production, environmental observation, learning and local computing"
+    }
+  ],
+  "edition": 2
+}

@@ -1,0 +1,81 @@
+{
+  "key": "teachers",
+  "version": 1,
+  "collection": "Teacher training",
+  "project": "aura-teacher-training",
+  "source": "aura-teacher-training",
+  "commit": "177c8a367121a0cb95069f5ae04a3ffe304ff076",
+  "webroot": "",
+  "evidence": "RIGHTS.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on aura-teacher-training by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/aura-teacher-training\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "education",
+    "learning",
+    "teachers"
+  ],
+  "style": "Follow the framing and palette of the Teacher training collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "frontier-stewardship-protopia-v3",
+      "title": "Frontier stewardship",
+      "kind": "art",
+      "sourcePath": "assets/images/frontier-stewardship-protopia-v3.webp",
+      "sha256": "f17a040c14d284e8d8ae8ff41647c1ac2257b075e518651b2472de2fd6976790",
+      "tags": [
+        "frontier",
+        "stewardship",
+        "protopia",
+        "v3"
+      ],
+      "alt": "Two fictional adult collaborators test a water-and-food dependency loop in an imagined lunar learning habitat, with Earth visible outside."
+    },
+    {
+      "key": "personal-meaning-geometry-v4",
+      "title": "Personal meaning",
+      "kind": "art",
+      "sourcePath": "assets/images/personal-meaning-geometry-v4.webp",
+      "sha256": "9152f5770685708742cafd03dc8b40e34e5621074271abef0b8fb4ba61f4a9c9",
+      "tags": [
+        "personal",
+        "meaning",
+        "geometry",
+        "v4"
+      ],
+      "alt": "Two fictional adults explore chosen music and memories through a selected facet in a red horn-torus Aura workspace."
+    },
+    {
+      "key": "shared-intelligence-protopia-v3",
+      "title": "Shared intelligence",
+      "kind": "art",
+      "sourcePath": "assets/images/shared-intelligence-protopia-v3.webp",
+      "sha256": "12fa6cb55ad9ff9b2ea51015a71f4dcc37e68fcddfbb01292d934414ba22aa04",
+      "tags": [
+        "shared",
+        "intelligence",
+        "protopia",
+        "v3"
+      ],
+      "alt": "Four fictional adults, including a wheelchair user, compare civic design alternatives around a source-linked community model with supporting tools and robotics."
+    },
+    {
+      "key": "teacher-studio-geometry-v4",
+      "title": "Teacher studio",
+      "kind": "art",
+      "sourcePath": "assets/images/teacher-studio-geometry-v4.webp",
+      "sha256": "4034ed06ab42fcffc5ccdb7830285f483dd886836b85862788f0d026004c558b",
+      "tags": [
+        "teacher",
+        "studio",
+        "geometry",
+        "v4"
+      ],
+      "alt": "Three fictional adults inspect a faceted red horn-torus Aura workspace with a selected facet and chosen records."
+    }
+  ],
+  "edition": 2
+}

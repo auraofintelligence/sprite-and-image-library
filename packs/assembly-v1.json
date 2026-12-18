@@ -1,0 +1,321 @@
+{
+  "key": "assembly",
+  "version": 1,
+  "collection": "UNGA 81",
+  "project": "UNGA81-Luke-Hayes",
+  "source": "UNGA81-Luke-Hayes",
+  "commit": "12afc71ba7375a2096ab4c307934198568e58bed",
+  "webroot": "",
+  "evidence": "README.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on A fair go in the age of intelligence by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/UNGA81-Luke-Hayes\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "global",
+    "cooperation",
+    "intelligence"
+  ],
+  "style": "Follow the framing and palette of the UNGA 81 collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "about-1536",
+      "title": "UNGA 81 · About",
+      "kind": "art",
+      "sourcePath": "assets/images/about-1536.webp",
+      "sha256": "e52ac4ee80c31e28e7e65032e5d7f0c5950ff3798b4c7812e867115e963946db",
+      "tags": [
+        "about",
+        "1536"
+      ],
+      "alt": "A coastal studio looks across a modern Australian city, with a desk holding documents and a wearable prototype."
+    },
+    {
+      "key": "capability-1536",
+      "title": "Capability",
+      "kind": "art",
+      "sourcePath": "assets/images/capability-1536.webp",
+      "sha256": "5b735d0376dc28ace0653582799345a6aa9b23bca1badd5a6030fc5344274012",
+      "tags": [
+        "capability",
+        "1536"
+      ],
+      "alt": "People and industrial robots develop modular infrastructure inside a shared fabrication facility."
+    },
+    {
+      "key": "futures-1536",
+      "title": "Futures",
+      "kind": "art",
+      "sourcePath": "assets/images/futures-1536.webp",
+      "sha256": "9a71ac17c0f55e6becf701f6f015da22fb4ee837a3c68e07561a5f8d5fde0732",
+      "tags": [
+        "futures",
+        "1536"
+      ],
+      "alt": "An imagined GAJRA gathering combines musicians, kinetic robotics and links to distinct local celebrations beneath an auroral Earth display."
+    },
+    {
+      "key": "index-1536",
+      "title": "UNGA 81 overview",
+      "kind": "art",
+      "sourcePath": "assets/images/index-1536.webp",
+      "sha256": "dcb5f0b233051265376adf04adb6240a7be89059f9235795cd4209fc205fd96d",
+      "tags": [
+        "index",
+        "1536"
+      ],
+      "alt": "A speculative coastal generation city combines active public spaces with subterranean transport, robotic industry and material recovery."
+    },
+    {
+      "key": "intelligence-1536",
+      "title": "Intelligence",
+      "kind": "art",
+      "sourcePath": "assets/images/intelligence-1536.webp",
+      "sha256": "211bebcc676234e3721eb56ad153de2d638cce7f28ca7fa4658158aa129874ae",
+      "tags": [
+        "intelligence",
+        "1536"
+      ],
+      "alt": "A person uses smart glasses and a personal computer to connect creative work, memories and an ocean-habitat design."
+    },
+    {
+      "key": "invitation-1536",
+      "title": "Invitation",
+      "kind": "art",
+      "sourcePath": "assets/images/invitation-1536.webp",
+      "sha256": "557e9cc4f2752829a1b58662400ff602ca14698201c0376949005ac740b346d8",
+      "tags": [
+        "invitation",
+        "1536"
+      ],
+      "alt": "People discuss competing future-city plans in a contemporary public forum, overlooking a busy urban district."
+    },
+    {
+      "key": "library-1536",
+      "title": "UNGA 81 · Library",
+      "kind": "art",
+      "sourcePath": "assets/images/library-1536.webp",
+      "sha256": "0b9f0eca869a03e2855b2831f4307b04704c7230ddffdd524b6e3226354891a5",
+      "tags": [
+        "library",
+        "1536"
+      ],
+      "alt": "Researchers compare documents, simulations and engineering evidence in a modern public research library."
+    },
+    {
+      "key": "livelihoods-1536",
+      "title": "Livelihoods",
+      "kind": "art",
+      "sourcePath": "assets/images/livelihoods-1536.webp",
+      "sha256": "e3092d781987ca35715b0059a71fe0767641e09efbd5d66339c1dca48b32c96e",
+      "tags": [
+        "livelihoods",
+        "1536"
+      ],
+      "alt": "A contemporary urban district combines robotic production with creative work, sport and shared public space."
+    },
+    {
+      "key": "reading-aura-repair-guidance-1536",
+      "title": "Reading aura repair guidance",
+      "kind": "art",
+      "sourcePath": "assets/images/reading-aura-repair-guidance-1536.webp",
+      "sha256": "e8cfdaeb42a014772cf5c813fc8e64d69d36eac5e82df18408d114066a60d506",
+      "tags": [
+        "reading",
+        "aura",
+        "repair",
+        "guidance",
+        "1536"
+      ],
+      "alt": "An engineer wearing smart glasses supervises robots assembling a modular building component."
+    },
+    {
+      "key": "reading-aura-shared-learning-1536",
+      "title": "Reading aura shared learning",
+      "kind": "art",
+      "sourcePath": "assets/images/reading-aura-shared-learning-1536.webp",
+      "sha256": "a29b2d1ab402a398199cba4ebc2b6f18938d46346f65f843e138e24de19b0c24",
+      "tags": [
+        "reading",
+        "aura",
+        "shared",
+        "learning",
+        "1536"
+      ],
+      "alt": "In a speculative lunar habitat, people use wearable intelligence to learn about closed-loop living while robots construct modules outside."
+    },
+    {
+      "key": "reading-aura-timely-travel-1536",
+      "title": "Reading aura timely travel",
+      "kind": "art",
+      "sourcePath": "assets/images/reading-aura-timely-travel-1536.webp",
+      "sha256": "a6e505271b56b61975095500aad1336cd0cedb1bc0d2f2c0968f9c875ac6643e",
+      "tags": [
+        "reading",
+        "aura",
+        "timely",
+        "travel",
+        "1536"
+      ],
+      "alt": "A person uses smart glasses, selected memories and personal goals to develop future ocean and orbital worlds in an immersive studio."
+    },
+    {
+      "key": "reading-civic-compute-1536",
+      "title": "Reading civic compute",
+      "kind": "art",
+      "sourcePath": "assets/images/reading-civic-compute-1536.webp",
+      "sha256": "8465cfcb85e0117d93bac25cbccf72260a60b84318f0e41ddcb64c12beffa3a5",
+      "tags": [
+        "reading",
+        "civic",
+        "compute",
+        "1536"
+      ],
+      "alt": "A local civic computing team compares transport and energy models beside community-owned computing equipment."
+    },
+    {
+      "key": "reading-civic-voices-1536",
+      "title": "Reading civic voices",
+      "kind": "art",
+      "sourcePath": "assets/images/reading-civic-voices-1536.webp",
+      "sha256": "3d9b3b432898a81fb15175ca9db91665584ea45bcb3bde91229c7a5684c27d97",
+      "tags": [
+        "reading",
+        "civic",
+        "voices",
+        "1536"
+      ],
+      "alt": "A public workshop compares urban flood, transport and housing scenarios using a shared digital city model."
+    },
+    {
+      "key": "reading-community-care-1536",
+      "title": "Reading community care",
+      "kind": "art",
+      "sourcePath": "assets/images/reading-community-care-1536.webp",
+      "sha256": "0f95a621d43df126be6e89b4477c24c7d40d4b39ae50253e8ae955d2498092e7",
+      "tags": [
+        "reading",
+        "community",
+        "care",
+        "1536"
+      ],
+      "alt": "Participants and researchers co-design an experimental Aura Geode enclosure, with personal computing and interface prototypes outside it."
+    },
+    {
+      "key": "reading-dialogue-1536",
+      "title": "Reading dialogue",
+      "kind": "art",
+      "sourcePath": "assets/images/reading-dialogue-1536.webp",
+      "sha256": "08812855da6bd2211d5141080573a873a06c9445a0f891c4477fa795ca580422",
+      "tags": [
+        "reading",
+        "dialogue",
+        "1536"
+      ],
+      "alt": "Residents and engineers compare a robotic transit proposal at a contemporary neighbourhood forum."
+    },
+    {
+      "key": "reading-heat-twice-1536",
+      "title": "Reading heat twice",
+      "kind": "art",
+      "sourcePath": "assets/images/reading-heat-twice-1536.webp",
+      "sha256": "9b6960ead882ad2e643005b1d836eb542f05852c256730dc30a5f99fa069f9a0",
+      "tags": [
+        "reading",
+        "heat",
+        "twice",
+        "1536"
+      ],
+      "alt": "A technical concept cutaway links a modern data centre, heat exchanger and public aquatic centre."
+    },
+    {
+      "key": "reading-learning-garland-1536",
+      "title": "Reading learning garland",
+      "kind": "art",
+      "sourcePath": "assets/images/reading-learning-garland-1536.webp",
+      "sha256": "4837e307eb589b9d158be0d085321a59ff41351087dd12047076760bdff76bd0",
+      "tags": [
+        "reading",
+        "learning",
+        "garland",
+        "1536"
+      ],
+      "alt": "An auroral Earth connects distinct island, city, cultural, research and community-computing scenes."
+    },
+    {
+      "key": "reading-past-present-future-1536",
+      "title": "Reading past present future",
+      "kind": "art",
+      "sourcePath": "assets/images/reading-past-present-future-1536.webp",
+      "sha256": "924ad0bcec36856112ef7436576a52b2627a14c6cf2068b98fd8d8d2947ad418",
+      "tags": [
+        "reading",
+        "past",
+        "present",
+        "future",
+        "1536"
+      ],
+      "alt": "An immersive public exhibition connects historical infrastructure, contemporary robotics and future-city scenarios."
+    },
+    {
+      "key": "reading-possibility-1536",
+      "title": "Reading possibility",
+      "kind": "art",
+      "sourcePath": "assets/images/reading-possibility-1536.webp",
+      "sha256": "045810118818bfeff5daba1776417b836ad4ec4fe800bbc225e8cc7144a26081",
+      "tags": [
+        "reading",
+        "possibility",
+        "1536"
+      ],
+      "alt": "Young adults and mentors develop robots and digital art in a modern public learning studio."
+    },
+    {
+      "key": "reading-reasons-to-continue-1536",
+      "title": "Reading reasons to continue",
+      "kind": "art",
+      "sourcePath": "assets/images/reading-reasons-to-continue-1536.webp",
+      "sha256": "f6eb5851f9673cf9d0cd5fd621993e74d00ce94ab27e9afce5985f375e4dbe14",
+      "tags": [
+        "reading",
+        "reasons",
+        "to",
+        "continue",
+        "1536"
+      ],
+      "alt": "A speculative subterranean generation city makes room for ecology, transport, robotic maintenance, music, sport and everyday life."
+    },
+    {
+      "key": "reading-shared-ownership-1536",
+      "title": "Reading shared ownership",
+      "kind": "art",
+      "sourcePath": "assets/images/reading-shared-ownership-1536.webp",
+      "sha256": "8e022e08e0f23a8925481916bbc136f5306c75f0b16fbe33b6e7a523b3965e5e",
+      "tags": [
+        "reading",
+        "shared",
+        "ownership",
+        "1536"
+      ],
+      "alt": "Worker-owners plan production beside an enclosed industrial robot cell."
+    },
+    {
+      "key": "reading-time-to-live-1536",
+      "title": "Reading time to live",
+      "kind": "art",
+      "sourcePath": "assets/images/reading-time-to-live-1536.webp",
+      "sha256": "04781d1e24c7fb9b174bdb94b5cbb322990c0b7165ac70e73bd871503ca8ab89",
+      "tags": [
+        "reading",
+        "time",
+        "to",
+        "live",
+        "1536"
+      ],
+      "alt": "Adults of different ages learn music and immersive media in a contemporary community arts centre."
+    }
+  ],
+  "edition": 2
+}

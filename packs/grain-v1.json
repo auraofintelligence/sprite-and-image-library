@@ -1,0 +1,110 @@
+{
+  "key": "grain",
+  "version": 1,
+  "collection": "Grain by Grain",
+  "project": "grain-by-grain-documentary",
+  "source": "grain-by-grain-documentary",
+  "commit": "192fff98cbb0624a477fa0b5b5d111b5502d8cfd",
+  "webroot": "",
+  "evidence": "README.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on The Long Game: Grain by Grain by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/grain-by-grain-documentary\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "documentary",
+    "film",
+    "sand"
+  ],
+  "style": "Follow the framing and palette of the Grain by Grain collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "hero-boundaries",
+      "title": "Grain by Grain · Boundaries",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-boundaries.webp",
+      "sha256": "6466f952f962286a0822f7e2e99da3b4fb018e20bde5fe4de8fadac11e42b8db",
+      "tags": [
+        "hero",
+        "boundaries"
+      ],
+      "alt": "A protected notebook, archive box and camera rest beside a coastal threshold where the real shoreline meets reflected stars."
+    },
+    {
+      "key": "hero-field-map",
+      "title": "Field map",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-field-map.webp",
+      "sha256": "bfe50558ebe6e7e451003fec6eb6585e128d92ba1b3d5fcd2c698b40a6d1597f",
+      "tags": [
+        "hero",
+        "field",
+        "map"
+      ],
+      "alt": "A night-time documentary research table with notebooks, recording gear, sand samples, maps and glowing source trails beside a bay."
+    },
+    {
+      "key": "hero-home",
+      "title": "Grain by Grain overview",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-home.webp",
+      "sha256": "4bcf89fc8a247da0144d704899b410effff55b36f4993ee5e0d1fcafb05af9dc",
+      "tags": [
+        "hero",
+        "home"
+      ],
+      "alt": "A lone figure on a curving sand island shore where warm dawn meets a star-filled night."
+    },
+    {
+      "key": "hero-mission",
+      "title": "Mission",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-mission.webp",
+      "sha256": "4c48dd3038c16531f2d2ba0e2f159d13edb7752eb81feee34454ed7799770f32",
+      "tags": [
+        "hero",
+        "mission"
+      ],
+      "alt": "A cinematic cutaway of a living sand island with small surface portals above warm subterranean transport, gardens, workshops, homes, classrooms, music and sport."
+    },
+    {
+      "key": "hero-playbook",
+      "title": "Playbook",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-playbook.webp",
+      "sha256": "441f7defc0f2740b89c34eeabcce62ee75a97f5e57a2c996af56dd372c7d6d4f",
+      "tags": [
+        "hero",
+        "playbook"
+      ],
+      "alt": "Hands place wooden and stone tokens across a tactile map flowing from town and island into stars."
+    },
+    {
+      "key": "hero-production",
+      "title": "Production",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-production.webp",
+      "sha256": "92ec835276745ba0c1806cbf6fdbb7511f150f82665646a16a7b0bf36d06847e",
+      "tags": [
+        "hero",
+        "production"
+      ],
+      "alt": "A small documentary crew films a shared table and projection on a sand island shore at blue hour."
+    },
+    {
+      "key": "hero-runtime",
+      "title": "Runtime",
+      "kind": "art",
+      "sourcePath": "assets/img/hero-runtime.webp",
+      "sha256": "5fcf58973cfde8c65f0a1153573173dcdb977f9a5d63104417fc8b0cf6e405a0",
+      "tags": [
+        "hero",
+        "runtime"
+      ],
+      "alt": "Hands hold sand beside an island community under storm light as Earth and deep space rise above."
+    }
+  ],
+  "edition": 2
+}

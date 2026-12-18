@@ -1,0 +1,67 @@
+{
+  "key": "learning-futures",
+  "version": 1,
+  "collection": "Learning futures",
+  "project": "aura-child-services",
+  "source": "aura-child-services",
+  "commit": "a2f5ab9488bc5beb855ef5472222f2b322d57829",
+  "webroot": "",
+  "evidence": "RIGHTS.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on aura-child-services by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\r\nOriginal project: https://github.com/auraofintelligence/aura-child-services\r\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "youth",
+    "mentorship",
+    "creative"
+  ],
+  "style": "Follow the framing and palette of the Learning futures collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "community-mentorship-protopia-v3",
+      "title": "Community mentorship",
+      "kind": "art",
+      "sourcePath": "assets/images/community-mentorship-protopia-v3.webp",
+      "sha256": "68bc7548b34b3dc1dc42c0219575096086087b492d942bcdf1605bf49c8a07d2",
+      "tags": [
+        "community",
+        "mentorship",
+        "protopia",
+        "v3"
+      ],
+      "alt": "Fictional teenagers lead a robotics and digital community-model project with mentors, using purple, blue and gold technology details."
+    },
+    {
+      "key": "creative-project-geometry-v4",
+      "title": "Creative project",
+      "kind": "art",
+      "sourcePath": "assets/images/creative-project-geometry-v4.webp",
+      "sha256": "5dd0bcd3c31b1d2ed969e26c34e9820e3e3acb091f4aa024b3b4b4269f23074f",
+      "tags": [
+        "creative",
+        "project",
+        "geometry",
+        "v4"
+      ],
+      "alt": "A fictional young person in purple directs a future-world game and explores AI choices with a trusted adult beside a selected red faceted Aura workspace."
+    },
+    {
+      "key": "future-work-geometry-v4",
+      "title": "Future work",
+      "kind": "art",
+      "sourcePath": "assets/images/future-work-geometry-v4.webp",
+      "sha256": "94b9791e124c7c9a988844934d0030c76b4707082d76c45b1ad65eb994433d06",
+      "tags": [
+        "future",
+        "work",
+        "geometry",
+        "v4"
+      ],
+      "alt": "A fictional young adult and experienced mentor compare a robotic-gripper prototype with design records in a characterful advanced workshop."
+    }
+  ],
+  "edition": 2
+}

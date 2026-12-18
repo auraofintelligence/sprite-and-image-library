@@ -18,6 +18,7 @@ def build():
     for project,links in pages.items():
         require(all(url.startswith(projects[project]['site']) for url in links),project)
     records={}
+    exported=[]
     hashes={}
     for file in sorted((ROOT/'packs').glob('*.json')):
         p=load(file)
@@ -40,11 +41,11 @@ def build():
             thumb.thumbnail((600,390) if kind!='sprite' else (260,260))
             thumb.save(ROOT/preview,quality=83,method=4)
             records[uid]=dict(id=uid,title=item['title'],alt=item.get('alt',item['title']),kind=kind,
-                collection=p['collection'],project=p['project'],tags=p['tags']+item['tags'],uses=item.get('uses',p['uses']),
+                collection=p['collection'],edition=p.get('edition',1),project=p['project'],tags=p['tags']+item['tags'],uses=item.get('uses',p['uses']),
                 style=p['style'],file=path,preview=preview,width=image.width,height=image.height,
                 transparent='A' in image.getbands() and image.getextrema()[-1][0]<255,sha256=sha,
-                source=repo+original['sourcePath'],evidence=repo+p['evidence'],credit=p['credit'],licence=repo+'LICENCE.md',
-                pages=[],**extra)
+                source=repo+original['sourcePath'],evidence=repo+p['evidence'],credit=p['credit'],licence=repo+p.get('licence','LICENCE.md'),
+                pages=[],animated=getattr(image,'is_animated',False),bytes=(ROOT/path).stat().st_size,**extra)
         for original in p['items']:
             ext=Path(original['sourcePath']).suffix
             require(ext in ('.png','.webp','.jpg','.jpeg'),ext)
@@ -57,21 +58,27 @@ def build():
                 cols,rows=original['grid']
                 cells=original['cells']
                 require(cols>0 and rows>0 and len(cells)==cols*rows and im.width>=cols and im.height>=rows,path)
-                add(original,im,path,'sheet',grid=[cols,rows],cells=[ident(c['key']) for c in cells])
+                add(original,im,path,'sheet',fps=original.get('fps'),grid=[cols,rows],cells=[ident(c['key']) for c in cells])
                 w,h=im.width//cols,im.height//rows
                 for i,cell in enumerate(cells):
                     x,y=round(i%cols*im.width/cols),round((i//cols)*im.height/rows)
                     w,h=round((i%cols+1)*im.width/cols)-x,round((i//cols+1)*im.height/rows)-y
                     x,y,w,h=cell.get('rect',[x,y,w,h])
                     require(0<=x<x+w<=im.width and 0<=y<y+h<=im.height,path)
+                    if original.get('exports'):
+                        exported.append((ident(cell['key']),ident(original['key']),[x,y,w,h],i+1))
+                        continue
                     tile=im.crop((x,y,x+w,y+h))
                     target=folder+slug(cell['key'])+'.png'
                     require(all(target!=folder+a['key']+Path(a['sourcePath']).suffix for a in p['items']),target)
                     tile.save(ROOT/target,compress_level=6)
-                    add(cell,tile,target,'sprite',sheet=ident(original['key']),rect=[x,y,w,h],cell=i+1)
+                    add(cell,tile,target,'sprite',sheet=ident(original['key']),rect=[x,y,w,h],cell=i+1,frame=bool(original.get('fps')))
             else:
                 require(original['kind'] in ('sprite','art'),path)
                 add(original,im,path,original['kind'],prompt=original.get('prompt'),redraw=original.get('redraw'),screens=original.get('screens',[]))
+    for uid,sheet,rect,cell in exported:
+        require(records[uid]['kind']=='sprite' and 'sheet' not in records[uid],uid)
+        records[uid].update(sheet=sheet,rect=rect,cell=cell,exported=True)
     for page in uses:
         site=projects[page['project']]['site']
         require(site and site.startswith('https://') and page['url'].startswith(site),page)

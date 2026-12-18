@@ -1,0 +1,260 @@
+{
+  "key": "mutual",
+  "version": 1,
+  "collection": "Mutual Futures",
+  "project": "mutual-futures",
+  "source": "mutual-futures",
+  "commit": "f10343567d115b354c12b689da373cd93203542d",
+  "webroot": "",
+  "evidence": "assets/asset-manifest.json",
+  "licence": "LICENCE.md",
+  "credit": "Based on Mutual Futures by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/mutual-futures\nPublic page: https://auraofintelligence.github.io/mutual-futures/\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "industry",
+    "Australia",
+    "community"
+  ],
+  "style": "Follow the framing and palette of the Mutual Futures collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "about",
+      "title": "Mutual Futures · About",
+      "kind": "art",
+      "sourcePath": "assets/images/about.webp",
+      "sha256": "7b0f7661d1c816d84e6c1c5aa9d0ba0d4bdfa1306b9b6e56c392170591bb8bfb",
+      "tags": [
+        "about"
+      ],
+      "alt": "An imagined space for reflection"
+    },
+    {
+      "key": "australian-aviation-v2",
+      "title": "Australian aviation",
+      "kind": "art",
+      "sourcePath": "assets/images/australian-aviation-v2.webp",
+      "sha256": "3dd31c797a74ef9e98c1aee06172bfcf4de72cd56874581e9319aec627ffabf2",
+      "tags": [
+        "australian",
+        "aviation",
+        "v2"
+      ],
+      "alt": "Engineers inspect a battery compartment in a conventional fixed-wing uncrewed aircraft in a regional Australian hangar."
+    },
+    {
+      "key": "australian-building",
+      "title": "Australian building",
+      "kind": "art",
+      "sourcePath": "assets/images/australian-building.webp",
+      "sha256": "05108ae0585508c34295b06a83d37b6381504e4f0e232adfdb4136fb58c575bc",
+      "tags": [
+        "australian",
+        "building"
+      ],
+      "alt": "An experienced builder mentors younger engineers in an Australian modular-building factory using robotics and mixed-reality inspection."
+    },
+    {
+      "key": "australian-design",
+      "title": "Australian design",
+      "kind": "art",
+      "sourcePath": "assets/images/australian-design.webp",
+      "sha256": "6895289aeb5809d02cd6433f5dba7c064079126aa90ce1c7ec5ca2169563d2ff",
+      "tags": [
+        "australian",
+        "design"
+      ],
+      "alt": "An experienced Australian engineer guides younger designers using a physical building model, digital analysis and a mixed-reality headset."
+    },
+    {
+      "key": "australian-energy",
+      "title": "Australian energy",
+      "kind": "art",
+      "sourcePath": "assets/images/australian-energy.webp",
+      "sha256": "eed40df00ef6e74d962a50fedb1e22a24bf4e5a4ab9de3a56595d92ce310922f",
+      "tags": [
+        "australian",
+        "energy"
+      ],
+      "alt": "Australian electrical specialists share maintenance knowledge beside solar power, battery storage and monitoring equipment."
+    },
+    {
+      "key": "australian-food",
+      "title": "Australian food",
+      "kind": "art",
+      "sourcePath": "assets/images/australian-food.webp",
+      "sha256": "5f234666f264bd63c1331262817555e661f4fcad776c3e9b7bbf19866f550da0",
+      "tags": [
+        "australian",
+        "food"
+      ],
+      "alt": "An experienced food-production specialist teaches younger technicians beside automated citrus grading equipment in regional Australia."
+    },
+    {
+      "key": "australian-health",
+      "title": "Australian health",
+      "kind": "art",
+      "sourcePath": "assets/images/australian-health.webp",
+      "sha256": "94eda5d6f67f698b29295db2655e5891cc58df2f7990dfd7a2d182dc05d1d541",
+      "tags": [
+        "australian",
+        "health"
+      ],
+      "alt": "An experienced clinician mentors a younger colleague using a rehabilitation device with a patient in an Australian regional practice."
+    },
+    {
+      "key": "australian-robotics-v2",
+      "title": "Australian robotics",
+      "kind": "art",
+      "sourcePath": "assets/images/australian-robotics-v2.webp",
+      "sha256": "6617f59c645bb929121b60cf5e2df107bb2c81763ba86d22ae2bd7337fa0cd2f",
+      "tags": [
+        "australian",
+        "robotics",
+        "v2"
+      ],
+      "alt": "An experienced engineer explains a humanoid robot upper body, secured to a test fixture, to a younger colleague."
+    },
+    {
+      "key": "australian-space-v2",
+      "title": "Australian space",
+      "kind": "art",
+      "sourcePath": "assets/images/australian-space-v2.webp",
+      "sha256": "d27f5f376b0476e3a7d8d19da1496486fbff67702d2d4b820d1c04272245f1bb",
+      "tags": [
+        "australian",
+        "space",
+        "v2"
+      ],
+      "alt": "A compact four-wheel rover prototype with a camera mast and solar panel stands beside a test bed in an Australian engineering facility."
+    },
+    {
+      "key": "australian-water",
+      "title": "Australian water",
+      "kind": "art",
+      "sourcePath": "assets/images/australian-water.webp",
+      "sha256": "fd0304c45c19f503b76245752e08ab78462a34f120462a53384b6a0afdcd7736",
+      "tags": [
+        "australian",
+        "water"
+      ],
+      "alt": "An experienced water-process specialist mentors younger technicians working with sensors at an Australian treatment plant."
+    },
+    {
+      "key": "civilisation-upgrade",
+      "title": "Civilisation upgrade",
+      "kind": "art",
+      "sourcePath": "assets/images/civilisation-upgrade.webp",
+      "sha256": "021b1026d9a51a286d10f378b28dea8072e60e03d683dd624e95e39edc57ea61",
+      "tags": [
+        "civilisation",
+        "upgrade"
+      ],
+      "alt": "A future coastal city connects automated production, transport, research and everyday places to live."
+    },
+    {
+      "key": "culture",
+      "title": "Culture",
+      "kind": "art",
+      "sourcePath": "assets/images/culture.webp",
+      "sha256": "6bdf6c53db1c03b05a6105865642994abeedd51a395d42dbbceb2a48bd50603b",
+      "tags": [
+        "culture"
+      ],
+      "alt": "A conceptual music-creation studio"
+    },
+    {
+      "key": "handover-ai",
+      "title": "Handover AI",
+      "kind": "art",
+      "sourcePath": "assets/images/handover-ai.webp",
+      "sha256": "ff5a49c7f50d98e983700a082c239f45d59edd7633ceeb5a9f5dcf0293ae6607",
+      "tags": [
+        "handover",
+        "ai"
+      ],
+      "alt": "An experienced owner shares production knowledge with younger colleagues beside an automated manufacturing line."
+    },
+    {
+      "key": "library",
+      "title": "Mutual Futures · Library",
+      "kind": "art",
+      "sourcePath": "assets/images/library.webp",
+      "sha256": "518e50ea6ee6d19e70c446fa44f183d6ff00a045002d1019f951fcb958fa69ed",
+      "tags": [
+        "library"
+      ],
+      "alt": "A conceptual interface for organising personal knowledge"
+    },
+    {
+      "key": "licence",
+      "title": "Mutual Futures · Licence",
+      "kind": "art",
+      "sourcePath": "assets/images/licence.webp",
+      "sha256": "76185dbf86e4bea7b16615f7eb4b097ca5c7f6f9da96197da78008ae82c5fda6",
+      "tags": [
+        "licence"
+      ],
+      "alt": "An imagined device and permissions interface"
+    },
+    {
+      "key": "livelihoods",
+      "title": "Livelihoods",
+      "kind": "art",
+      "sourcePath": "assets/images/livelihoods.webp",
+      "sha256": "bccf9c366dc018ffda638f9b575efc9e7dcb0c7bf6fa95aa187ba95a676674e8",
+      "tags": [
+        "livelihoods"
+      ],
+      "alt": "A conceptual landscape of shared participation"
+    },
+    {
+      "key": "oceania",
+      "title": "Oceania",
+      "kind": "art",
+      "sourcePath": "assets/images/oceania.webp",
+      "sha256": "15881467b8c6525332156457b392a77c1e4271f9edcc28d7594408e65cf66428",
+      "tags": [
+        "oceania"
+      ],
+      "alt": "Regional civic-map concept artwork"
+    },
+    {
+      "key": "sitemap",
+      "title": "Mutual Futures · Sitemap",
+      "kind": "art",
+      "sourcePath": "assets/images/sitemap.webp",
+      "sha256": "bc86261abf8b688563f4b97eec1e25a0f112a7967a675923ecdd25b472716899",
+      "tags": [
+        "sitemap"
+      ],
+      "alt": "A conceptual environment for configurable software"
+    },
+    {
+      "key": "sources",
+      "title": "Mutual Futures · Sources",
+      "kind": "art",
+      "sourcePath": "assets/images/sources.webp",
+      "sha256": "2b20a8df43d1f2d2e3944d81ddfffa058eb31991ccabb82fb4722360573974c0",
+      "tags": [
+        "sources"
+      ],
+      "alt": "A conceptual planetary scientific interface"
+    },
+    {
+      "key": "xr-learning",
+      "title": "Xr learning",
+      "kind": "art",
+      "sourcePath": "assets/images/xr-learning.webp",
+      "sha256": "ab5424e37aeb09bd5cbd4218db08b36ef1c05f4de8443be68e0330634302f0a8",
+      "tags": [
+        "xr",
+        "learning"
+      ],
+      "alt": "An experienced engineer mentors younger workers using mixed-reality guidance beside a robotic production cell."
+    }
+  ],
+  "edition": 2
+}

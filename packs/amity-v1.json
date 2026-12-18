@@ -1,0 +1,170 @@
+{
+  "key": "amity",
+  "version": 1,
+  "collection": "Claytons at Amity",
+  "project": "Anglican-Diocese-82-Claytons-Amity",
+  "source": "Anglican-Diocese-82-Claytons-Amity",
+  "commit": "aa9474586d159733bdf697aed288dd3a27a895a7",
+  "webroot": "",
+  "evidence": "content/image-prompts.json",
+  "licence": "LICENCE.md",
+  "credit": "Based on A gift for generations: 82 Claytons Road, Amity by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "coast",
+    "care",
+    "community"
+  ],
+  "style": "Follow the framing and palette of the Claytons at Amity collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "care",
+      "title": "Claytons at Amity · Care",
+      "kind": "art",
+      "sourcePath": "assets/images/care.webp",
+      "sha256": "6d2a162dcf82203cdd11908f17eca41d59a43b38e0a6b231a748303fe847a7e7",
+      "tags": [
+        "care"
+      ],
+      "alt": "A person and carer exploring memories and life stories together."
+    },
+    {
+      "key": "contribution",
+      "title": "Contribution",
+      "kind": "art",
+      "sourcePath": "assets/images/contribution.webp",
+      "sha256": "4e8af2ff6312ddcdf77e8e79be501e656ee8717af0e29b61fc69da4630172ff6",
+      "tags": [
+        "contribution"
+      ],
+      "alt": "Young volunteers and an older mentor creating useful community work."
+    },
+    {
+      "key": "fund-v2",
+      "title": "Claytons at Amity · Fund",
+      "kind": "art",
+      "sourcePath": "assets/images/fund-v2.webp",
+      "sha256": "4a9c6a3ed6c0fab0e2d1abfea59c638b8f77ba378c177de5c1c104435c4131a6",
+      "tags": [
+        "fund",
+        "v2"
+      ],
+      "alt": "Generations planting a native tree as a gift to the future."
+    },
+    {
+      "key": "genesis",
+      "title": "Genesis",
+      "kind": "art",
+      "sourcePath": "assets/images/genesis.webp",
+      "sha256": "1a0fc926ca0b2391cfea90d562f7ff5989f5901e96094eae08d1078a7f942e9e",
+      "tags": [
+        "genesis"
+      ],
+      "alt": "A person exploring an understandable digital representation of her life."
+    },
+    {
+      "key": "geode",
+      "title": "Geode",
+      "kind": "art",
+      "sourcePath": "assets/images/geode.webp",
+      "sha256": "81c858f3ee91d192e161bed0ee97fac6d35ae471d46a45cf85579a04c46d05bf",
+      "tags": [
+        "geode"
+      ],
+      "alt": "An imagined immersive capsule in a warm garden-facing research studio."
+    },
+    {
+      "key": "home",
+      "title": "Claytons at Amity overview",
+      "kind": "art",
+      "sourcePath": "assets/images/home.webp",
+      "sha256": "1bc615e281579b10e9db7c5599b1dfb8b94bec9d84e926f05cd5654d51e26788",
+      "tags": [
+        "home"
+      ],
+      "alt": "A future care and research pavilion surrounded by native gardens and trees."
+    },
+    {
+      "key": "horizon",
+      "title": "Horizon",
+      "kind": "art",
+      "sourcePath": "assets/images/horizon.webp",
+      "sha256": "cfedf89829a6d7bb4792d16d32d8651842029395707f1bacc0cdf3328803822a",
+      "tags": [
+        "horizon"
+      ],
+      "alt": "An eclipse above Australian woodland, inviting science and discovery."
+    },
+    {
+      "key": "invitation-v2",
+      "title": "Invitation",
+      "kind": "art",
+      "sourcePath": "assets/images/invitation-v2.webp",
+      "sha256": "af8d3e7414c4cf2df3c3d03c5effc7f318700a691432b3d48c64b407ea3b563c",
+      "tags": [
+        "invitation",
+        "v2"
+      ],
+      "alt": "Generations in conversation on a garden verandah."
+    },
+    {
+      "key": "learning",
+      "title": "Learning",
+      "kind": "art",
+      "sourcePath": "assets/images/learning.webp",
+      "sha256": "951e3b43b048a7ccc0779ed7e5029f558e0dd852087ac92c6bfd15524c9e22a4",
+      "tags": [
+        "learning"
+      ],
+      "alt": "Shared tools, mentoring and practical learning in a community workshop."
+    },
+    {
+      "key": "library",
+      "title": "Claytons at Amity · Library",
+      "kind": "art",
+      "sourcePath": "assets/images/library.webp",
+      "sha256": "3017eed5640d26ff5945ab0522636a45e587ca8552e93ed6cbd63d463f3e0484",
+      "tags": [
+        "library"
+      ],
+      "alt": "A future research library bringing human knowledge and technology together."
+    },
+    {
+      "key": "memory",
+      "title": "Memory",
+      "kind": "art",
+      "sourcePath": "assets/images/memory.webp",
+      "sha256": "2b5b614b466a183ae98d536ffe615797fad7c792933dac6d73ac02f243d5ae15",
+      "tags": [
+        "memory"
+      ],
+      "alt": "A digital memory palace connecting familiar rooms, objects and life stories."
+    },
+    {
+      "key": "towers",
+      "title": "Towers",
+      "kind": "art",
+      "sourcePath": "assets/images/towers.webp",
+      "sha256": "3ee9b206d14d245eada146c24e4b24755f30768ad038a955e0ca72d1ac92f3c9",
+      "tags": [
+        "towers"
+      ],
+      "alt": "Vertical tower gardens bringing fresh food, learning and accessible participation together."
+    },
+    {
+      "key": "vision",
+      "title": "Claytons at Amity · Vision",
+      "kind": "art",
+      "sourcePath": "assets/images/vision.webp",
+      "sha256": "8b223e895cd347535fde051d2f9ce8f4f7c7e27d77256c4852d7f693f194228a",
+      "tags": [
+        "vision"
+      ],
+      "alt": "A luminous globe connecting communities, knowledge and human purpose."
+    }
+  ],
+  "edition": 2
+}

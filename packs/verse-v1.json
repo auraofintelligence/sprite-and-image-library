@@ -1,0 +1,113 @@
+{
+  "key": "verse",
+  "version": 1,
+  "collection": "Verse Box",
+  "project": "aura-verse-box",
+  "source": "aura-verse-box",
+  "commit": "c19109be56d423c797cd76c85af023e1149bb4db",
+  "webroot": "",
+  "evidence": "RIGHTS.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on aura-verse-box by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\r\nOriginal project: https://github.com/auraofintelligence/aura-verse-box\r\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "workstation",
+    "community",
+    "booth"
+  ],
+  "style": "Follow the framing and palette of the Verse Box collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "hero-community",
+      "title": "Verse Box · Community",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-community.webp",
+      "sha256": "a29c8a21a115562f990ae3a497055c6a947abc510c38bd86b34c1693a73836b7",
+      "tags": [
+        "hero",
+        "community"
+      ],
+      "alt": "AI-generated concept of a modest plywood Verse Box beside bright community hall windows looking onto gum trees."
+    },
+    {
+      "key": "hero-experience",
+      "title": "Experience",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-experience.webp",
+      "sha256": "8b6a6b83ef33a16ccd3d966add53995a604348e54fdde90e547d364da8a46ae9",
+      "tags": [
+        "hero",
+        "experience"
+      ],
+      "alt": "AI-generated concept of the Verse Box interior with chair, screen, desk microphone and warm task lighting."
+    },
+    {
+      "key": "hero-index-v2",
+      "title": "Verse Box overview",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-index-v2.webp",
+      "sha256": "cea9d31ebb8a6a96275489e6054add3d60716dd873128ac09592f8b98ff078f3",
+      "tags": [
+        "hero",
+        "index",
+        "v2"
+      ],
+      "alt": "AI-generated concept of a plywood Verse Box with plum acoustic panels, a chair and a monitor showing seven nested rainbow horn-torus shells meeting at a central point."
+    },
+    {
+      "key": "hero-personal-aura-v2",
+      "title": "Personal aura",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-personal-aura-v2.webp",
+      "sha256": "69474642724fdb19924c23f206abfe6ef03de1debfec7afd61b22cdcbf91e324",
+      "tags": [
+        "hero",
+        "personal",
+        "aura",
+        "v2"
+      ],
+      "alt": "AI-generated personal Aura workspace with seven rainbow nested horn-torus shells meeting at one central point on the monitor."
+    },
+    {
+      "key": "hero-sitemap",
+      "title": "Verse Box · Sitemap",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-sitemap.webp",
+      "sha256": "6915b1bba520d24800628178531db91952d247967b5cfdc512143e6ff40939ab",
+      "tags": [
+        "hero",
+        "sitemap"
+      ],
+      "alt": "AI-generated wide concept of an open-front Verse Box in a spacious community hall with gum trees outside."
+    },
+    {
+      "key": "hero-sources",
+      "title": "Verse Box · Sources",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-sources.webp",
+      "sha256": "383dbe2395d3893f7da5a59e2111e50c174addd5341f6b27a7a81e0aa7d795f3",
+      "tags": [
+        "hero",
+        "sources"
+      ],
+      "alt": "AI-generated still life of blank proposal papers, a plum folder, notebook and microphone on a timber desk."
+    },
+    {
+      "key": "hero-trial-v2",
+      "title": "Trial",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-trial-v2.webp",
+      "sha256": "a5dd8449caafcd5addba64a4e3e17a5dd2e74191f162bed702a56d1d817e8534",
+      "tags": [
+        "hero",
+        "trial",
+        "v2"
+      ],
+      "alt": "AI-generated concept of a deep plywood Verse Box in a community workshop, with a rear desk, task chair, plum acoustic panels, tied-open curtain and clear entrance floor space."
+    }
+  ],
+  "edition": 2
+}

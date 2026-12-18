@@ -1,0 +1,115 @@
+{
+  "key": "middle",
+  "version": 1,
+  "collection": "Installing the Missing Middle",
+  "project": "installing-the-missing-middle",
+  "source": "installing-the-missing-middle",
+  "commit": "a4ae6e7d65a324943d2bf8af9a82697b8ab3d873",
+  "webroot": "",
+  "evidence": "RIGHTS.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on installing-the-missing-middle by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/installing-the-missing-middle\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "infrastructure",
+    "community",
+    "computing"
+  ],
+  "style": "Follow the framing and palette of the Installing the Missing Middle collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "component-briefs",
+      "title": "Component briefs",
+      "kind": "art",
+      "sourcePath": "assets/heroes/component-briefs.webp",
+      "sha256": "c23ed4bcb7a0879495d3b8c4d4851ed441303c462437f92db424fbb8930656b8",
+      "tags": [
+        "component",
+        "briefs"
+      ],
+      "alt": "Generated concept image of the 9 Ballow Road main room as a Ready S.E.T. Co-op maker, film and tech hub with computers, shared tables, camera gear, tool benches and digital noticeboards."
+    },
+    {
+      "key": "connections",
+      "title": "Installing the Missing Middle · Connections",
+      "kind": "art",
+      "sourcePath": "assets/heroes/connections.webp",
+      "sha256": "b1fae48441e09a036d981306199e19e7d0dc47d789f17b0257ec9447077e2abf",
+      "tags": [
+        "connections"
+      ],
+      "alt": "Concept image of an intergenerational coastal workshop gathered around a detailed island project table containing sport, screens, a ferry, making, science, energy and subterranean systems"
+    },
+    {
+      "key": "economics",
+      "title": "Economics",
+      "kind": "art",
+      "sourcePath": "assets/heroes/economics.webp",
+      "sha256": "1089aa17812ec0dedd035559458e0e7b46b742f854426bbbdf15747ffa54b55c",
+      "tags": [
+        "economics"
+      ],
+      "alt": "An older freight operator and younger colleagues plan work beside automated pallet handling and electric delivery trucks at an Australian depot."
+    },
+    {
+      "key": "federation",
+      "title": "Federation",
+      "kind": "art",
+      "sourcePath": "assets/heroes/federation.webp",
+      "sha256": "879a55b8ce251c72113467d040bf9752bc28b52d934d2d29e3b0537de12db7a7",
+      "tags": [
+        "federation"
+      ],
+      "alt": "Two marine technicians inspect an autonomous survey catamaran supported on maintenance cradles."
+    },
+    {
+      "key": "index",
+      "title": "Installing the Missing Middle overview",
+      "kind": "art",
+      "sourcePath": "assets/heroes/index.webp",
+      "sha256": "b209fd0ccdd6e14dfe35748b1228c32de5ae26cae5470269c3ac4e04835e2f76",
+      "tags": [
+        "index"
+      ],
+      "alt": "Concept image of a coastal community studio where people gather around a luminous island model with one computing rack nearby"
+    },
+    {
+      "key": "installation",
+      "title": "Installation",
+      "kind": "art",
+      "sourcePath": "assets/heroes/installation.webp",
+      "sha256": "4893995c171d98ec73f8bcda575c316540424647f4859d361b93bd22fee1f796",
+      "tags": [
+        "installation"
+      ],
+      "alt": "Concept image of two technicians beside one luminous computing rack in a timber coastal workspace"
+    },
+    {
+      "key": "learning",
+      "title": "Learning",
+      "kind": "art",
+      "sourcePath": "assets/heroes/learning.webp",
+      "sha256": "5c01b82e5dc40d8c6f9ecae31caf431fa8c420f5c06bd854991d341daf3d4dd6",
+      "tags": [
+        "learning"
+      ],
+      "alt": "Concept image of a planning room where local workloads flow as separate coloured layers between one computing rack and an island model"
+    },
+    {
+      "key": "national-discovery",
+      "title": "National discovery",
+      "kind": "art",
+      "sourcePath": "assets/heroes/national-discovery.webp",
+      "sha256": "3182c148e94684633021704a966317786bfc436b8b79c31497374c131289990f",
+      "tags": [
+        "national",
+        "discovery"
+      ],
+      "alt": "Concept image of colourful island-like intelligence nodes forming a loose constellation across Oceania and the globe"
+    }
+  ],
+  "edition": 2
+}

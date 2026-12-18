@@ -4,6 +4,16 @@
 
 Search for a subject, project, page, collection or intended use. Open [Island ferry](https://auraofintelligence.github.io/sprite-and-image-library/?asset=straddie.island-ferry@1) to get the sprite, see the complete Project tools sheet and visit the Ideas library where the ferry appears. Select a heart to keep a shortlist in this browser.
 
+## Browse the expanded collection
+
+The 18 December 2026 snapshot includes 1,132 assets from 40 repositories across 46 collections. The 597 sprites include 96 animation frames and 173 prototype cutouts. There are also 28 full sheets and 507 GenAI illustrations. The directory covers 198 projects, including projects without artwork in this library. It draws on public links and sitemaps. Some page titles come from URL paths, and individual destinations can change.
+
+- [See the 762 additions](https://auraofintelligence.github.io/sprite-and-image-library/?edition=latest) or sort by Latest additions to keep older work in the results. Batches track library intake, independent of creation dates and file versions.
+- [Browse frames in sheet order](https://auraofintelligence.github.io/sprite-and-image-library/?type=Animation%20frames&sort=Sheet%20order) or [find transparent sprites by pixel area](https://auraofintelligence.github.io/sprite-and-image-library/?kind=sprite&type=Transparent&sort=Largest).
+- [Find pages with the most mapped artwork](https://auraofintelligence.github.io/sprite-and-image-library/?view=pages&coverage=With%20artwork&sort=Most%20assets) or [projects with the most indexed pages](https://auraofintelligence.github.io/sprite-and-image-library/?view=sites&sort=Most%20pages).
+
+Combine Filters with search and sorting, then share the address bar link. Open an asset for its named sheet, individual exports, public uses, source and credit.
+
 ## Shared files
 
 - [catalog.json](catalog.json) gives every asset a versioned ID, dimensions, SHA-256, repository-relative file, source, credit, style guidance and known pages. Resolve paths relative to the library root.

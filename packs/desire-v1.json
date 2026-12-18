@@ -1,0 +1,84 @@
+{
+  "key": "desire",
+  "version": 1,
+  "collection": "Desire atlas",
+  "project": "strange-but-true-desire-atlas",
+  "source": "strange-but-true-desire-atlas",
+  "commit": "81c9abdf7d10bb5755106d5a8085834dfe58ea95",
+  "webroot": "",
+  "evidence": "docs/IMAGE_GENERATION.md",
+  "licence": "LICENCE.md",
+  "credit": "Based on Strange But True: The Desire Atlas by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\n\nOriginal project: https://github.com/auraofintelligence/strange-but-true-desire-atlas\n\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "storytelling",
+    "culture"
+  ],
+  "style": "Follow the framing and palette of the Desire atlas collection. Credit the source and label generated scenes as illustrations.",
+  "items": [
+    {
+      "key": "hero-boundaries",
+      "title": "Desire atlas · Boundaries",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-boundaries.webp",
+      "sha256": "b645e6846a420936668e3881c71d9d29010bde870331caf4c2747f1f76b894a3",
+      "tags": [
+        "hero",
+        "boundaries"
+      ],
+      "alt": "A transparent observatory opens onto several illuminated paths under a night sky."
+    },
+    {
+      "key": "hero-home",
+      "title": "Desire atlas overview",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-home.webp",
+      "sha256": "26629d312d9caafcb3f13c8e92db5e1490f2ee7afe5eb7a827fb935e26c76636",
+      "tags": [
+        "hero",
+        "home"
+      ],
+      "alt": "A shared table overlooking a luminous world, with one open chair and a heart constellation in the night sky."
+    },
+    {
+      "key": "hero-market",
+      "title": "Market",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-market.webp",
+      "sha256": "e6fa6adc42820be65c924627aa89c7e00072598c1b8b61975fb1ba11d5a1ba56",
+      "tags": [
+        "hero",
+        "market"
+      ],
+      "alt": "A glowing globe connected to books, reading devices, headphones and small reader circles in a vast midnight library."
+    },
+    {
+      "key": "hero-storyworld",
+      "title": "Storyworld",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-storyworld.webp",
+      "sha256": "9f8afcf1ebab33e85a1170624aed0906cbaac262313357afbff93e335f705d9a",
+      "tags": [
+        "hero",
+        "storyworld"
+      ],
+      "alt": "A diverse group of adults sharing a generous table in a biophilic future home with private rooms, an open doorway and one empty chair."
+    },
+    {
+      "key": "hero-tribe",
+      "title": "Tribe",
+      "kind": "art",
+      "sourcePath": "assets/images/hero-tribe.webp",
+      "sha256": "0301ccd866a212320bbb8e6c0f29da420e9378a88ca90ba6b076eb9b8c22038d",
+      "tags": [
+        "hero",
+        "tribe"
+      ],
+      "alt": "A diverse group of adult readers and writers meeting at a near-future coastal book festival beneath an aurora and heart constellation."
+    }
+  ],
+  "edition": 2
+}

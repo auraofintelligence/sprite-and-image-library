@@ -1,0 +1,84 @@
+{
+  "Coimas-Opportunity-Engine": {
+    "title": "Coimas Opportunity Engine",
+    "site": "https://auraofintelligence.github.io/Coimas-Opportunity-Engine/",
+    "description": "Aura of Intelligence international opportunity workbench: compare initiative requirements, jurisdictions, funding pathways and evidence coverage using the curated portfolio and World Travel Patterns.",
+    "topics": [],
+    "related": [],
+    "repo": "https://github.com/auraofintelligence/Coimas-Opportunity-Engine"
+  },
+  "Right-to-repair": {
+    "title": "Right to Repair",
+    "site": "https://auraofintelligence.github.io/Right-to-repair/",
+    "description": "Right to Repair on Minjerribah.",
+    "topics": [],
+    "related": [],
+    "repo": "https://github.com/auraofintelligence/Right-to-repair"
+  },
+  "document-timeline-experiment": {
+    "title": "Document Genealogy",
+    "site": "https://auraofintelligence.github.io/document-timeline-experiment/",
+    "description": "Interactive atlas tracing documents, editions, embedded metadata, repository history, internal references and evidence of connections across Luke Nathan Hayes and Aura of Intelligence projects.",
+    "topics": [],
+    "related": [],
+    "repo": "https://github.com/auraofintelligence/document-timeline-experiment"
+  },
+  "humanoit-friendly": {
+    "title": "Humanoit Editor",
+    "site": "https://humanoit.dev/",
+    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "topics": [],
+    "related": [],
+    "repo": "https://github.com/auraofintelligence/humanoit-friendly"
+  },
+  "missing-middle-command-centre": {
+    "title": "Missing Middle programme demo",
+    "site": "https://missing-middle-command-centre-demo.auraofintelligence.workers.dev/",
+    "description": "Public demonstration of the Missing Middle programme.",
+    "topics": [],
+    "related": [
+      "missing-middle-financing",
+      "missing-middle-infrastructure"
+    ],
+    "repo": "https://github.com/auraofintelligence/missing-middle-command-centre"
+  },
+  "missing-middle-infrastructure": {
+    "title": "Missing Middle Infrastructure",
+    "site": "https://missing-middle-infrastructure.auraofintelligence.workers.dev/",
+    "description": "Aura of Intelligence infrastructure delivery proposal: community compute nodes, useful heat, host discovery, funding, procurement, installation and commissioning, with a pathway to local Ready SET Co-op management.",
+    "topics": [],
+    "related": [],
+    "repo": "https://github.com/auraofintelligence/missing-middle-infrastructure"
+  },
+  "redlands-mayoral-command-centre": {
+    "title": "Redlands Mayoral Command Centre",
+    "site": null,
+    "description": "Source repository for the Redlands mayoral command centre.",
+    "topics": [],
+    "related": [
+      "redlands-mayoral-campaign"
+    ],
+    "repo": "https://github.com/auraofintelligence/redlands-mayoral-command-centre"
+  },
+  "sandworm-island-infrastructure": {
+    "title": "Sandworm Island Infrastructure",
+    "site": "https://sandwormsystems.xyz/",
+    "description": "Island infrastructure concepts for Minjerribah, the Southern Moreton Bay Islands and Brisbane. Interactive maps, 3D models and technical studies.",
+    "topics": [],
+    "related": [
+      "sandworm-subterranean-systems"
+    ],
+    "repo": "https://github.com/auraofintelligence/sandworm-island-infrastructure"
+  },
+  "sprite-and-image-library": {
+    "title": "Sprite & Image Library",
+    "site": "https://auraofintelligence.github.io/sprite-and-image-library/",
+    "description": "Search named sprites, sheets and GenAI artwork across the Aura of Intelligence project network.",
+    "topics": [],
+    "related": [
+      "project-atlas",
+      "aura-systems-image-atlas"
+    ],
+    "repo": "https://github.com/auraofintelligence/sprite-and-image-library"
+  }
+}

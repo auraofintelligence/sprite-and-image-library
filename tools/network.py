@@ -36,8 +36,15 @@ for key,title,desc,related in [
     ('gamify-democracy','Gamify Democracy','Explore participation in democratic life.',[])]:
     if key not in projects:
         projects[key]=dict(title=title,description=desc,topics=[],related=related,repo=None)
+projects.update(json.loads((root/'tools/directory-additions.json').read_text(encoding='utf8')))
+for key in ('meet-me-on-straddie','missing-middle-financing'):
+    projects[key]['repo']='https://github.com/auraofintelligence/'+key
 for key,host in domains.items():
     projects[key]['site']='https://'+host+'/'
+# HTTPS failed on both custom domains on the last review. Retain source navigation.
+for key in ('joyful-responsible-abundance','global-group-marriages'):
+    projects[key]['site']=None
+projects['aura-disaster-resilience']['site']='https://auraofintelligence.github.io/aura-disaster-resilience/'
 for p in projects.values():
     p['related']=[x for x in p['related'] if x in projects]
 out=dict(source='https://github.com/auraofintelligence/project-atlas/blob/'+ref+'/data/projects.json',

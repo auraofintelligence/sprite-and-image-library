@@ -1,0 +1,1376 @@
+{
+  "key": "fishing",
+  "version": 1,
+  "collection": "Point Lookout fishing",
+  "project": "PLFC-members-club",
+  "source": "PLFC-members-club",
+  "commit": "aec248539eed50d40ab66a4ad060d05d8eef3de3",
+  "webroot": "public/",
+  "evidence": "README.md",
+  "licence": "LICENSE",
+  "credit": "Based on PLFC-members-club by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/PLFC-members-club\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Illustration",
+    "Education"
+  ],
+  "tags": [
+    "fishing",
+    "island",
+    "tackle",
+    "ocean"
+  ],
+  "style": "Preserve the original aspect ratio, outline weight and transparent margins. Keep the recorded frame order.",
+  "items": [
+    {
+      "key": "finnius-cycle-frames",
+      "title": "Finnius full body sequence",
+      "kind": "sheet",
+      "sourcePath": "public/assets/finnius-cycle-frames.webp",
+      "sha256": "8cf51e4b581ffd1d9d8429f38aa98cc3dbb134727d1f51ab5a668f834dac578a",
+      "tags": [
+        "finnius",
+        "cycle",
+        "frames"
+      ],
+      "grid": [
+        8,
+        6
+      ],
+      "cells": [
+        {
+          "key": "finnius-full-body-frame-01",
+          "title": "Finnius full body frame 01",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "01"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-02",
+          "title": "Finnius full body frame 02",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "02"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-03",
+          "title": "Finnius full body frame 03",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "03"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-04",
+          "title": "Finnius full body frame 04",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "04"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-05",
+          "title": "Finnius full body frame 05",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "05"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-06",
+          "title": "Finnius full body frame 06",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "06"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-07",
+          "title": "Finnius full body frame 07",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "07"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-08",
+          "title": "Finnius full body frame 08",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "08"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-09",
+          "title": "Finnius full body frame 09",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "09"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-10",
+          "title": "Finnius full body frame 10",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "10"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-11",
+          "title": "Finnius full body frame 11",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "11"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-12",
+          "title": "Finnius full body frame 12",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "12"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-13",
+          "title": "Finnius full body frame 13",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "13"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-14",
+          "title": "Finnius full body frame 14",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "14"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-15",
+          "title": "Finnius full body frame 15",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "15"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-16",
+          "title": "Finnius full body frame 16",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "16"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-17",
+          "title": "Finnius full body frame 17",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "17"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-18",
+          "title": "Finnius full body frame 18",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "18"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-19",
+          "title": "Finnius full body frame 19",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "19"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-20",
+          "title": "Finnius full body frame 20",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "20"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-21",
+          "title": "Finnius full body frame 21",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "21"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-22",
+          "title": "Finnius full body frame 22",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "22"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-23",
+          "title": "Finnius full body frame 23",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "23"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-24",
+          "title": "Finnius full body frame 24",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "24"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-25",
+          "title": "Finnius full body frame 25",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "25"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-26",
+          "title": "Finnius full body frame 26",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "26"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-27",
+          "title": "Finnius full body frame 27",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "27"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-28",
+          "title": "Finnius full body frame 28",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "28"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-29",
+          "title": "Finnius full body frame 29",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "29"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-30",
+          "title": "Finnius full body frame 30",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "30"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-31",
+          "title": "Finnius full body frame 31",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "31"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-32",
+          "title": "Finnius full body frame 32",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "32"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-33",
+          "title": "Finnius full body frame 33",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "33"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-34",
+          "title": "Finnius full body frame 34",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "34"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-35",
+          "title": "Finnius full body frame 35",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "35"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-36",
+          "title": "Finnius full body frame 36",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "36"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-37",
+          "title": "Finnius full body frame 37",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "37"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-38",
+          "title": "Finnius full body frame 38",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "38"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-39",
+          "title": "Finnius full body frame 39",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "39"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-40",
+          "title": "Finnius full body frame 40",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "40"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-41",
+          "title": "Finnius full body frame 41",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "41"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-42",
+          "title": "Finnius full body frame 42",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "42"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-43",
+          "title": "Finnius full body frame 43",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "43"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-44",
+          "title": "Finnius full body frame 44",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "44"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-45",
+          "title": "Finnius full body frame 45",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "45"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-46",
+          "title": "Finnius full body frame 46",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "46"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-47",
+          "title": "Finnius full body frame 47",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "47"
+          ]
+        },
+        {
+          "key": "finnius-full-body-frame-48",
+          "title": "Finnius full body frame 48",
+          "tags": [
+            "finnius",
+            "full",
+            "body",
+            "frame",
+            "48"
+          ]
+        }
+      ],
+      "fps": 8
+    },
+    {
+      "key": "finnius-guide-frames",
+      "title": "Finnius portrait sequence",
+      "kind": "sheet",
+      "sourcePath": "public/assets/finnius-guide-frames.webp",
+      "sha256": "55d2b5c50aba958ca24f66afd17c64345b2dd5c0e732ec44945d08162348ce2a",
+      "tags": [
+        "finnius",
+        "guide",
+        "frames"
+      ],
+      "grid": [
+        8,
+        6
+      ],
+      "cells": [
+        {
+          "key": "finnius-portrait-frame-01",
+          "title": "Finnius portrait frame 01",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "01"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-02",
+          "title": "Finnius portrait frame 02",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "02"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-03",
+          "title": "Finnius portrait frame 03",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "03"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-04",
+          "title": "Finnius portrait frame 04",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "04"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-05",
+          "title": "Finnius portrait frame 05",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "05"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-06",
+          "title": "Finnius portrait frame 06",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "06"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-07",
+          "title": "Finnius portrait frame 07",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "07"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-08",
+          "title": "Finnius portrait frame 08",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "08"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-09",
+          "title": "Finnius portrait frame 09",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "09"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-10",
+          "title": "Finnius portrait frame 10",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "10"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-11",
+          "title": "Finnius portrait frame 11",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "11"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-12",
+          "title": "Finnius portrait frame 12",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "12"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-13",
+          "title": "Finnius portrait frame 13",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "13"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-14",
+          "title": "Finnius portrait frame 14",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "14"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-15",
+          "title": "Finnius portrait frame 15",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "15"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-16",
+          "title": "Finnius portrait frame 16",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "16"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-17",
+          "title": "Finnius portrait frame 17",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "17"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-18",
+          "title": "Finnius portrait frame 18",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "18"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-19",
+          "title": "Finnius portrait frame 19",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "19"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-20",
+          "title": "Finnius portrait frame 20",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "20"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-21",
+          "title": "Finnius portrait frame 21",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "21"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-22",
+          "title": "Finnius portrait frame 22",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "22"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-23",
+          "title": "Finnius portrait frame 23",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "23"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-24",
+          "title": "Finnius portrait frame 24",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "24"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-25",
+          "title": "Finnius portrait frame 25",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "25"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-26",
+          "title": "Finnius portrait frame 26",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "26"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-27",
+          "title": "Finnius portrait frame 27",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "27"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-28",
+          "title": "Finnius portrait frame 28",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "28"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-29",
+          "title": "Finnius portrait frame 29",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "29"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-30",
+          "title": "Finnius portrait frame 30",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "30"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-31",
+          "title": "Finnius portrait frame 31",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "31"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-32",
+          "title": "Finnius portrait frame 32",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "32"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-33",
+          "title": "Finnius portrait frame 33",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "33"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-34",
+          "title": "Finnius portrait frame 34",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "34"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-35",
+          "title": "Finnius portrait frame 35",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "35"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-36",
+          "title": "Finnius portrait frame 36",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "36"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-37",
+          "title": "Finnius portrait frame 37",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "37"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-38",
+          "title": "Finnius portrait frame 38",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "38"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-39",
+          "title": "Finnius portrait frame 39",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "39"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-40",
+          "title": "Finnius portrait frame 40",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "40"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-41",
+          "title": "Finnius portrait frame 41",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "41"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-42",
+          "title": "Finnius portrait frame 42",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "42"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-43",
+          "title": "Finnius portrait frame 43",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "43"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-44",
+          "title": "Finnius portrait frame 44",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "44"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-45",
+          "title": "Finnius portrait frame 45",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "45"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-46",
+          "title": "Finnius portrait frame 46",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "46"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-47",
+          "title": "Finnius portrait frame 47",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "47"
+          ]
+        },
+        {
+          "key": "finnius-portrait-frame-48",
+          "title": "Finnius portrait frame 48",
+          "tags": [
+            "finnius",
+            "portrait",
+            "frame",
+            "48"
+          ]
+        }
+      ],
+      "fps": 8
+    },
+    {
+      "key": "fishing-condition-icons",
+      "title": "Fishing condition icons",
+      "kind": "sheet",
+      "sourcePath": "public/assets/fishing-condition-icons.webp",
+      "sha256": "eb523816cf934e879872df35de3adcbe275570461ad4019225e00373c6f1f5fa",
+      "tags": [
+        "fishing",
+        "condition",
+        "icons"
+      ],
+      "grid": [
+        3,
+        2
+      ],
+      "cells": [
+        {
+          "key": "sun-over-water",
+          "title": "Sun over water",
+          "tags": [
+            "sun",
+            "over",
+            "water"
+          ]
+        },
+        {
+          "key": "wind-and-boat",
+          "title": "Wind and boat",
+          "tags": [
+            "wind",
+            "and",
+            "boat"
+          ]
+        },
+        {
+          "key": "ocean-swell",
+          "title": "Ocean swell",
+          "tags": [
+            "ocean",
+            "swell"
+          ]
+        },
+        {
+          "key": "tide-gauge",
+          "title": "Tide gauge",
+          "tags": [
+            "tide",
+            "gauge"
+          ]
+        },
+        {
+          "key": "sun-and-moon-fishing",
+          "title": "Sun and moon fishing",
+          "tags": [
+            "sun",
+            "and",
+            "moon",
+            "fishing"
+          ]
+        },
+        {
+          "key": "weather-radar",
+          "title": "Weather radar",
+          "tags": [
+            "weather",
+            "radar"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "baited-chunk",
+      "title": "Baited chunk",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/baited-chunk.webp",
+      "sha256": "0a8cd84134f8eb9b385f5c6b8f20818fa9c084d58f0d669bd183e33ef7b95709",
+      "tags": [
+        "baited",
+        "chunk"
+      ]
+    },
+    {
+      "key": "baited-pilchard",
+      "title": "Baited pilchard",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/baited-pilchard.webp",
+      "sha256": "d7a5b8c54072c5faf4d78e6e2d36be4b6f3d7fb5d2b8aafd68fbc193386be599",
+      "tags": [
+        "baited",
+        "pilchard"
+      ]
+    },
+    {
+      "key": "baited-pipi",
+      "title": "Baited pipi",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/baited-pipi.webp",
+      "sha256": "70ac95b46df8fa2317fa1943daf424f2b2b6d2242047bb20c128d3ab4f7b51c3",
+      "tags": [
+        "baited",
+        "pipi"
+      ]
+    },
+    {
+      "key": "baited-prawn",
+      "title": "Baited prawn",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/baited-prawn.webp",
+      "sha256": "efcb5ebe158417fd2018965c6aa34bc608e1749d8ba3f80e4d1c063ee91ff932",
+      "tags": [
+        "baited",
+        "prawn"
+      ]
+    },
+    {
+      "key": "baited-squid",
+      "title": "Baited squid",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/baited-squid.webp",
+      "sha256": "5f2d782ec1142a617a27c88155bade148f16c7162c38cd6691eb259ca4b22ff9",
+      "tags": [
+        "baited",
+        "squid"
+      ]
+    },
+    {
+      "key": "baited-strip",
+      "title": "Baited strip",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/baited-strip.webp",
+      "sha256": "bc843dad9e8a224f466e50e633d39725004014b3e802de75b7182e5b2f4c7292",
+      "tags": [
+        "baited",
+        "strip"
+      ]
+    },
+    {
+      "key": "baited-worm",
+      "title": "Baited worm",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/baited-worm.webp",
+      "sha256": "82ea2c4f2d6a319474e16d4c947086ece13edfc519fc5be7cb42b621cea9ee0a",
+      "tags": [
+        "baited",
+        "worm"
+      ]
+    },
+    {
+      "key": "hook",
+      "title": "Hook",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/hook.webp",
+      "sha256": "d8ca93d711348b31d362f1c9ef530bee8283bd3f0cc109fed0e6f193f0aeccf9",
+      "tags": [
+        "hook"
+      ]
+    },
+    {
+      "key": "metal-lure",
+      "title": "Metal lure",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/metal-lure.webp",
+      "sha256": "4cdad4b891305d7c55fe87612e65cd751b779a2df2d523585b40ae3600747795",
+      "tags": [
+        "metal",
+        "lure"
+      ]
+    },
+    {
+      "key": "pilchard",
+      "title": "Pilchard",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/pilchard.webp",
+      "sha256": "c1afef9142abd7c20623f12e1571df147272d05e3085d9bb0027788a441c6ded",
+      "tags": [
+        "pilchard"
+      ]
+    },
+    {
+      "key": "pipi",
+      "title": "Pipi",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/pipi.webp",
+      "sha256": "902b07d37f4223bbc024797d88e03a8f3c04594be4db312179c31883bd1313b6",
+      "tags": [
+        "pipi"
+      ]
+    },
+    {
+      "key": "prawn",
+      "title": "Prawn",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/prawn.webp",
+      "sha256": "8fbf52141ace6407cb2c8f967e38bf0d32be1ee2da313b168dc2a7fd5d53886c",
+      "tags": [
+        "prawn"
+      ]
+    },
+    {
+      "key": "sinker",
+      "title": "Sinker",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/sinker.webp",
+      "sha256": "290a205a661c67ae2b1ce06a7cbddb3311c9189113944b8ddc9046e9e28b81aa",
+      "tags": [
+        "sinker"
+      ]
+    },
+    {
+      "key": "soft-plastic",
+      "title": "Soft plastic",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/soft-plastic.webp",
+      "sha256": "91656a4947703e6a0bddb3df6184d95bea46129f911ef7def5eca0dfad2f5f9c",
+      "tags": [
+        "soft",
+        "plastic"
+      ]
+    },
+    {
+      "key": "tackle-squid",
+      "title": "Squid",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/squid.webp",
+      "sha256": "d34d26de0edad9f6ffe149454dbdb30b30628ca645c32104b2d89ea53215e89f",
+      "tags": [
+        "squid"
+      ]
+    },
+    {
+      "key": "strip",
+      "title": "Strip",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/strip.webp",
+      "sha256": "cbc4d9e5437f2fa79e4989d24593ff22efee04c9d127dbf64eeb332f7e880b3e",
+      "tags": [
+        "strip"
+      ]
+    },
+    {
+      "key": "surface-stickbait",
+      "title": "Surface stickbait",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/surface-stickbait.webp",
+      "sha256": "d43f8211a9f4a8b0f713e3e8b0a9b2356421b61995ecf5af52c58ad0ddaa9d10",
+      "tags": [
+        "surface",
+        "stickbait"
+      ]
+    },
+    {
+      "key": "swivel",
+      "title": "Swivel",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/swivel.webp",
+      "sha256": "f0d4c780d7c8b9e22b0f812520d61e120ab6831e34a1eb474a643144f0b9d820",
+      "tags": [
+        "swivel"
+      ]
+    },
+    {
+      "key": "trolling-lure",
+      "title": "Trolling lure",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/trolling-lure.webp",
+      "sha256": "c33eaed894bb58d1891c6a3266cdc3a23e3f7f18035b00dd53519331898b5b7c",
+      "tags": [
+        "trolling",
+        "lure"
+      ]
+    },
+    {
+      "key": "vertical-assist-jig",
+      "title": "Vertical assist jig",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/vertical-assist-jig.webp",
+      "sha256": "d74d1d3c1395baa2b310ff01d2939846c729a9bd62dd7b634b1f52dee298438f",
+      "tags": [
+        "vertical",
+        "assist",
+        "jig"
+      ]
+    },
+    {
+      "key": "wired-minnow",
+      "title": "Wired minnow",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/wired-minnow.webp",
+      "sha256": "c6c9fbed53eb8f267c61e5a0594609fe4b5f5562731fbb294ef3d1f666228732",
+      "tags": [
+        "wired",
+        "minnow"
+      ]
+    },
+    {
+      "key": "worm",
+      "title": "Worm",
+      "kind": "sprite",
+      "sourcePath": "public/assets/tackle/worm.webp",
+      "sha256": "aaaae1be6d9e9cccfb8dc68390b551f1a98379f2cb6d4cb23403c51aaaa4d6d1",
+      "tags": [
+        "worm"
+      ]
+    }
+  ],
+  "edition": 2
+}

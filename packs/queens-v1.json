@@ -1,0 +1,732 @@
+{
+  "key": "queens",
+  "version": 1,
+  "collection": "500 Queens",
+  "project": "500-Queens-VC-2026",
+  "source": "500-Queens-VC-2026",
+  "commit": "6c82737e476b95a6f91f39ae2edcb13f37dd72e2",
+  "webroot": "",
+  "evidence": "README.md",
+  "licence": "LICENSE",
+  "credit": "Based on 500 Queens Venture Capital by Luke Nathan Hayes / Strange But True / Aura of Intelligence.\nOriginal project: https://github.com/auraofintelligence/500-Queens-VC-2026\nUsed under the Strange But True Public Source Licence.",
+  "uses": [
+    "Hero",
+    "Story card"
+  ],
+  "tags": [
+    "leadership",
+    "Brisbane",
+    "cinema",
+    "purple"
+  ],
+  "style": "Retain rich purple and champagne lighting. Label fictional characters and proposed places as concepts.",
+  "items": [
+    {
+      "key": "brisbane-hero",
+      "title": "Brisbane",
+      "kind": "art",
+      "sourcePath": "assets/images/brisbane-hero.webp",
+      "sha256": "1c4f1f6abb09bc72d600a001e5dd15ebdbe46de750fe8394773dc4f1d8ec7e32",
+      "tags": [
+        "brisbane",
+        "hero"
+      ],
+      "alt": "AI-generated concept artwork for A Brisbane home"
+    },
+    {
+      "key": "capital-hero",
+      "title": "Capital",
+      "kind": "art",
+      "sourcePath": "assets/images/capital-hero.webp",
+      "sha256": "ce5302c86124571d1ff1903ea59a3431d00d8436a28312a8b6fca74bb3e29c09",
+      "tags": [
+        "capital",
+        "hero"
+      ],
+      "alt": "AI-generated concept illustration for Leadership development"
+    },
+    {
+      "key": "care-hero",
+      "title": "500 Queens · Care",
+      "kind": "art",
+      "sourcePath": "assets/images/care-hero.webp",
+      "sha256": "6afe4263af7a81a17de4f6f5d7c30d0f51043a1916c5012b1236a56c8a6fa902",
+      "tags": [
+        "care",
+        "hero"
+      ],
+      "alt": "AI-generated concept illustration for Our community"
+    },
+    {
+      "key": "catalogue-hero",
+      "title": "Catalogue",
+      "kind": "art",
+      "sourcePath": "assets/images/catalogue-hero.webp",
+      "sha256": "c9e7978c061620908230383648b8951b15e72c224c932769519366b03c3f3691",
+      "tags": [
+        "catalogue",
+        "hero"
+      ],
+      "alt": "AI-generated concept artwork for 120 startup ideas"
+    },
+    {
+      "key": "aura-of-intelligence",
+      "title": "Aura of intelligence",
+      "kind": "art",
+      "sourcePath": "assets/images/categories/aura-of-intelligence.webp",
+      "sha256": "774521ebd4f41073905899df3da83cb8d81d991f5e3823dd617244eafc86954e",
+      "tags": [
+        "aura",
+        "of",
+        "intelligence"
+      ],
+      "alt": "AI-generated concept artwork for Queens Wharf Conscious A.i. Art"
+    },
+    {
+      "key": "clean-power-systems",
+      "title": "Clean power systems",
+      "kind": "art",
+      "sourcePath": "assets/images/categories/clean-power-systems.webp",
+      "sha256": "073482dae4aac7587917fefff3efa75e920a0a8866d68c30749a14db4980dd63",
+      "tags": [
+        "clean",
+        "power",
+        "systems"
+      ],
+      "alt": "AI-generated concept artwork for Tidal and Wave Power"
+    },
+    {
+      "key": "closed-loop-food",
+      "title": "Closed loop food",
+      "kind": "art",
+      "sourcePath": "assets/images/categories/closed-loop-food.webp",
+      "sha256": "645c317a37a06f8826ad02d46997d1d848a8a6b51422834343cb3b41a406918b",
+      "tags": [
+        "closed",
+        "loop",
+        "food"
+      ],
+      "alt": "AI-generated concept artwork for Superfoods"
+    },
+    {
+      "key": "extreme-metamaterials",
+      "title": "Extreme metamaterials",
+      "kind": "art",
+      "sourcePath": "assets/images/categories/extreme-metamaterials.webp",
+      "sha256": "64f0c96fed47a19b517affea135cf94365098fc28a9ac700e711a0043bc9540e",
+      "tags": [
+        "extreme",
+        "metamaterials"
+      ],
+      "alt": "AI-generated concept artwork for Superconductors"
+    },
+    {
+      "key": "humanities-and-fun",
+      "title": "Humanities and fun",
+      "kind": "art",
+      "sourcePath": "assets/images/categories/humanities-and-fun.webp",
+      "sha256": "a7c1f124b055d878cc5310561c5b7502851e5ab629bb2fc2b0847aefcb202dab",
+      "tags": [
+        "humanities",
+        "and",
+        "fun"
+      ],
+      "alt": "AI-generated concept artwork for Sex and Sexual Education"
+    },
+    {
+      "key": "market-analysis",
+      "title": "Market analysis",
+      "kind": "art",
+      "sourcePath": "assets/images/categories/market-analysis.webp",
+      "sha256": "700b03c94df24d623bd4a48fb5c19a2752456419674a1bcc5498d9c1d8506918",
+      "tags": [
+        "market",
+        "analysis"
+      ],
+      "alt": "AI-generated concept artwork for Population Stability"
+    },
+    {
+      "key": "micro-architectures",
+      "title": "Micro architectures",
+      "kind": "art",
+      "sourcePath": "assets/images/categories/micro-architectures.webp",
+      "sha256": "9266256ac22229381299740d019b6007b0dcbbae9b96c0961b46b206c596f051",
+      "tags": [
+        "micro",
+        "architectures"
+      ],
+      "alt": "AI-generated concept artwork for System on a Chip"
+    },
+    {
+      "key": "simulations-and-robots",
+      "title": "Simulations and robots",
+      "kind": "art",
+      "sourcePath": "assets/images/categories/simulations-and-robots.webp",
+      "sha256": "5a4a33b5c3432d29a0117ba553727eb85ee83e89e70b2ad55ca82c7c6e3d4532",
+      "tags": [
+        "simulations",
+        "and",
+        "robots"
+      ],
+      "alt": "AI-generated concept artwork for Subterranean City Building"
+    },
+    {
+      "key": "space-industry",
+      "title": "Space industry",
+      "kind": "art",
+      "sourcePath": "assets/images/categories/space-industry.webp",
+      "sha256": "7dc4c3974e83eeebc97de53a28868a858e35578d946a5193085b562fd88eb656",
+      "tags": [
+        "space",
+        "industry"
+      ],
+      "alt": "AI-generated concept artwork for Subterranean City Designs"
+    },
+    {
+      "key": "subterranean-cities",
+      "title": "Subterranean cities",
+      "kind": "art",
+      "sourcePath": "assets/images/categories/subterranean-cities.webp",
+      "sha256": "d44a1d7eb87059e57804702e45c7224ee83d276c1e41bec9c97b36acd6dc9663",
+      "tags": [
+        "subterranean",
+        "cities"
+      ],
+      "alt": "AI-generated concept artwork for Ultra Fast Transport"
+    },
+    {
+      "key": "waste-reclamation",
+      "title": "Waste reclamation",
+      "kind": "art",
+      "sourcePath": "assets/images/categories/waste-reclamation.webp",
+      "sha256": "acf34037dc289f320433e9cbe0148e0fb61c0801d6a9076bbb256a6071329c71",
+      "tags": [
+        "waste",
+        "reclamation"
+      ],
+      "alt": "AI-generated concept artwork for Water Pollution"
+    },
+    {
+      "key": "commons-hero",
+      "title": "Commons",
+      "kind": "art",
+      "sourcePath": "assets/images/commons-hero.webp",
+      "sha256": "702967a57479b343bd8ef9cb173ad32f5153b4b5b8307d0f755313f504a034b8",
+      "tags": [
+        "commons",
+        "hero"
+      ],
+      "alt": "AI-generated conceptual setting for AI and shared tools"
+    },
+    {
+      "key": "council-hero",
+      "title": "Council",
+      "kind": "art",
+      "sourcePath": "assets/images/council-hero.webp",
+      "sha256": "50ce30db43a522a9448584e4554b108cfdee48d2ba13c947b723849a4386749c",
+      "tags": [
+        "council",
+        "hero"
+      ],
+      "alt": "AI-generated concept illustration for Shared intelligence"
+    },
+    {
+      "key": "equality-community",
+      "title": "Equality community",
+      "kind": "art",
+      "sourcePath": "assets/images/equality-community.webp",
+      "sha256": "84c27897c0027bf88cc45ebc844a195762aedeaa03bfca65836266e88def6cf3",
+      "tags": [
+        "equality",
+        "community"
+      ],
+      "alt": "AI-generated concept artwork for Explore the network"
+    },
+    {
+      "key": "home-hero",
+      "title": "500 Queens overview",
+      "kind": "art",
+      "sourcePath": "assets/images/home-hero.webp",
+      "sha256": "60c507dfd7bed312bf72f2591ccee9006b5a72ee765f5f5311956f89903a682a",
+      "tags": [
+        "home",
+        "hero"
+      ],
+      "alt": "AI-generated concept artwork for Home"
+    },
+    {
+      "key": "horizons-hero",
+      "title": "Horizons",
+      "kind": "art",
+      "sourcePath": "assets/images/horizons-hero.webp",
+      "sha256": "d955950eff8c601b911f625fae4e8bdc1776b382825bc0f8137a96a74e9dd203",
+      "tags": [
+        "horizons",
+        "hero"
+      ],
+      "alt": "AI-generated concept illustration for The vision"
+    },
+    {
+      "key": "intelligence-hero",
+      "title": "Intelligence",
+      "kind": "art",
+      "sourcePath": "assets/images/intelligence-hero.webp",
+      "sha256": "d441928b095cec933570d933392ac386bdf9aef59e0aa0f61e2ea1774c4ee116",
+      "tags": [
+        "intelligence",
+        "hero"
+      ],
+      "alt": "AI-generated concept artwork for Shared intelligence"
+    },
+    {
+      "key": "invitation-hero",
+      "title": "Invitation",
+      "kind": "art",
+      "sourcePath": "assets/images/invitation-hero.webp",
+      "sha256": "c23182d80a8bc519fb11439488ffaac205fddb99744e092af1890e91b4260747",
+      "tags": [
+        "invitation",
+        "hero"
+      ],
+      "alt": "AI-generated concept artwork for Find your place"
+    },
+    {
+      "key": "leadership-hero",
+      "title": "Leadership",
+      "kind": "art",
+      "sourcePath": "assets/images/leadership-hero.webp",
+      "sha256": "492098c1ae63797811ac558dfdb57976ad3528ae67a3a0b4749ef651daecb303",
+      "tags": [
+        "leadership",
+        "hero"
+      ],
+      "alt": "AI-generated conceptual setting for Culture and storytelling"
+    },
+    {
+      "key": "library-hero",
+      "title": "500 Queens · Library",
+      "kind": "art",
+      "sourcePath": "assets/images/library-hero.webp",
+      "sha256": "43f5e0bbc1da74a94354c1523a013ce3ee8f6c72fc7888bd2168b120eb6a4073",
+      "tags": [
+        "library",
+        "hero"
+      ],
+      "alt": "AI-generated concept artwork for Queens Venture Capital Planning Document"
+    },
+    {
+      "key": "licence-hero",
+      "title": "500 Queens · Licence",
+      "kind": "art",
+      "sourcePath": "assets/images/licence-hero.webp",
+      "sha256": "61c4e1f45131006fbf648d07ad6244c94718ee56a3fedb1e9f0bd7dd72c91e73",
+      "tags": [
+        "licence",
+        "hero"
+      ],
+      "alt": "AI-generated concept artwork for Licence and credits"
+    },
+    {
+      "key": "clover-queen",
+      "title": "Clover queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/clover-queen.webp",
+      "sha256": "811c03237f2ee2e5e631d60ce2ed60f698a8deaaf019772d88ed3cdd03edeafa",
+      "tags": [
+        "clover",
+        "queen"
+      ],
+      "alt": "GenAI portrait of Clover Queen"
+    },
+    {
+      "key": "coral-queen",
+      "title": "Coral queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/coral-queen.webp",
+      "sha256": "d1642313cddfc448e641567f256905b636af9827dbf7343e0b6fd0d04508c068",
+      "tags": [
+        "coral",
+        "queen"
+      ],
+      "alt": "GenAI portrait of Coral Queen"
+    },
+    {
+      "key": "crescent-queen",
+      "title": "Crescent queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/crescent-queen.webp",
+      "sha256": "eb693716c05cd24ea322f78b990c09fbcc43fb4273050a5b5c970735301d09ba",
+      "tags": [
+        "crescent",
+        "queen"
+      ],
+      "alt": "GenAI portrait of Crescent Queen"
+    },
+    {
+      "key": "dragon-queen",
+      "title": "Dragon queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/dragon-queen.webp",
+      "sha256": "204d2b6482eee5a68bdd98c6f739ecc5b193682a8aea11eaae9d7689f655c75e",
+      "tags": [
+        "dragon",
+        "queen"
+      ],
+      "alt": "GenAI portrait of Dragon Queen"
+    },
+    {
+      "key": "dream-queen",
+      "title": "Dream queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/dream-queen.webp",
+      "sha256": "a8b66513446529fd98949e345a3f2ffb391eeafcbc237dca479ae00c2f8e85c0",
+      "tags": [
+        "dream",
+        "queen"
+      ],
+      "alt": "Fictional AI Queen character: Dream Queen"
+    },
+    {
+      "key": "ember-queen",
+      "title": "Ember queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/ember-queen.webp",
+      "sha256": "3534968c74e67359ab48f0e408e35d8856b0603e5dc409fbd635b019342bae08",
+      "tags": [
+        "ember",
+        "queen"
+      ],
+      "alt": "Fictional AI Queen character: Ember Queen"
+    },
+    {
+      "key": "flame-queen",
+      "title": "Flame queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/flame-queen.webp",
+      "sha256": "b65f78f51d452522fd2ae0cbf1468e2903a8b2ee7369b7d6c6d535515cd9c589",
+      "tags": [
+        "flame",
+        "queen"
+      ],
+      "alt": "GenAI portrait of Flame Queen"
+    },
+    {
+      "key": "forge-queen",
+      "title": "Forge queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/forge-queen.webp",
+      "sha256": "c33f5b4d2f2fc9f967f36bf33e302f6eca366847c6e39daad349dd8a27cd0902",
+      "tags": [
+        "forge",
+        "queen"
+      ],
+      "alt": "Fictional AI Queen character: Forge Queen"
+    },
+    {
+      "key": "lore-queen",
+      "title": "Lore queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/lore-queen.webp",
+      "sha256": "26ab5060b5308535d212a61799bb0954ca423fde2a1282e855d43088a0873f56",
+      "tags": [
+        "lore",
+        "queen"
+      ],
+      "alt": "Fictional AI Queen character: Lore Queen"
+    },
+    {
+      "key": "lotus-queen",
+      "title": "Lotus queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/lotus-queen.webp",
+      "sha256": "247989f1f76e51fee645bea1c18d1e98c2d2a4d6ce01b808b21fa4796ca24ede",
+      "tags": [
+        "lotus",
+        "queen"
+      ],
+      "alt": "GenAI portrait of Lotus Queen"
+    },
+    {
+      "key": "olive-queen",
+      "title": "Olive queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/olive-queen.webp",
+      "sha256": "02e6598642eb4ded06923ba528985a74c825192b889c47e572492d2a999ae059",
+      "tags": [
+        "olive",
+        "queen"
+      ],
+      "alt": "GenAI portrait of Olive Queen"
+    },
+    {
+      "key": "pearl-queen",
+      "title": "Pearl queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/pearl-queen.webp",
+      "sha256": "afbb5e162db0d4da739353f9c52b43cdfc2acb16fe0be4f41cf08b911d319bc2",
+      "tags": [
+        "pearl",
+        "queen"
+      ],
+      "alt": "GenAI portrait of Pearl Queen"
+    },
+    {
+      "key": "phoenix-queen",
+      "title": "Phoenix queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/phoenix-queen.webp",
+      "sha256": "94a54c83ef25cb4767c737563f1ad5f4bf93352d2e1a1ec96298e20794952865",
+      "tags": [
+        "phoenix",
+        "queen"
+      ],
+      "alt": "GenAI portrait of Phoenix Queen"
+    },
+    {
+      "key": "prism-queen",
+      "title": "Prism queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/prism-queen.webp",
+      "sha256": "7eb6cd3ae08fb02ebfc0392733ae876afef42684e699d72b1886a0c16a6d505d",
+      "tags": [
+        "prism",
+        "queen"
+      ],
+      "alt": "GenAI portrait of Prism Queen"
+    },
+    {
+      "key": "rainbow-serpent-queen",
+      "title": "Rainbow serpent queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/rainbow-serpent-queen.webp",
+      "sha256": "46c5c668a5c790539e3bc8634fc30fc1ecc965401276776d382ff16290404c00",
+      "tags": [
+        "rainbow",
+        "serpent",
+        "queen"
+      ],
+      "alt": "GenAI portrait of Rainbow Serpent Queen"
+    },
+    {
+      "key": "river-queen",
+      "title": "River queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/river-queen.webp",
+      "sha256": "9a67e8efa5ff88028682229c454c7da010e2a323d42b40bc7882b668d28b0a91",
+      "tags": [
+        "river",
+        "queen"
+      ],
+      "alt": "Fictional AI Queen character: River Queen"
+    },
+    {
+      "key": "seed-queen",
+      "title": "Seed queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/seed-queen.webp",
+      "sha256": "bd1821815978b914dd5a91810df6d1886f4fa08bc40e53481a36d8a03298a3cb",
+      "tags": [
+        "seed",
+        "queen"
+      ],
+      "alt": "Fictional AI Queen character: Seed Queen"
+    },
+    {
+      "key": "shield-queen",
+      "title": "Shield queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/shield-queen.webp",
+      "sha256": "79a22828ac9e21a495112d9330cc8ebd220d2ed9e53e9a59b84021f7cce546ca",
+      "tags": [
+        "shield",
+        "queen"
+      ],
+      "alt": "Fictional AI Queen character: Shield Queen"
+    },
+    {
+      "key": "silk-queen",
+      "title": "Silk queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/silk-queen.webp",
+      "sha256": "63778a31b80fbd1e5fa1a8f36a65d0201bd670b9636ff772c4896bedf73e2b2b",
+      "tags": [
+        "silk",
+        "queen"
+      ],
+      "alt": "Fictional AI Queen character: Silk Queen"
+    },
+    {
+      "key": "spark-queen",
+      "title": "Spark queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/spark-queen.webp",
+      "sha256": "d78ed6aaad5237071c0fc436c592350ff0b2d8f6cfb838b5fee75f1b6a0d5104",
+      "tags": [
+        "spark",
+        "queen"
+      ],
+      "alt": "Fictional AI Queen character: Spark Queen"
+    },
+    {
+      "key": "star-queen",
+      "title": "Star queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/star-queen.webp",
+      "sha256": "b55fb679d5e274b0d7f8efcf9d62902af9f7716243fefb8c090a1931bbaa0478",
+      "tags": [
+        "star",
+        "queen"
+      ],
+      "alt": "Fictional AI Queen character: Star Queen"
+    },
+    {
+      "key": "storm-queen",
+      "title": "Storm queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/storm-queen.webp",
+      "sha256": "189100ea7b3e8c8c984b7e20c22152d31bdb8c73cc98045761cfbb9a5b728920",
+      "tags": [
+        "storm",
+        "queen"
+      ],
+      "alt": "Fictional AI Queen character: Storm Queen"
+    },
+    {
+      "key": "sun-queen",
+      "title": "Sun queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/sun-queen.webp",
+      "sha256": "756ccd5596f004286b17e427bd26d063ca6efb8bb17975813e8f7ec44606c4a2",
+      "tags": [
+        "sun",
+        "queen"
+      ],
+      "alt": "GenAI portrait of Sun Queen"
+    },
+    {
+      "key": "super-queen",
+      "title": "Super queen",
+      "kind": "art",
+      "sourcePath": "assets/images/queens-archetypes/super-queen.webp",
+      "sha256": "40332266f501880a24e0e694fde7095bfafefb2491050907be96f7e89d676b6b",
+      "tags": [
+        "super",
+        "queen"
+      ],
+      "alt": "Fictional AI Queen character: Super Queen (Aura)"
+    },
+    {
+      "key": "ventures-hero",
+      "title": "Ventures",
+      "kind": "art",
+      "sourcePath": "assets/images/ventures-hero.webp",
+      "sha256": "daee571f26cee8087b29641986c6bb4a5f467a06e94d1639a21e481e59bc1b50",
+      "tags": [
+        "ventures",
+        "hero"
+      ],
+      "alt": "AI-generated conceptual setting for Community enterprise"
+    },
+    {
+      "key": "vision-hero",
+      "title": "500 Queens · Vision",
+      "kind": "art",
+      "sourcePath": "assets/images/vision-hero.webp",
+      "sha256": "2d50314e424570d0afd0700654b7b4f07e442ca932b3580b02d99c822d5e8598",
+      "tags": [
+        "vision",
+        "hero"
+      ],
+      "alt": "AI-generated concept artwork for The vision"
+    },
+    {
+      "key": "arrival",
+      "title": "Queen’s Wharf · Arrival",
+      "kind": "art",
+      "sourcePath": "assets/wharf/arrival.webp",
+      "sha256": "c473d2743d594002bed10f77b9ed5ef495342f0e35241672d6ca02cd29b5937f",
+      "tags": [
+        "arrival"
+      ],
+      "alt": "A golden chess queen illuminates a possible skyline across the river"
+    },
+    {
+      "key": "ballroom",
+      "title": "Queen’s Wharf · Ballroom",
+      "kind": "art",
+      "sourcePath": "assets/wharf/ballroom.webp",
+      "sha256": "fe322659673a1072933d05750e0809bb0d7035ff7b149af87d5afb4174c0fdf5",
+      "tags": [
+        "ballroom"
+      ],
+      "alt": "An imagined gala with round tables facing the Queen and lotus emblem"
+    },
+    {
+      "key": "beacon",
+      "title": "Queen’s Wharf · Beacon",
+      "kind": "art",
+      "sourcePath": "assets/wharf/beacon.webp",
+      "sha256": "8fc24cf95876e19cac6b16e34daa4f853ac92b73aa09ff9657045cac3be04aa7",
+      "tags": [
+        "beacon"
+      ],
+      "alt": "The Queen and lotus emblem in golden light across the imagined Brisbane riverfront"
+    },
+    {
+      "key": "future",
+      "title": "Queen’s Wharf · Future",
+      "kind": "art",
+      "sourcePath": "assets/wharf/future.webp",
+      "sha256": "29147d6ae092206769249bd24c65f8a8805df97bc63abcdfb1060fd2a2d4b717",
+      "tags": [
+        "future"
+      ],
+      "alt": "Two people and a pair of chess pieces facing an imagined Brisbane skyline at sunset"
+    },
+    {
+      "key": "network",
+      "title": "Queen’s Wharf · Network",
+      "kind": "art",
+      "sourcePath": "assets/wharf/network.webp",
+      "sha256": "a044eab47e2325c3db9ce53d2cd310c3cc151031d580c6bae838b0f9b68304e2",
+      "tags": [
+        "network"
+      ],
+      "alt": "Three people working together on an escape room puzzle"
+    },
+    {
+      "key": "premiere",
+      "title": "Queen’s Wharf · Premiere",
+      "kind": "art",
+      "sourcePath": "assets/wharf/premiere.webp",
+      "sha256": "545a17f0df1cdac13f9f8e6bb35bfe62172c755a76db64cc1472a9bec5537c2d",
+      "tags": [
+        "premiere"
+      ],
+      "alt": "A proposed cinema premiere of a luminous subterranean city in a giant crystal cavern"
+    },
+    {
+      "key": "skydeck",
+      "title": "Queen’s Wharf · Skydeck",
+      "kind": "art",
+      "sourcePath": "assets/wharf/skydeck.webp",
+      "sha256": "c5f188a931daeb651891dd942312b81502356064b45070d7c31f410487e54664",
+      "tags": [
+        "skydeck"
+      ],
+      "alt": "Two founders look along an imagined trail of 24 illuminated portraits high above the river"
+    },
+    {
+      "key": "table",
+      "title": "Queen’s Wharf · Table",
+      "kind": "art",
+      "sourcePath": "assets/wharf/table.webp",
+      "sha256": "82a3d20e358cbf33dd341c3b0c9097eb72b58a0d06720f737f6652b6ad211e40",
+      "tags": [
+        "table"
+      ],
+      "alt": "Three women comparing an architectural model and papers at a riverfront meeting"
+    }
+  ],
+  "edition": 2
+}
