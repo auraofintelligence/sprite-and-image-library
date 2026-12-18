@@ -38,7 +38,9 @@ if __name__=='__main__':
     pending=[]
     for file in sorted((ROOT/'packs').glob('*.json')):
         p=json.loads(file.read_text(encoding='utf8'))
-        if not p.get('commit'):continue
+        # Other packs use CSS, JS, alternative exports or gated pages.
+        # Only scan sites reviewed for this static img adapter.
+        if p['key'] not in ('straddie','sandworm','geode','tourism','hives'):continue
         base=projects[p['project']]['site']
         archive=subprocess.check_output(['git','-C',ROOT.parent/p['source'],'archive',p['commit'],p['webroot']+'*.html'])
         for entry in (tar:=tarfile.open(fileobj=io.BytesIO(archive),mode='r:')):

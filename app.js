@@ -17,7 +17,7 @@ function init([catalog,network,links]){
  assets=catalog.assets;
  items=new Map(assets.map(a=>[a.id,a]));
  const index=new Map();
- const key=url=>url.replace(/(?:index)?\.html$/,'').replace(/\/$/,'');
+ const key=url=>url.replace(/\.html$/,'').replace(/\/$/,'');
  function register(project,url,title,id){
    const k=key(url);
    if(!index.has(k))index.set(k,{project,url,title,ids:[]});
@@ -60,7 +60,10 @@ function render(update=true){
  if(update)url();limit=36;
  const query=norm($('q').value.trim()).split(/\s+/).filter(Boolean);
  const match=x=>query.every(w=>x.search.includes(w));
- const results={assets:assets.filter(match),sites:projectList.filter(match),pages:pages.filter(match),saved:assets.filter(a=>saved.has(a.id)&&match(a))};
+ const score=a=>query.reduce((n,w)=>n+(norm(a.title).includes(w)?3:norm(a.tags).includes(w)?1:0),0);
+ const matches=assets.filter(match);
+ if(query.length)matches.sort((a,b)=>score(b)-score(a));
+ const results={assets:matches,sites:projectList.filter(match),pages:pages.filter(match),saved:assets.filter(a=>saved.has(a.id)&&match(a))};
  $('saved').innerHTML=heart+' Saved'+(saved.size?' '+saved.size:'');
  document.querySelectorAll('.bar [data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===view));
  $('summary').textContent=`${assets.length} assets across ${new Set(assets.map(a=>a.collection)).size} collections. Explore ${projectList.length} projects and ${pages.length.toLocaleString()} pages.`;
@@ -86,7 +89,7 @@ function render(update=true){
  }
  $('toolbar').innerHTML=controls;
  const reset=query.length||Object.entries(filters).some(([k,v])=>v&&v!=='all');
- $('status').innerHTML=`${shown.length.toLocaleString()} ${view==='sites'?'projects':view==='pages'?'pages':view==='saved'?'saved assets':'assets'} ${reset?'<button data-reset>Clear filters</button>':''}`;
+ $('status').innerHTML=`${shown.length.toLocaleString()} ${view==='sites'?'projects':view==='pages'?'pages':view==='saved'?(shown.length===1?'saved asset':'saved assets'):(shown.length===1?'asset':'assets')} ${reset?'<button data-reset>Clear filters</button>':''}`;
  paint();
 }
 function saveButton(a){
@@ -96,7 +99,7 @@ function saveButton(a){
 function card(a,i){
  if(view==='sites')return `<article class="listing"><h3><button data-site="${esc(a.key)}">${esc(a.title)}</button></h3><p>${esc(a.description)}</p>${link(a.site||a.repo,a.site?'Visit site':'Source')} <button data-site="${esc(a.key)}">Explore ${a.pages.length||''} ${a.pages.length?'pages':'project'} →</button></article>`;
  if(view==='pages')return `<article class="listing"><button class="labels" data-site="${esc(a.project)}">${esc(sites[a.project].title)}</button><h3>${link(a.url,a.title)}</h3><small>${esc(new URL(a.url).pathname)}</small>${a.ids.length?`<p><button data-page="${esc(a.url)}">View artwork (${a.ids.length}) →</button></p>`:''}</article>`;
- return `<article class="card"><button class="open" data-id="${a.id}"><span class="visual ${a.kind} tone${i%5} ${a.id.startsWith('prototype.')?'prototype':''}"><img loading="lazy" alt="" src="${a.preview}"></span><span class="caption"><strong>${esc(a.title)}</strong><span class="meta"><i class="${a.kind}"></i>${label[a.kind]} · ${a.width} × ${a.height}<span>${a.cells?a.cells.length+' cells':a.pages.length?a.pages.length+' pg':''}</span></span></span></button>${saveButton(a)}</article>`;
+ return `<article class="card"><button class="open" data-id="${a.id}"><span class="visual ${a.kind} tone${i%5} ${a.id.startsWith('prototype.')?'prototype':''}"><img loading="${i<4?'eager':'lazy'}" fetchpriority="${i<4?'high':'auto'}" alt="" src="${a.preview}"></span><span class="caption"><strong>${esc(a.title)}</strong><span class="meta"><i class="${a.kind}"></i>${label[a.kind]} · ${a.width} × ${a.height}<span>${a.cells?a.cells.length+' cells':a.pages.length?a.pages.length+' pg':''}</span></span></span></button>${saveButton(a)}</article>`;
 }
 function paint(){
  $('grid').innerHTML=shown.slice(0,limit).map(card).join('')||`<p>${view==='saved'&&!saved.size?'Use the heart on an asset to save it in this browser.':'No matches. Try fewer words or clear the filters.'}</p>`;
@@ -110,6 +113,27 @@ function show(html){
  if(!dialog.open)dialog.showModal();
  dialog.scrollTop=0;dialog.querySelector('button').focus({preventScroll:true});
 }
+function sheetMap(a){
+ if(!a.cells)return '';
+ return a.cells.map(id=>{
+   const cell=items.get(id),[x,y,w,h]=cell.rect;
+   return `<button class="region" data-cell="${id}" title="${esc(cell.title)}" aria-label="Open ${esc(cell.title)}" style="left:${100*x/a.width}%;top:${100*y/a.height}%;width:${100*w/a.width}%;height:${100*h/a.height}%"></button>`;
+ }).join('');
+}
+function exportedUses(a){
+ if(!a.cells)return '';
+ const linked=new Map();
+ for(const id of a.cells){
+   const cell=items.get(id);
+   for(const p of cell.pages){
+     if(a.pages.some(s=>s.url===p.url))continue;
+     if(!linked.has(p.url))linked.set(p.url,{title:p.title,names:[]});
+     linked.get(p.url).names.push(cell.title);
+   }
+ }
+ if(!linked.size)return '';
+ return '<h3>Pages using individual exports</h3>'+[...linked].map(([url,p])=>`<div class="line">${link(url,p.title)}<small>${esc(p.names.join(' · '))}</small></div>`).join('');
+}
 function showAsset(id,push=true){
  const a=items.get(id);focusId=id;
  if(push)url({asset:id},true);
@@ -117,14 +141,15 @@ function showAsset(id,push=true){
  const similar=assets.filter(b=>b.collection===a.collection&&b!==a&&b.kind===a.kind&&!parent).slice(0,6);
  const sprite=parent?`<h3>Sheet and location</h3><button class="labels" data-id="${parent.id}">${esc(parent.title)} →</button> · Cell ${a.cell} of ${parent.cells.length} · Origin ${a.rect[0]}, ${a.rect[1]} px`:'';
  show(`<div class="labels">${esc(a.collection)} / ${label[a.kind]}</div><h2>${esc(a.title)}</h2>
- <div class="row"><div class="big ${a.kind}"><img src="${a.file}" alt="${esc(a.alt)}"></div><div>
+ <div class="row"><div class="big ${a.kind}"><img src="${a.file}" alt="${esc(a.alt)}">${sheetMap(a)}</div><div>
  <code>${id}</code><p>${a.width} × ${a.height} px · ${a.file.split('.').pop().toUpperCase()} ${a.transparent?'· Transparent':''}</p>
  <div class="buttons"><a class="primary" href="${a.file}" download>Download</a><button data-copy="id">Copy ID</button><button data-copy="file">Copy URL</button><button data-copy="record">Copy record</button><button data-copy="link">Share link</button></div>
  <p>${esc(a.uses.join(' · '))}</p><p class="muted">${esc(a.style)}</p>${sprite}
  </div></div>
  ${a.cells?`<h3>Individual sprites · ${a.grid.join(' × ')}</h3>${tiles(a.cells)}`:''}
- <h3>Where it appears</h3><button class="labels" data-site="${esc(a.project)}">Explore ${esc(sites[a.project].title)} →</button>
+ <h3>${a.cells?'Where the full sheet is used':'Where it appears'}</h3><button class="labels" data-site="${esc(a.project)}">Explore ${esc(sites[a.project].title)} →</button>
  ${a.pages.length?a.pages.map(p=>`<div class="line">${link(p.url,p.title)} <small>${esc(sites[p.project].title)} · ${esc(p.evidence)}</small></div>`).join(''):'<p class="muted">No public page use confirmed for this asset.</p>'}
+ ${exportedUses(a)}
  ${a.screens?.length?`<details><summary>Original prototype screens</summary>${esc(a.screens.join(' · '))}</details>`:''}
  <h3>Reuse and credit</h3><p class="muted">${esc(a.credit)} Check the source terms before reuse.</p>
  <div class="buttons"><button data-copy="credit">Copy credit</button>${link(a.source,'Source file')}${link(a.evidence,'Context')}${link(a.licence,'Licence')}</div>
@@ -135,7 +160,7 @@ function showAsset(id,push=true){
 function showSite(key,push=true){
  const s=sites[key];if(push)url({site:key},true);
  show(`<h2>${esc(s.title)}</h2><p>${esc(s.description)}</p><div class="buttons">${link(s.site,'Visit site')}${link(s.repo,'GitHub')}</div>
- ${s.assets.length?`<h3>Library assets (${s.assets.length})</h3>${tiles(s.assets.map(x=>x.id))}`:''}
+ ${s.assets.length?`<details ${s.assets.length<25?'open':''}><summary>Library assets (${s.assets.length})</summary>${tiles(s.assets.map(x=>x.id))}</details>`:''}
  ${s.pages.length?'<h3>Pages</h3>'+s.pages.map(p=>`<div class="line">${link(p.url,p.title)} ${p.ids.length?`<button class="text" data-page="${esc(p.url)}">${p.ids.length} assets</button>`:''}</div>`).join(''):''}
  ${s.related.length?'<h3>Connected projects</h3><div class="buttons">'+s.related.map(k=>`<button data-site="${esc(k)}">${esc(sites[k].title)}</button>`).join('')+'</div>':''}`);
 }
@@ -144,7 +169,7 @@ document.addEventListener('click',async e=>{
  const d=b.dataset;
  if(d.view||d.reset!==undefined){view=d.view||view;filters={kind:'all'};if(!d.view)$('q').value='';render()}
  if(d.kind){filters.kind=d.kind;render()}
- if(d.id)showAsset(d.id);
+ if(d.id||d.cell)showAsset(d.id||d.cell);
  if(d.site)showSite(d.site);
  if(d.page){
    const p=pages.find(x=>x.url===d.page);

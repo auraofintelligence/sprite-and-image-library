@@ -8,6 +8,21 @@
 6. List sheet cells left to right, then down. Cell numbers start at one. Pixel rectangles [x,y,width,height] start at the top left, zero based. Override a cell rect when the original grid is irregular. Check every crop at full size. The build exports individual PNGs, thumbnails and the catalogue.
 7. Use Python 3.10+ and Pillow 11.3.0 for `python tools/build.py`. Review the diff, run `node --check app.js` and check the site before publishing. Avoid committing machine paths or local inventories. The site is public on push to main.
 
+## Agent commands
+
+From any sibling checkout, point Python at this repo. The commands below use only the standard library. Use UTF-8 mode on Windows for artwork names.
+
+```sh
+python -X utf8 ../sprite-and-image-library/tools/library.py search ferry --kind sprite
+python -X utf8 ../sprite-and-image-library/tools/library.py show straddie.island-ferry@1
+python -X utf8 ../sprite-and-image-library/tools/library.py where straddie.island-ferry@1
+python -X utf8 ../sprite-and-image-library/tools/library.py copy straddie.island-ferry@1 assets/shared
+python -X utf8 ../sprite-and-image-library/tools/library.py scan . ../meet-me-on-straddie
+python -X utf8 ../sprite-and-image-library/tools/library.py verify
+```
+
+The copy command writes a versioned file and a matching credit receipt beside it. It refuses to replace changed files. For structured search output add --json. The scan command lists tracked images using the current working files, flags exact duplicates and shows catalogue matches. Keep its output local until reviewed. A matching file alone does not establish public use.
+
 ## Refresh sources
 
-Run tools/network.py with a reviewed sibling project-atlas checkout. Review domain overrides. tools/links.py prints candidate public page links for review. tools/usage.py --live reads pinned sibling Git sources and refreshes usage.json. Keep manually reviewed script, CSS and export mappings in placements.json. Run tools/check_links.py --all to find failed public destinations. Review changes before committing any refresh.
+Run tools/network.py with a reviewed sibling project-atlas checkout. Review domain overrides. tools/links.py prints candidate public page links for review. tools/usage.py --live reads pinned sibling Git sources for the five HTML adapters and refreshes usage.json. Keep manually reviewed script, CSS and export mappings in placements.json. Run tools/check_links.py --all to find failed public destinations. Review changes before committing any refresh.
